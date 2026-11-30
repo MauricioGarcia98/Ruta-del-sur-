@@ -30,8 +30,12 @@ MATCH COLUMNS has_tag('pii') AS c ON COLUMN c;
 
 -- Vista para compartir con cada transportista SOLO sus datos: el filtro usa la propiedad del destinatario de
 -- Delta Sharing (current_recipient), así un único share sirve a los 8.
-CREATE OR REPLACE VIEW ${cat_operaciones}.gold.v_cumplimiento_transportista
+CREATE VIEW IF NOT EXISTS ${cat_operaciones}.gold.v_cumplimiento_transportista
 COMMENT 'Cumplimiento mensual del SLA, filtrado al transportista que consulta (Delta Sharing)'
+AS SELECT transportista FROM ${cat_operaciones}.gold.agg_sla_mensual WHERE false;
+
+-- ALTER (no CREATE OR REPLACE): una vista que ya está en un share no se puede borrar y recrear
+ALTER VIEW ${cat_operaciones}.gold.v_cumplimiento_transportista
 AS SELECT transportista, ciudad, mes_servicio, entregas, tarde_sla, tarde_sla_segun_transportista, ausentes_sin_visita,
           cumplimiento_sla_pct
    FROM ${cat_operaciones}.gold.agg_sla_mensual
@@ -41,6 +45,39 @@ AS SELECT transportista, ciudad, mes_servicio, entregas, tarde_sla, tarde_sla_se
 CREATE SHARE IF NOT EXISTS rutas_transportistas_${entorno} COMMENT 'Cumplimiento de SLA para cada transportista (solo lo suyo)';
 -- @opcional
 ALTER SHARE rutas_transportistas_${entorno} ADD VIEW ${cat_operaciones}.gold.v_cumplimiento_transportista;
+
+-- @opcional destinatario TN: ve solo sus filas (propiedad transportista = TN)
+CREATE RECIPIENT IF NOT EXISTS rds_tn_${entorno} COMMENT 'Transportista TN' PROPERTIES ('transportista' = 'TN');
+-- @opcional
+GRANT SELECT ON SHARE rutas_transportistas_${entorno} TO RECIPIENT rds_tn_${entorno};
+-- @opcional destinatario LA: ve solo sus filas (propiedad transportista = LA)
+CREATE RECIPIENT IF NOT EXISTS rds_la_${entorno} COMMENT 'Transportista LA' PROPERTIES ('transportista' = 'LA');
+-- @opcional
+GRANT SELECT ON SHARE rutas_transportistas_${entorno} TO RECIPIENT rds_la_${entorno};
+-- @opcional destinatario RS: ve solo sus filas (propiedad transportista = RS)
+CREATE RECIPIENT IF NOT EXISTS rds_rs_${entorno} COMMENT 'Transportista RS' PROPERTIES ('transportista' = 'RS');
+-- @opcional
+GRANT SELECT ON SHARE rutas_transportistas_${entorno} TO RECIPIENT rds_rs_${entorno};
+-- @opcional destinatario EP: ve solo sus filas (propiedad transportista = EP)
+CREATE RECIPIENT IF NOT EXISTS rds_ep_${entorno} COMMENT 'Transportista EP' PROPERTIES ('transportista' = 'EP');
+-- @opcional
+GRANT SELECT ON SHARE rutas_transportistas_${entorno} TO RECIPIENT rds_ep_${entorno};
+-- @opcional destinatario CL: ve solo sus filas (propiedad transportista = CL)
+CREATE RECIPIENT IF NOT EXISTS rds_cl_${entorno} COMMENT 'Transportista CL' PROPERTIES ('transportista' = 'CL');
+-- @opcional
+GRANT SELECT ON SHARE rutas_transportistas_${entorno} TO RECIPIENT rds_cl_${entorno};
+-- @opcional destinatario FC: ve solo sus filas (propiedad transportista = FC)
+CREATE RECIPIENT IF NOT EXISTS rds_fc_${entorno} COMMENT 'Transportista FC' PROPERTIES ('transportista' = 'FC');
+-- @opcional
+GRANT SELECT ON SHARE rutas_transportistas_${entorno} TO RECIPIENT rds_fc_${entorno};
+-- @opcional destinatario ED: ve solo sus filas (propiedad transportista = ED)
+CREATE RECIPIENT IF NOT EXISTS rds_ed_${entorno} COMMENT 'Transportista ED' PROPERTIES ('transportista' = 'ED');
+-- @opcional
+GRANT SELECT ON SHARE rutas_transportistas_${entorno} TO RECIPIENT rds_ed_${entorno};
+-- @opcional destinatario MY: ve solo sus filas (propiedad transportista = MY)
+CREATE RECIPIENT IF NOT EXISTS rds_my_${entorno} COMMENT 'Transportista MY' PROPERTIES ('transportista' = 'MY');
+-- @opcional
+GRANT SELECT ON SHARE rutas_transportistas_${entorno} TO RECIPIENT rds_my_${entorno};
 
 -- Permisos por dominio (los grupos los crea Terraform)
 -- @opcional

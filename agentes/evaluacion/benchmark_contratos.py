@@ -17,7 +17,7 @@ from simulador import config as C  # noqa: E402
 
 def preguntas() -> list[dict]:
     out = []
-    for tid, t in ctr.cargar(C.DATA / "contratos.yml").items():
+    for t in ctr.cargar(C.DATA / "contratos.yml").values():
         n, k, p = t["razon_social"], t["clausulas"], t["penalidad"]
         out.append({"pregunta": f"¿Cuál es el plazo de entrega (SLA) del contrato con {n}?", "clausula": k["sla"],
                     "debe_contener": [str(t["sla"]["horas"])]})

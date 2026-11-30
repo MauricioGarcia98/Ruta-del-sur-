@@ -1,0 +1,494 @@
+{
+ "datasets": [
+  {
+   "name": "ds_sla",
+   "displayName": "sla",
+   "queryLines": [
+    "SELECT `Mes` AS mes, MEASURE(`Porcentaje tarde`) * 100 AS pct_tarde, MEASURE(`Porcentaje fuera de SLA`) * 100 AS pct_fuera_sla, MEASURE(`Entregas`) AS entregas FROM rds_operaciones_demo.gold.mv_sla GROUP BY ALL ORDER BY mes"
+   ]
+  },
+  {
+   "name": "ds_costo",
+   "displayName": "costo",
+   "queryLines": [
+    "SELECT `Mes` AS mes, MEASURE(`Costo por entrega`) AS costo_por_entrega, MEASURE(`Costo esperado por entrega`) AS costo_esperado, MEASURE(`Sobrefacturación`) AS sobrefacturacion FROM rds_finanzas_demo.gold.mv_costo GROUP BY ALL ORDER BY mes"
+   ]
+  },
+  {
+   "name": "ds_causas",
+   "displayName": "causas",
+   "queryLines": [
+    "SELECT `Mes` AS mes, `Causa de la demora` AS causa, MEASURE(`Entregas tarde (cliente)`) AS entregas_tarde FROM rds_operaciones_demo.gold.mv_sla WHERE `Causa de la demora` IS NOT NULL GROUP BY ALL ORDER BY mes"
+   ]
+  },
+  {
+   "name": "ds_transportistas",
+   "displayName": "transportistas",
+   "queryLines": [
+    "SELECT s.transportista, t.razon_social, s.mes_servicio AS mes, sum(s.entregas) AS entregas, round(100 * sum(s.tarde_sla) / sum(s.entregas), 2) AS pct_fuera_sla, sum(s.ausentes_sin_visita) AS ausentes_sin_visita FROM rds_operaciones_demo.gold.agg_sla_mensual s JOIN rds_finanzas_demo.gold.dim_transportista t USING (transportista) GROUP BY ALL"
+   ]
+  },
+  {
+   "name": "ds_penalidades",
+   "displayName": "penalidades",
+   "queryLines": [
+    "SELECT p.transportista, t.razon_social, p.mes, cast(p.monto AS DOUBLE) AS monto, p.clausula, p.documento, p.tope_aplicado FROM rds_finanzas_demo.gold.penalidades_mensuales p JOIN rds_finanzas_demo.gold.dim_transportista t USING (transportista) WHERE p.mes IN (SELECT DISTINCT mes_servicio FROM rds_finanzas_demo.gold.conciliacion_facturas)"
+   ]
+  },
+  {
+   "name": "ds_conciliacion",
+   "displayName": "conciliacion",
+   "queryLines": [
+    "SELECT factura_id, transportista, numero, mes_servicio AS mes, cast(neto_facturado AS DOUBLE) AS neto_facturado, cast(neto_esperado AS DOUBLE) AS neto_esperado, cast(diferencia AS DOUBLE) AS diferencia, cast(reentregas_fantasma AS DOUBLE) AS reentregas_fantasma, cast(efecto_tarifa AS DOUBLE) AS efecto_tarifa, estado FROM rds_finanzas_demo.gold.conciliacion_facturas ORDER BY abs(diferencia) DESC"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "name": "directorio",
+   "displayName": "Directorio",
+   "layout": [
+    {
+     "widget": {
+      "name": "titulo",
+      "multilineTextboxSpec": {
+       "lines": [
+        "# Rutas del Sur — costo y cumplimiento de entregas\n",
+        "Las tres preguntas del directorio: **¿por qué subió el costo por entrega?**, **¿de quién es la culpa de las entregas tarde?** y **¿cuánto le podemos reclamar a cada transportista según su contrato?** Todas las métricas salen de las Metric Views (las mismas que usan Genie y el agente de reclamos). Horas hábiles; noviembre está incompleto y sin facturar."
+       ]
+      }
+     },
+     "position": {
+      "x": 0,
+      "y": 0,
+      "width": 12,
+      "height": 3
+     }
+    },
+    {
+     "widget": {
+      "name": "costo",
+      "queries": [
+       {
+        "name": "main_query",
+        "query": {
+         "datasetName": "ds_costo",
+         "fields": [
+          {
+           "name": "mes",
+           "expression": "`mes`"
+          },
+          {
+           "name": "sum(costo_por_entrega)",
+           "expression": "SUM(`costo_por_entrega`)"
+          },
+          {
+           "name": "sum(costo_esperado)",
+           "expression": "SUM(`costo_esperado`)"
+          }
+         ],
+         "disaggregated": false
+        }
+       }
+      ],
+      "spec": {
+       "version": 3,
+       "widgetType": "line",
+       "encodings": {
+        "x": {
+         "fieldName": "mes",
+         "scale": {
+          "type": "categorical"
+         },
+         "displayName": "Mes"
+        },
+        "y": {
+         "scale": {
+          "type": "quantitative"
+         },
+         "fields": [
+          {
+           "fieldName": "sum(costo_por_entrega)",
+           "displayName": "Facturado por entrega"
+          },
+          {
+           "fieldName": "sum(costo_esperado)",
+           "displayName": "Lo que correspondía"
+          }
+         ]
+        }
+       },
+       "frame": {
+        "title": "Costo por entrega (ARS): facturado vs. contrato",
+        "showTitle": true
+       }
+      }
+     },
+     "position": {
+      "x": 0,
+      "y": 3,
+      "width": 6,
+      "height": 6
+     }
+    },
+    {
+     "widget": {
+      "name": "tarde",
+      "queries": [
+       {
+        "name": "main_query",
+        "query": {
+         "datasetName": "ds_sla",
+         "fields": [
+          {
+           "name": "mes",
+           "expression": "`mes`"
+          },
+          {
+           "name": "sum(pct_tarde)",
+           "expression": "SUM(`pct_tarde`)"
+          },
+          {
+           "name": "sum(pct_fuera_sla)",
+           "expression": "SUM(`pct_fuera_sla`)"
+          }
+         ],
+         "disaggregated": false
+        }
+       }
+      ],
+      "spec": {
+       "version": 3,
+       "widgetType": "line",
+       "encodings": {
+        "x": {
+         "fieldName": "mes",
+         "scale": {
+          "type": "categorical"
+         },
+         "displayName": "Mes"
+        },
+        "y": {
+         "scale": {
+          "type": "quantitative"
+         },
+         "fields": [
+          {
+           "fieldName": "sum(pct_tarde)",
+           "displayName": "% tarde (promesa al cliente)"
+          },
+          {
+           "fieldName": "sum(pct_fuera_sla)",
+           "displayName": "% fuera de SLA (transportista)"
+          }
+         ]
+        }
+       },
+       "frame": {
+        "title": "Entregas tarde (%)",
+        "showTitle": true
+       }
+      }
+     },
+     "position": {
+      "x": 6,
+      "y": 3,
+      "width": 6,
+      "height": 6
+     }
+    },
+    {
+     "widget": {
+      "name": "causas",
+      "queries": [
+       {
+        "name": "main_query",
+        "query": {
+         "datasetName": "ds_causas",
+         "fields": [
+          {
+           "name": "mes",
+           "expression": "`mes`"
+          },
+          {
+           "name": "causa",
+           "expression": "`causa`"
+          },
+          {
+           "name": "sum(entregas_tarde)",
+           "expression": "SUM(`entregas_tarde`)"
+          }
+         ],
+         "disaggregated": false
+        }
+       }
+      ],
+      "spec": {
+       "version": 3,
+       "widgetType": "bar",
+       "encodings": {
+        "x": {
+         "fieldName": "mes",
+         "scale": {
+          "type": "categorical"
+         },
+         "displayName": "Mes"
+        },
+        "y": {
+         "fieldName": "sum(entregas_tarde)",
+         "scale": {
+          "type": "quantitative"
+         },
+         "displayName": "Entregas tarde"
+        },
+        "color": {
+         "fieldName": "causa",
+         "scale": {
+          "type": "categorical"
+         },
+         "displayName": "Causa"
+        }
+       },
+       "frame": {
+        "title": "¿De quién es la culpa? Entregas tarde por causa",
+        "showTitle": true
+       }
+      }
+     },
+     "position": {
+      "x": 0,
+      "y": 9,
+      "width": 6,
+      "height": 7
+     }
+    },
+    {
+     "widget": {
+      "name": "penalidades",
+      "queries": [
+       {
+        "name": "main_query",
+        "query": {
+         "datasetName": "ds_penalidades",
+         "fields": [
+          {
+           "name": "razon_social",
+           "expression": "`razon_social`"
+          },
+          {
+           "name": "sum(monto)",
+           "expression": "SUM(`monto`)"
+          }
+         ],
+         "disaggregated": false
+        }
+       }
+      ],
+      "spec": {
+       "version": 3,
+       "widgetType": "bar",
+       "encodings": {
+        "x": {
+         "fieldName": "razon_social",
+         "scale": {
+          "type": "categorical"
+         },
+         "displayName": "Transportista"
+        },
+        "y": {
+         "fieldName": "sum(monto)",
+         "scale": {
+          "type": "quantitative"
+         },
+         "displayName": "Penalidad (ARS)"
+        }
+       },
+       "frame": {
+        "title": "Penalidades que corresponden según contrato (ene-oct)",
+        "showTitle": true
+       }
+      }
+     },
+     "position": {
+      "x": 6,
+      "y": 9,
+      "width": 6,
+      "height": 7
+     }
+    },
+    {
+     "widget": {
+      "name": "transportistas",
+      "queries": [
+       {
+        "name": "main_query",
+        "query": {
+         "datasetName": "ds_transportistas",
+         "fields": [
+          {
+           "name": "razon_social",
+           "expression": "`razon_social`"
+          },
+          {
+           "name": "mes",
+           "expression": "`mes`"
+          },
+          {
+           "name": "sum(pct_fuera_sla)",
+           "expression": "SUM(`pct_fuera_sla`)"
+          }
+         ],
+         "disaggregated": false
+        }
+       }
+      ],
+      "spec": {
+       "version": 3,
+       "widgetType": "line",
+       "encodings": {
+        "x": {
+         "fieldName": "mes",
+         "scale": {
+          "type": "categorical"
+         },
+         "displayName": "Mes"
+        },
+        "y": {
+         "fieldName": "sum(pct_fuera_sla)",
+         "scale": {
+          "type": "quantitative"
+         },
+         "displayName": "% fuera de SLA"
+        },
+        "color": {
+         "fieldName": "razon_social",
+         "scale": {
+          "type": "categorical"
+         },
+         "displayName": "Transportista"
+        }
+       },
+       "frame": {
+        "title": "Cumplimiento del SLA por transportista",
+        "showTitle": true
+       }
+      }
+     },
+     "position": {
+      "x": 0,
+      "y": 16,
+      "width": 12,
+      "height": 7
+     }
+    },
+    {
+     "widget": {
+      "name": "conciliacion",
+      "queries": [
+       {
+        "name": "main_query",
+        "query": {
+         "datasetName": "ds_conciliacion",
+         "fields": [
+          {
+           "name": "numero",
+           "expression": "`numero`"
+          },
+          {
+           "name": "transportista",
+           "expression": "`transportista`"
+          },
+          {
+           "name": "mes",
+           "expression": "`mes`"
+          },
+          {
+           "name": "neto_facturado",
+           "expression": "`neto_facturado`"
+          },
+          {
+           "name": "neto_esperado",
+           "expression": "`neto_esperado`"
+          },
+          {
+           "name": "diferencia",
+           "expression": "`diferencia`"
+          },
+          {
+           "name": "reentregas_fantasma",
+           "expression": "`reentregas_fantasma`"
+          },
+          {
+           "name": "efecto_tarifa",
+           "expression": "`efecto_tarifa`"
+          },
+          {
+           "name": "estado",
+           "expression": "`estado`"
+          }
+         ],
+         "disaggregated": false
+        }
+       }
+      ],
+      "spec": {
+       "version": 2,
+       "widgetType": "table",
+       "encodings": {
+        "columns": [
+         {
+          "fieldName": "numero",
+          "displayName": "Factura"
+         },
+         {
+          "fieldName": "transportista",
+          "displayName": "Transp."
+         },
+         {
+          "fieldName": "mes",
+          "displayName": "Mes"
+         },
+         {
+          "fieldName": "neto_facturado",
+          "displayName": "Facturado"
+         },
+         {
+          "fieldName": "neto_esperado",
+          "displayName": "Esperado"
+         },
+         {
+          "fieldName": "diferencia",
+          "displayName": "Diferencia"
+         },
+         {
+          "fieldName": "reentregas_fantasma",
+          "displayName": "Reentregas sin intento"
+         },
+         {
+          "fieldName": "efecto_tarifa",
+          "displayName": "Efecto tarifa"
+         },
+         {
+          "fieldName": "estado",
+          "displayName": "Estado"
+         }
+        ]
+       },
+       "frame": {
+        "title": "Conciliación de facturas PDF (leídas con IA) contra entregas reales",
+        "showTitle": true
+       }
+      }
+     },
+     "position": {
+      "x": 0,
+      "y": 23,
+      "width": 12,
+      "height": 8
+     }
+    }
+   ],
+   "pageType": "PAGE_TYPE_CANVAS"
+  }
+ ]
+}

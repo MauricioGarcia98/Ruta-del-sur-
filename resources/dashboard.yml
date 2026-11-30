@@ -1,0 +1,6 @@
+resources:
+  dashboards:
+    directorio:
+      display_name: "Rutas del Sur — costo y cumplimiento (${bundle.target})"
+      file_path: ../src/dashboards/directorio_${bundle.target}.lvdash.json
+      warehouse_id: ${var.warehouse_id}

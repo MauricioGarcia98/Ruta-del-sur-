@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT), str(ROOT / "src")]
-from agentes.comun import catalogos, leer_ids, preguntar_endpoint, sql  # noqa: E402
+from agentes.comun import leer_ids, preguntar_endpoint, sql  # noqa: E402
 from agentes.evaluacion.benchmark_contratos import preguntas  # noqa: E402
 from agentes.reclamos.proponer import extraer_json  # noqa: E402
 
@@ -90,7 +90,7 @@ def main() -> None:
     from databricks.sdk import WorkspaceClient
 
     w = WorkspaceClient()
-    ids, c = leer_ids(a.target), catalogos(a.target)
+    ids = leer_ids(a.target)
     mlflow.set_tracking_uri("databricks")
     mlflow.set_experiment(f"/Users/{w.current_user.me().user_name}/rutas-del-sur-evaluacion-{a.target}")
     clausula, valores, monto, cita = scorers()

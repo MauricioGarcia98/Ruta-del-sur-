@@ -4,9 +4,11 @@ Supervisor que prepara los reclamos.
     python agentes/desplegar.py --target demo
 Guarda los IDs en agentes/ids/<target>.json (no son secretos) para que los usen la app, la evaluación y las capturas.
 
-Arquitectura del agente de reclamos (por qué tres piezas y no un solo agente: cada una se evalúa por separado):
+Arquitectura del agente de reclamos (por qué varias piezas y no un solo agente: cada una se evalúa por separado):
   Supervisor ──┬─ Genie (datos)            ¿cuántas entregas tarde tuvo el transportista ese mes? (Metric View de SLA)
-               ├─ Knowledge Assistant      ¿qué dice el contrato VIGENTE? cláusula, fórmula, tope (con cita)
+               ├─ contratos (Vector Search) ¿qué dice el contrato VIGENTE? cláusula, fórmula, tope (con cita).
+               │                            Era un Knowledge Assistant: Databricks lo pasó a legacy (ADR-014); si la
+               │                            cuenta todavía lo permite, se usa el KA; si no, el índice por cláusula.
                ├─ penalidad_transportista  función de UC: el monto lo calcula una función determinística, no el LLM
                └─ evidencia_entregas_tarde función de UC: guías concretas para adjuntar
 """
@@ -107,7 +109,7 @@ def knowledge_assistant(target: str, ids: dict) -> str:
     return ka
 
 
-def supervisor(target: str, ids: dict, genie_id: str, ka_name: str) -> dict:
+def supervisor(target: str, ids: dict, genie_id: str, ka_name: str | None, indice: str | None) -> dict:
     c = catalogos(target)
     nombre = f"Agente de reclamos ({target})"
     existentes = {s["display_name"]: s for s in cli("supervisor-agents", "list-supervisor-agents") or []}
@@ -121,11 +123,15 @@ def supervisor(target: str, ids: dict, genie_id: str, ka_name: str) -> dict:
                   "--description", "Prepara borradores de reclamos de penalidades con la cláusula como evidencia",
                   "--instructions", INSTR_SUP)
     tools = {t.get("tool_id") or t["name"].split("/")[-1] for t in cli("supervisor-agents", "list-tools", sup["name"]) or []}
-    ka_id = ka_name.split("/")[-1]
+    contratos = (("contratos", "knowledge_assistant", "Contratos y adendas: cláusulas vigentes con cita",
+                  {"knowledge_assistant": {"knowledge_assistant_id": ka_name.split("/")[-1]}}) if ka_name else
+                 ("contratos", "vector_search_index",
+                  "Cláusulas de los contratos y adendas (una por fragmento, con número, documento y vigencia). Buscar por "
+                  "transportista y tema (penalidad, tope, plazo, ajuste, reentregas, lluvia); si hay adenda vigente, gana la adenda.",
+                  {"vector_search_index": {"name": indice}}))
     defs = [
         ("datos_operaciones", "genie_space", "Datos de entregas, SLA, costo y facturas (Genie)", {"genie_space": {"id": genie_id}}),
-        ("contratos", "knowledge_assistant", "Contratos y adendas: cláusulas vigentes con cita",
-         {"knowledge_assistant": {"knowledge_assistant_id": ka_id}}),
+        contratos,
         ("penalidad_transportista", "uc_function", "Monto de la penalidad (determinístico) para transportista y mes",
          {"uc_function": {"name": f"{c['finanzas']}.gold.penalidad_transportista"}}),
         ("evidencia_entregas_tarde", "uc_function", "Guías entregadas fuera de SLA como evidencia",
@@ -148,11 +154,22 @@ def main() -> None:
     if "genie" in a.solo:
         ids["genie"] = genie(w, a.target, ids)
         print(f"Genie: {ids['genie']}")
+        guardar_ids(a.target, ids)
     if "ka" in a.solo:
-        ids["knowledge_assistant"] = knowledge_assistant(a.target, ids)
-        print(f"Knowledge Assistant: {ids['knowledge_assistant']}")
+        try:
+            ids["knowledge_assistant"] = knowledge_assistant(a.target, ids)
+            print(f"Knowledge Assistant: {ids['knowledge_assistant']}")
+        except RuntimeError as e:
+            if "legacy" not in str(e):
+                raise
+            print("Knowledge Assistant no disponible (legacy en esta cuenta): se usa el índice de Vector Search por cláusula")
+            ids.pop("knowledge_assistant", None)
+            from agentes.indice_contratos import asegurar_endpoint, asegurar_indice
+            asegurar_endpoint(w)
+            ids["indice_contratos"] = asegurar_indice(w, a.target)
+        guardar_ids(a.target, ids)
     if "supervisor" in a.solo:
-        s = supervisor(a.target, ids, ids["genie"], ids["knowledge_assistant"])
+        s = supervisor(a.target, ids, ids["genie"], ids.get("knowledge_assistant"), ids.get("indice_contratos"))
         ids["supervisor"], ids["supervisor_endpoint"] = s["name"], s["endpoint"]
         print(f"Supervisor: {s}")
     guardar_ids(a.target, ids)

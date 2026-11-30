@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import re
 from pathlib import Path
 
 from pyspark.sql import SparkSession
@@ -185,6 +186,62 @@ def contratos(spark, a) -> None:
              r:ajusta_ipc::BOOLEAN AS ajusta_ipc, r:modifica_clausula::STRING AS modifica_clausula, e.extraido_en
       FROM (SELECT path, extraido_en, extraccion:response AS r FROM {cf}.silver.contratos_terminos_extraidos) e
       LEFT JOIN VALUES {cuits} AS m(cuit, transportista) ON m.cuit = e.r:cuit_transportista::STRING""".replace("e.r:", "r:"))
+    clausulas(spark, cf)
+
+
+RE_SUB = re.compile(r"(?m)^\s*(\d{1,2}\.\d{1,2})\.\s+")
+RE_SEC = re.compile(r"CLÁUSULA (\d{1,2})\. ([A-ZÁÉÍÓÚÑ ,]+)")
+RE_ADENDA = re.compile(r"CLÁUSULA (PRIMERA|SEGUNDA|TERCERA|CUARTA)")
+
+
+def partir_clausulas(texto: str) -> list[tuple[str, str, str]]:
+    """Divide un contrato/adenda en (número de cláusula, título de la sección, texto). Una cláusula por fragmento:
+    así la cita es exacta y el índice no mezcla la penalidad de un contrato con el tope de otro."""
+    out = []
+    if RE_ADENDA.search(texto):
+        partes = RE_ADENDA.split(texto)
+        for i in range(1, len(partes) - 1, 2):
+            out.append((partes[i].capitalize(), "Adenda", partes[i + 1].strip()))
+        return out
+    secciones = {m.start(): (m.group(1), m.group(2).strip()) for m in RE_SEC.finditer(texto)}
+    pos = sorted(secciones)
+    marcas = list(RE_SUB.finditer(texto))
+    for k, m in enumerate(marcas):
+        fin = marcas[k + 1].start() if k + 1 < len(marcas) else len(texto)
+        sec = [secciones[p] for p in pos if p < m.start()]
+        titulo = sec[-1][1] if sec else ""
+        cuerpo = RE_SEC.sub("", texto[m.end():fin]).strip()
+        out.append((m.group(1), titulo, cuerpo))
+    anexo = texto.find("ANEXO I")
+    if anexo >= 0:
+        out.append(("Anexo I", "TARIFAS", texto[anexo:anexo + 3000]))
+    return out
+
+
+def clausulas(spark, cf: str) -> None:
+    import pandas as pd
+
+    nombres = {}
+    with (SEEDS / "dim_transportista.csv").open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            nombres[r["cuit"]] = (r["transportista"], r["razon_social"])
+    filas = []
+    for path, texto in spark.sql(f"SELECT path, texto FROM {cf}.silver.documentos_parseados WHERE tipo = 'contrato'").collect():
+        cuit = next((c for c in nombres if c in texto), None)
+        tid, razon = nombres.get(cuit, (None, None))
+        num = re.search(r"RS-\d{4}-\d{3}", texto)
+        ad = re.search(r"ADENDA N° (\d+)", texto)
+        doc = (f"Adenda N° {ad.group(1)} al contrato {num.group(0)}" if ad else f"Contrato {num.group(0)}") if num else path
+        vig = re.search(r"(?:vigencia a partir del|a partir del) (\d{4}-\d{2}-\d{2})", texto)
+        for n, titulo, cuerpo in partir_clausulas(texto):
+            filas.append({"chunk_id": f"{Path(path).stem}#{n}", "path": path, "transportista": tid, "razon_social": razon,
+                          "documento": doc, "es_adenda": bool(ad), "vigencia_desde": vig.group(1) if vig else None,
+                          "clausula": n, "titulo": titulo, "texto": cuerpo[:6000],
+                          "texto_embed": f"{razon} · {doc} · cláusula {n} {titulo}: {cuerpo[:4000]}"})
+    df = spark.createDataFrame(pd.DataFrame(filas))
+    df.write.mode("overwrite").option("overwriteSchema", "true").saveAsTable(f"{cf}.silver.contratos_clausulas")
+    spark.sql(f"ALTER TABLE {cf}.silver.contratos_clausulas SET TBLPROPERTIES (delta.enableChangeDataFeed = true)")
+    print(f"cláusulas: {len(filas)} fragmentos de {len({f['path'] for f in filas})} documentos")
 
 
 def reclamos(spark, a) -> None:

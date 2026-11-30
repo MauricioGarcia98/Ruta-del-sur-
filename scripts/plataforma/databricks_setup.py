@@ -25,6 +25,8 @@ CAT_FIN = os.getenv("CAT_FINANZAS", f"rds_finanzas_{ENTORNO}")
 CAT_COM = os.getenv("CAT_COMERCIAL", f"rds_comercial_{ENTORNO}")
 ESQUEMAS = {CAT_OP: ["raw", "bronze", "silver", "gold", "ops", "ingesta_staging"], CAT_FIN: ["raw", "silver", "gold", "agentes"],
             CAT_COM: ["silver", "gold"]}
+GRUPOS = ["data_engineers", "finanzas_analistas", "comercial_analistas", "operaciones_analistas", "compras_aprobadores",
+          "pii_readers", "directorio"]  # en Azure los crea Terraform
 
 
 def warehouse(w: WorkspaceClient) -> str:
@@ -58,7 +60,11 @@ def demo(w: WorkspaceClient) -> None:
             sql(w, f"CREATE SCHEMA IF NOT EXISTS {cat}.{s}", wh)
     sql(w, f"CREATE VOLUME IF NOT EXISTS {CAT_OP}.raw.landing COMMENT 'Lo que traen Airflow y los incidentes'", wh)
     sql(w, f"CREATE VOLUME IF NOT EXISTS {CAT_FIN}.raw.documentos COMMENT 'Contratos, adendas y facturas PDF'", wh)
-    print(f"catálogos {CAT_OP}, {CAT_FIN}, {CAT_COM} listos (warehouse {wh})")
+    existentes = {g.display_name for g in w.groups.list(attributes="displayName")}
+    for g in GRUPOS:
+        if g not in existentes:
+            w.groups.create(display_name=g)
+    print(f"catálogos {CAT_OP}, {CAT_FIN}, {CAT_COM} y {len(GRUPOS)} grupos listos (warehouse {wh})")
 
 
 # ----------------------------------------------------------------------------------------------- Azure

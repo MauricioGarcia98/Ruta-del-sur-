@@ -172,7 +172,11 @@ def contrato(t: dict, out: Path) -> Path:
     st = _estilos()
     clave = clausulas_clave(t, rng)
     tipos = {v: k for k, v in t["clausulas"].items()}
-    secciones_clave = {int(n.split(".")[0]): tipos[n] for n in t["clausulas"].values()}
+    secciones_clave: dict[int, str] = {}
+    for n in t["clausulas"].values():  # si penalidad y tope comparten sección, el título es el de penalidades
+        sec = int(n.split(".")[0])
+        if tipos[n] in TITULOS_KEY or sec not in secciones_clave:
+            secciones_clave[sec] = tipos[n] if tipos[n] in TITULOS_KEY else secciones_clave.get(sec, tipos[n])
     n_sec = max(22, max(secciones_clave) + 3)
     gen = iter(rng.sample(TITULOS_GEN, len(TITULOS_GEN)) * 2)
     story = [Paragraph(f"CONTRATO DE PRESTACIÓN DE SERVICIOS DE TRANSPORTE Y DISTRIBUCIÓN N° {t['contrato']['numero']}", st["t"]),

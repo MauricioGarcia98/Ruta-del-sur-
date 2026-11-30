@@ -17,7 +17,7 @@ def sentencias(texto: str, variables: dict[str, str]) -> list[str]:
         raise SystemExit(f"variables sin valor: {faltan}")
     partes, actual = [], []
     for linea in texto.splitlines():
-        if linea.strip().startswith("--") and not actual and "@opcional" not in linea:
+        if not actual and (not linea.strip() or (linea.strip().startswith("--") and "@opcional" not in linea)):
             continue
         actual.append(linea)
         if linea.rstrip().endswith(";") and not linea.strip().startswith("--"):
@@ -39,7 +39,12 @@ def main() -> None:
     spark = SparkSession.builder.getOrCreate()
     errores = 0
     for i, s in enumerate(sentencias(p.read_text(encoding="utf-8"), variables), 1):
-        opcional = "@opcional" in s.splitlines()[0]
+        cabecera = []
+        for linea in s.splitlines():
+            if not linea.strip().startswith("--"):
+                break
+            cabecera.append(linea)
+        opcional = any("@opcional" in x for x in cabecera)
         print(f"-- [{i}] {s.splitlines()[0][:110]}")
         try:
             spark.sql(s)
