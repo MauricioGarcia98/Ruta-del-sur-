@@ -1,0 +1,7670 @@
+{
+ "generado": "2026-11-30",
+ "desde": "2025-12-01",
+ "hasta": "2026-11-28",
+ "fuentes": {
+  "clima": "Open-Meteo Archive (ERA5)",
+  "feriados": "api.argentinadatos.com",
+  "ipc": "INDEC vía apis.datos.gob.ar",
+  "eventos": "CACE (carga manual)"
+ },
+ "ciudades": {
+  "AMBA": {
+   "lat": -34.61,
+   "lon": -58.44,
+   "provincia": "CAPITAL FEDERAL"
+  },
+  "Córdoba": {
+   "lat": -31.42,
+   "lon": -64.18,
+   "provincia": "CORDOBA"
+  },
+  "Rosario": {
+   "lat": -32.95,
+   "lon": -60.65,
+   "provincia": "SANTA FE"
+  },
+  "Mendoza": {
+   "lat": -32.89,
+   "lon": -68.83,
+   "provincia": "MENDOZA"
+  }
+ },
+ "clima": {
+  "AMBA": {
+   "2025-12-01": {
+    "lluvia_mm": 2.4,
+    "rafaga_kmh": 40.7,
+    "temp_max": 25.3
+   },
+   "2025-12-02": {
+    "lluvia_mm": 1.1,
+    "rafaga_kmh": 35.3,
+    "temp_max": 26.9
+   },
+   "2025-12-03": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 33.1,
+    "temp_max": 32.1
+   },
+   "2025-12-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.4,
+    "temp_max": 34.1
+   },
+   "2025-12-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 46.1,
+    "temp_max": 32.3
+   },
+   "2025-12-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.4,
+    "temp_max": 32.5
+   },
+   "2025-12-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 53.6,
+    "temp_max": 26.6
+   },
+   "2025-12-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 49.7,
+    "temp_max": 25.2
+   },
+   "2025-12-09": {
+    "lluvia_mm": 8.4,
+    "rafaga_kmh": 41.4,
+    "temp_max": 24.0
+   },
+   "2025-12-10": {
+    "lluvia_mm": 1.4,
+    "rafaga_kmh": 49.3,
+    "temp_max": 28.5
+   },
+   "2025-12-11": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 37.8,
+    "temp_max": 31.3
+   },
+   "2025-12-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 50.0,
+    "temp_max": 34.8
+   },
+   "2025-12-13": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 50.0,
+    "temp_max": 33.4
+   },
+   "2025-12-14": {
+    "lluvia_mm": 3.4,
+    "rafaga_kmh": 45.7,
+    "temp_max": 24.5
+   },
+   "2025-12-15": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 53.6,
+    "temp_max": 26.9
+   },
+   "2025-12-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.4,
+    "temp_max": 25.0
+   },
+   "2025-12-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 44.3,
+    "temp_max": 29.9
+   },
+   "2025-12-18": {
+    "lluvia_mm": 1.1,
+    "rafaga_kmh": 53.6,
+    "temp_max": 33.2
+   },
+   "2025-12-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 50.0,
+    "temp_max": 29.7
+   },
+   "2025-12-20": {
+    "lluvia_mm": 6.4,
+    "rafaga_kmh": 36.0,
+    "temp_max": 27.5
+   },
+   "2025-12-21": {
+    "lluvia_mm": 1.1,
+    "rafaga_kmh": 35.6,
+    "temp_max": 28.8
+   },
+   "2025-12-22": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 38.2,
+    "temp_max": 28.6
+   },
+   "2025-12-23": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 36.4,
+    "temp_max": 30.4
+   },
+   "2025-12-24": {
+    "lluvia_mm": 5.2,
+    "rafaga_kmh": 52.9,
+    "temp_max": 33.7
+   },
+   "2025-12-25": {
+    "lluvia_mm": 14.5,
+    "rafaga_kmh": 43.6,
+    "temp_max": 27.9
+   },
+   "2025-12-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.7,
+    "temp_max": 32.6
+   },
+   "2025-12-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 54.4,
+    "temp_max": 36.1
+   },
+   "2025-12-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.7,
+    "temp_max": 32.2
+   },
+   "2025-12-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 43.2,
+    "temp_max": 33.3
+   },
+   "2025-12-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.7,
+    "temp_max": 36.9
+   },
+   "2025-12-31": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.0,
+    "temp_max": 38.7
+   },
+   "2026-01-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 48.2,
+    "temp_max": 31.0
+   },
+   "2026-01-02": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 43.9,
+    "temp_max": 27.8
+   },
+   "2026-01-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 58.0,
+    "temp_max": 23.8
+   },
+   "2026-01-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.8,
+    "temp_max": 25.1
+   },
+   "2026-01-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.0,
+    "temp_max": 27.2
+   },
+   "2026-01-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.0,
+    "temp_max": 30.6
+   },
+   "2026-01-07": {
+    "lluvia_mm": 3.4,
+    "rafaga_kmh": 60.8,
+    "temp_max": 27.1
+   },
+   "2026-01-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 54.7,
+    "temp_max": 23.2
+   },
+   "2026-01-09": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 50.0,
+    "temp_max": 23.9
+   },
+   "2026-01-10": {
+    "lluvia_mm": 12.2,
+    "rafaga_kmh": 53.3,
+    "temp_max": 21.8
+   },
+   "2026-01-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.8,
+    "temp_max": 28.9
+   },
+   "2026-01-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 35.1
+   },
+   "2026-01-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 46.1,
+    "temp_max": 31.8
+   },
+   "2026-01-14": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 38.5,
+    "temp_max": 32.5
+   },
+   "2026-01-15": {
+    "lluvia_mm": 16.5,
+    "rafaga_kmh": 57.6,
+    "temp_max": 32.8
+   },
+   "2026-01-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.6,
+    "temp_max": 28.3
+   },
+   "2026-01-17": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 43.9,
+    "temp_max": 32.8
+   },
+   "2026-01-18": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 54.0,
+    "temp_max": 26.8
+   },
+   "2026-01-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 44.6,
+    "temp_max": 23.3
+   },
+   "2026-01-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.4,
+    "temp_max": 27.1
+   },
+   "2026-01-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.8,
+    "temp_max": 29.0
+   },
+   "2026-01-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 44.6,
+    "temp_max": 28.9
+   },
+   "2026-01-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.4,
+    "temp_max": 31.1
+   },
+   "2026-01-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.3,
+    "temp_max": 30.9
+   },
+   "2026-01-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.3,
+    "temp_max": 31.6
+   },
+   "2026-01-26": {
+    "lluvia_mm": 7.6,
+    "rafaga_kmh": 43.6,
+    "temp_max": 34.5
+   },
+   "2026-01-27": {
+    "lluvia_mm": 1.6,
+    "rafaga_kmh": 39.6,
+    "temp_max": 29.8
+   },
+   "2026-01-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.4,
+    "temp_max": 30.0
+   },
+   "2026-01-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 48.2,
+    "temp_max": 28.3
+   },
+   "2026-01-30": {
+    "lluvia_mm": 3.2,
+    "rafaga_kmh": 50.4,
+    "temp_max": 27.7
+   },
+   "2026-01-31": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 45.4,
+    "temp_max": 27.4
+   },
+   "2026-02-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.0,
+    "temp_max": 29.5
+   },
+   "2026-02-02": {
+    "lluvia_mm": 2.4,
+    "rafaga_kmh": 33.5,
+    "temp_max": 32.8
+   },
+   "2026-02-03": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 43.9,
+    "temp_max": 35.1
+   },
+   "2026-02-04": {
+    "lluvia_mm": 1.2,
+    "rafaga_kmh": 46.1,
+    "temp_max": 28.5
+   },
+   "2026-02-05": {
+    "lluvia_mm": 21.2,
+    "rafaga_kmh": 39.2,
+    "temp_max": 28.1
+   },
+   "2026-02-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.6,
+    "temp_max": 29.5
+   },
+   "2026-02-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.0,
+    "temp_max": 31.9
+   },
+   "2026-02-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 46.1,
+    "temp_max": 30.2
+   },
+   "2026-02-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.5,
+    "temp_max": 32.3
+   },
+   "2026-02-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.4,
+    "temp_max": 33.6
+   },
+   "2026-02-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 47.9,
+    "temp_max": 30.8
+   },
+   "2026-02-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.1,
+    "temp_max": 26.4
+   },
+   "2026-02-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 52.2,
+    "temp_max": 27.3
+   },
+   "2026-02-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 52.6,
+    "temp_max": 26.7
+   },
+   "2026-02-15": {
+    "lluvia_mm": 13.4,
+    "rafaga_kmh": 37.8,
+    "temp_max": 28.4
+   },
+   "2026-02-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.4,
+    "temp_max": 28.0
+   },
+   "2026-02-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.3,
+    "temp_max": 28.7
+   },
+   "2026-02-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.4,
+    "temp_max": 31.6
+   },
+   "2026-02-19": {
+    "lluvia_mm": 1.2,
+    "rafaga_kmh": 52.2,
+    "temp_max": 28.5
+   },
+   "2026-02-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.4,
+    "temp_max": 26.6
+   },
+   "2026-02-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 47.9,
+    "temp_max": 27.5
+   },
+   "2026-02-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.7,
+    "temp_max": 28.4
+   },
+   "2026-02-23": {
+    "lluvia_mm": 3.1,
+    "rafaga_kmh": 43.9,
+    "temp_max": 27.9
+   },
+   "2026-02-24": {
+    "lluvia_mm": 1.6,
+    "rafaga_kmh": 56.5,
+    "temp_max": 31.8
+   },
+   "2026-02-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 49.7,
+    "temp_max": 25.5
+   },
+   "2026-02-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.3,
+    "temp_max": 25.2
+   },
+   "2026-02-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.8,
+    "temp_max": 26.7
+   },
+   "2026-02-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.1,
+    "temp_max": 28.8
+   },
+   "2026-03-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.8,
+    "temp_max": 29.2
+   },
+   "2026-03-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.7,
+    "temp_max": 29.9
+   },
+   "2026-03-03": {
+    "lluvia_mm": 3.6,
+    "rafaga_kmh": 38.5,
+    "temp_max": 26.7
+   },
+   "2026-03-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.6,
+    "temp_max": 30.6
+   },
+   "2026-03-05": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 48.6,
+    "temp_max": 27.2
+   },
+   "2026-03-06": {
+    "lluvia_mm": 2.9,
+    "rafaga_kmh": 49.7,
+    "temp_max": 24.4
+   },
+   "2026-03-07": {
+    "lluvia_mm": 3.1,
+    "rafaga_kmh": 51.8,
+    "temp_max": 23.9
+   },
+   "2026-03-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 59.0,
+    "temp_max": 24.5
+   },
+   "2026-03-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 55.8,
+    "temp_max": 24.9
+   },
+   "2026-03-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.1,
+    "temp_max": 24.7
+   },
+   "2026-03-11": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 47.2,
+    "temp_max": 24.8
+   },
+   "2026-03-12": {
+    "lluvia_mm": 1.8,
+    "rafaga_kmh": 47.5,
+    "temp_max": 24.8
+   },
+   "2026-03-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.8,
+    "temp_max": 25.2
+   },
+   "2026-03-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.8,
+    "temp_max": 26.2
+   },
+   "2026-03-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.1,
+    "temp_max": 31.1
+   },
+   "2026-03-16": {
+    "lluvia_mm": 0.6,
+    "rafaga_kmh": 41.8,
+    "temp_max": 31.8
+   },
+   "2026-03-17": {
+    "lluvia_mm": 6.7,
+    "rafaga_kmh": 51.8,
+    "temp_max": 27.9
+   },
+   "2026-03-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 48.2,
+    "temp_max": 25.3
+   },
+   "2026-03-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.0,
+    "temp_max": 25.5
+   },
+   "2026-03-20": {
+    "lluvia_mm": 2.3,
+    "rafaga_kmh": 49.3,
+    "temp_max": 27.2
+   },
+   "2026-03-21": {
+    "lluvia_mm": 47.4,
+    "rafaga_kmh": 78.1,
+    "temp_max": 23.7
+   },
+   "2026-03-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.4,
+    "temp_max": 23.4
+   },
+   "2026-03-23": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 43.2,
+    "temp_max": 24.2
+   },
+   "2026-03-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.2,
+    "temp_max": 24.5
+   },
+   "2026-03-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.6,
+    "temp_max": 25.9
+   },
+   "2026-03-26": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 32.0,
+    "temp_max": 25.8
+   },
+   "2026-03-27": {
+    "lluvia_mm": 6.2,
+    "rafaga_kmh": 26.3,
+    "temp_max": 24.8
+   },
+   "2026-03-28": {
+    "lluvia_mm": 3.9,
+    "rafaga_kmh": 34.2,
+    "temp_max": 25.1
+   },
+   "2026-03-29": {
+    "lluvia_mm": 26.8,
+    "rafaga_kmh": 30.6,
+    "temp_max": 26.3
+   },
+   "2026-03-30": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 30.2,
+    "temp_max": 27.2
+   },
+   "2026-03-31": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 37.8,
+    "temp_max": 30.4
+   },
+   "2026-04-01": {
+    "lluvia_mm": 9.8,
+    "rafaga_kmh": 32.4,
+    "temp_max": 26.1
+   },
+   "2026-04-02": {
+    "lluvia_mm": 2.2,
+    "rafaga_kmh": 26.6,
+    "temp_max": 27.6
+   },
+   "2026-04-03": {
+    "lluvia_mm": 7.7,
+    "rafaga_kmh": 41.0,
+    "temp_max": 31.1
+   },
+   "2026-04-04": {
+    "lluvia_mm": 5.2,
+    "rafaga_kmh": 48.6,
+    "temp_max": 19.6
+   },
+   "2026-04-05": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 42.1,
+    "temp_max": 19.2
+   },
+   "2026-04-06": {
+    "lluvia_mm": 21.8,
+    "rafaga_kmh": 54.7,
+    "temp_max": 19.7
+   },
+   "2026-04-07": {
+    "lluvia_mm": 9.6,
+    "rafaga_kmh": 59.4,
+    "temp_max": 20.2
+   },
+   "2026-04-08": {
+    "lluvia_mm": 1.8,
+    "rafaga_kmh": 50.8,
+    "temp_max": 21.2
+   },
+   "2026-04-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.2,
+    "temp_max": 20.8
+   },
+   "2026-04-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 22.3
+   },
+   "2026-04-11": {
+    "lluvia_mm": 2.8,
+    "rafaga_kmh": 45.0,
+    "temp_max": 22.6
+   },
+   "2026-04-12": {
+    "lluvia_mm": 0.6,
+    "rafaga_kmh": 33.1,
+    "temp_max": 25.3
+   },
+   "2026-04-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.5,
+    "temp_max": 23.0
+   },
+   "2026-04-14": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 33.5,
+    "temp_max": 24.4
+   },
+   "2026-04-15": {
+    "lluvia_mm": 20.9,
+    "rafaga_kmh": 36.4,
+    "temp_max": 22.4
+   },
+   "2026-04-16": {
+    "lluvia_mm": 22.1,
+    "rafaga_kmh": 45.4,
+    "temp_max": 23.6
+   },
+   "2026-04-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.9,
+    "temp_max": 24.7
+   },
+   "2026-04-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.5,
+    "temp_max": 27.1
+   },
+   "2026-04-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.9,
+    "temp_max": 25.8
+   },
+   "2026-04-20": {
+    "lluvia_mm": 5.0,
+    "rafaga_kmh": 56.5,
+    "temp_max": 21.9
+   },
+   "2026-04-21": {
+    "lluvia_mm": 14.7,
+    "rafaga_kmh": 43.9,
+    "temp_max": 21.1
+   },
+   "2026-04-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.8,
+    "temp_max": 20.3
+   },
+   "2026-04-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.2,
+    "temp_max": 21.9
+   },
+   "2026-04-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.5,
+    "temp_max": 21.3
+   },
+   "2026-04-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.9,
+    "temp_max": 24.8
+   },
+   "2026-04-26": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 76.0,
+    "temp_max": 17.1
+   },
+   "2026-04-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 58.3,
+    "temp_max": 16.4
+   },
+   "2026-04-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.0,
+    "temp_max": 20.2
+   },
+   "2026-04-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 47.9,
+    "temp_max": 23.3
+   },
+   "2026-04-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.1,
+    "temp_max": 22.5
+   },
+   "2026-05-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 43.2,
+    "temp_max": 24.0
+   },
+   "2026-05-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 46.4,
+    "temp_max": 17.6
+   },
+   "2026-05-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.0,
+    "temp_max": 17.0
+   },
+   "2026-05-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.9,
+    "temp_max": 21.5
+   },
+   "2026-05-05": {
+    "lluvia_mm": 3.7,
+    "rafaga_kmh": 32.4,
+    "temp_max": 22.4
+   },
+   "2026-05-06": {
+    "lluvia_mm": 45.5,
+    "rafaga_kmh": 62.6,
+    "temp_max": 23.9
+   },
+   "2026-05-07": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 52.6,
+    "temp_max": 20.2
+   },
+   "2026-05-08": {
+    "lluvia_mm": 1.1,
+    "rafaga_kmh": 61.9,
+    "temp_max": 12.8
+   },
+   "2026-05-09": {
+    "lluvia_mm": 3.0,
+    "rafaga_kmh": 61.9,
+    "temp_max": 12.2
+   },
+   "2026-05-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.0,
+    "temp_max": 15.0
+   },
+   "2026-05-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.6,
+    "temp_max": 16.7
+   },
+   "2026-05-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.5,
+    "temp_max": 21.1
+   },
+   "2026-05-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.5,
+    "temp_max": 15.1
+   },
+   "2026-05-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 16.4
+   },
+   "2026-05-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.4,
+    "temp_max": 16.2
+   },
+   "2026-05-16": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 38.2,
+    "temp_max": 13.7
+   },
+   "2026-05-17": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 36.7,
+    "temp_max": 13.6
+   },
+   "2026-05-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.2,
+    "temp_max": 15.9
+   },
+   "2026-05-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.2,
+    "temp_max": 17.3
+   },
+   "2026-05-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.6,
+    "temp_max": 14.2
+   },
+   "2026-05-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.2,
+    "temp_max": 12.3
+   },
+   "2026-05-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.9,
+    "temp_max": 12.1
+   },
+   "2026-05-23": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 28.4,
+    "temp_max": 13.6
+   },
+   "2026-05-24": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 27.7,
+    "temp_max": 14.6
+   },
+   "2026-05-25": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 20.2,
+    "temp_max": 15.9
+   },
+   "2026-05-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 19.1,
+    "temp_max": 14.3
+   },
+   "2026-05-27": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 29.9,
+    "temp_max": 13.9
+   },
+   "2026-05-28": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 31.0,
+    "temp_max": 14.1
+   },
+   "2026-05-29": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 25.9,
+    "temp_max": 14.0
+   },
+   "2026-05-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 15.8,
+    "temp_max": 15.2
+   },
+   "2026-05-31": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 16.6,
+    "temp_max": 16.0
+   },
+   "2026-06-01": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 32.4,
+    "temp_max": 13.6
+   },
+   "2026-06-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.8,
+    "temp_max": 14.8
+   },
+   "2026-06-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.7,
+    "temp_max": 16.6
+   },
+   "2026-06-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.4,
+    "temp_max": 15.3
+   },
+   "2026-06-05": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 20.2,
+    "temp_max": 17.9
+   },
+   "2026-06-06": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 19.8,
+    "temp_max": 17.2
+   },
+   "2026-06-07": {
+    "lluvia_mm": 2.8,
+    "rafaga_kmh": 37.1,
+    "temp_max": 15.4
+   },
+   "2026-06-08": {
+    "lluvia_mm": 24.6,
+    "rafaga_kmh": 35.6,
+    "temp_max": 14.0
+   },
+   "2026-06-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 17.6,
+    "temp_max": 13.0
+   },
+   "2026-06-10": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 17.6,
+    "temp_max": 14.0
+   },
+   "2026-06-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 15.5,
+    "temp_max": 16.5
+   },
+   "2026-06-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.9,
+    "temp_max": 14.6
+   },
+   "2026-06-13": {
+    "lluvia_mm": 3.0,
+    "rafaga_kmh": 47.2,
+    "temp_max": 14.4
+   },
+   "2026-06-14": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 35.6,
+    "temp_max": 9.9
+   },
+   "2026-06-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.3,
+    "temp_max": 13.4
+   },
+   "2026-06-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.2,
+    "temp_max": 17.9
+   },
+   "2026-06-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.2,
+    "temp_max": 13.3
+   },
+   "2026-06-18": {
+    "lluvia_mm": 9.1,
+    "rafaga_kmh": 34.2,
+    "temp_max": 12.7
+   },
+   "2026-06-19": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 41.8,
+    "temp_max": 14.4
+   },
+   "2026-06-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.6,
+    "temp_max": 14.3
+   },
+   "2026-06-21": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 24.5,
+    "temp_max": 14.0
+   },
+   "2026-06-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.2,
+    "temp_max": 11.5
+   },
+   "2026-06-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 43.6,
+    "temp_max": 12.0
+   },
+   "2026-06-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.9,
+    "temp_max": 10.6
+   },
+   "2026-06-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.4,
+    "temp_max": 11.9
+   },
+   "2026-06-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.4,
+    "temp_max": 12.4
+   },
+   "2026-06-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.2,
+    "temp_max": 15.0
+   },
+   "2026-06-28": {
+    "lluvia_mm": 5.9,
+    "rafaga_kmh": 37.1,
+    "temp_max": 14.2
+   },
+   "2026-06-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.0,
+    "temp_max": 14.8
+   },
+   "2026-06-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.3,
+    "temp_max": 13.2
+   },
+   "2026-07-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.8,
+    "temp_max": 13.7
+   },
+   "2026-07-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.7,
+    "temp_max": 8.1
+   },
+   "2026-07-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.3,
+    "temp_max": 9.1
+   },
+   "2026-07-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.4,
+    "temp_max": 9.7
+   },
+   "2026-07-05": {
+    "lluvia_mm": 4.7,
+    "rafaga_kmh": 23.0,
+    "temp_max": 9.4
+   },
+   "2026-07-06": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 33.1,
+    "temp_max": 10.9
+   },
+   "2026-07-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.1,
+    "temp_max": 16.2
+   },
+   "2026-07-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.8,
+    "temp_max": 14.8
+   },
+   "2026-07-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 17.5
+   },
+   "2026-07-10": {
+    "lluvia_mm": 1.4,
+    "rafaga_kmh": 24.8,
+    "temp_max": 12.6
+   },
+   "2026-07-11": {
+    "lluvia_mm": 1.1,
+    "rafaga_kmh": 38.5,
+    "temp_max": 13.1
+   },
+   "2026-07-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.7,
+    "temp_max": 11.2
+   },
+   "2026-07-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 9.7
+   },
+   "2026-07-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.0,
+    "temp_max": 13.9
+   },
+   "2026-07-15": {
+    "lluvia_mm": 0.6,
+    "rafaga_kmh": 34.2,
+    "temp_max": 16.9
+   },
+   "2026-07-16": {
+    "lluvia_mm": 0.9,
+    "rafaga_kmh": 36.7,
+    "temp_max": 20.2
+   },
+   "2026-07-17": {
+    "lluvia_mm": 8.7,
+    "rafaga_kmh": 41.4,
+    "temp_max": 23.8
+   },
+   "2026-07-18": {
+    "lluvia_mm": 5.9,
+    "rafaga_kmh": 33.8,
+    "temp_max": 19.0
+   },
+   "2026-07-19": {
+    "lluvia_mm": 20.5,
+    "rafaga_kmh": 51.1,
+    "temp_max": 12.7
+   },
+   "2026-07-20": {
+    "lluvia_mm": 9.2,
+    "rafaga_kmh": 50.4,
+    "temp_max": 13.7
+   },
+   "2026-07-21": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 36.7,
+    "temp_max": 13.0
+   },
+   "2026-07-22": {
+    "lluvia_mm": 2.0,
+    "rafaga_kmh": 34.6,
+    "temp_max": 13.3
+   },
+   "2026-07-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.3,
+    "temp_max": 13.5
+   },
+   "2026-07-24": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 29.2,
+    "temp_max": 14.9
+   },
+   "2026-07-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 21.6,
+    "temp_max": 13.3
+   },
+   "2026-07-26": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 21.6,
+    "temp_max": 17.2
+   },
+   "2026-07-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.8,
+    "temp_max": 16.3
+   },
+   "2026-07-28": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 42.8,
+    "temp_max": 15.6
+   },
+   "2026-07-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.4,
+    "temp_max": 14.4
+   },
+   "2026-07-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.9,
+    "temp_max": 15.3
+   },
+   "2026-07-31": {
+    "lluvia_mm": 36.8,
+    "rafaga_kmh": 55.1,
+    "temp_max": 20.9
+   },
+   "2026-08-01": {
+    "lluvia_mm": 9.4,
+    "rafaga_kmh": 33.1,
+    "temp_max": 18.5
+   },
+   "2026-08-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.9,
+    "temp_max": 16.2
+   },
+   "2026-08-03": {
+    "lluvia_mm": 2.4,
+    "rafaga_kmh": 32.8,
+    "temp_max": 15.7
+   },
+   "2026-08-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.0,
+    "temp_max": 14.2
+   },
+   "2026-08-05": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 27.4,
+    "temp_max": 16.4
+   },
+   "2026-08-06": {
+    "lluvia_mm": 23.6,
+    "rafaga_kmh": 69.5,
+    "temp_max": 14.2
+   },
+   "2026-08-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 46.8,
+    "temp_max": 12.5
+   },
+   "2026-08-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.4,
+    "temp_max": 12.6
+   },
+   "2026-08-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.6,
+    "temp_max": 13.2
+   },
+   "2026-08-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.8,
+    "temp_max": 11.3
+   },
+   "2026-08-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 48.2,
+    "temp_max": 10.6
+   },
+   "2026-08-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 46.1,
+    "temp_max": 12.0
+   },
+   "2026-08-13": {
+    "lluvia_mm": 2.1,
+    "rafaga_kmh": 45.7,
+    "temp_max": 10.6
+   },
+   "2026-08-14": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 42.5,
+    "temp_max": 13.5
+   },
+   "2026-08-15": {
+    "lluvia_mm": 7.6,
+    "rafaga_kmh": 36.0,
+    "temp_max": 15.3
+   },
+   "2026-08-16": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 30.2,
+    "temp_max": 17.7
+   },
+   "2026-08-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 47.2,
+    "temp_max": 14.7
+   },
+   "2026-08-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 44.6,
+    "temp_max": 12.5
+   },
+   "2026-08-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.9,
+    "temp_max": 13.1
+   },
+   "2026-08-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 44.3,
+    "temp_max": 17.9
+   },
+   "2026-08-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.0,
+    "temp_max": 11.5
+   },
+   "2026-08-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.8,
+    "temp_max": 13.4
+   },
+   "2026-08-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.8,
+    "temp_max": 12.6
+   },
+   "2026-08-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.8,
+    "temp_max": 10.8
+   },
+   "2026-08-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.6,
+    "temp_max": 13.1
+   },
+   "2026-08-26": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 31.7,
+    "temp_max": 15.5
+   },
+   "2026-08-27": {
+    "lluvia_mm": 15.2,
+    "rafaga_kmh": 37.1,
+    "temp_max": 15.4
+   },
+   "2026-08-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.6,
+    "temp_max": 15.9
+   },
+   "2026-08-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.1,
+    "temp_max": 16.3
+   },
+   "2026-08-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.8,
+    "temp_max": 18.5
+   },
+   "2026-08-31": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 32.8,
+    "temp_max": 16.7
+   },
+   "2026-09-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.6,
+    "temp_max": 17.6
+   },
+   "2026-09-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.5,
+    "temp_max": 22.4
+   },
+   "2026-09-03": {
+    "lluvia_mm": 3.3,
+    "rafaga_kmh": 51.5,
+    "temp_max": 18.6
+   },
+   "2026-09-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.0,
+    "temp_max": 16.9
+   },
+   "2026-09-05": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 49.0,
+    "temp_max": 12.0
+   },
+   "2026-09-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.3,
+    "temp_max": 10.5
+   },
+   "2026-09-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.5,
+    "temp_max": 11.8
+   },
+   "2026-09-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.8,
+    "temp_max": 16.6
+   },
+   "2026-09-09": {
+    "lluvia_mm": 2.4,
+    "rafaga_kmh": 26.6,
+    "temp_max": 18.4
+   },
+   "2026-09-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.6,
+    "temp_max": 19.0
+   },
+   "2026-09-11": {
+    "lluvia_mm": 0.9,
+    "rafaga_kmh": 31.7,
+    "temp_max": 18.2
+   },
+   "2026-09-12": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 46.4,
+    "temp_max": 13.0
+   },
+   "2026-09-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.8,
+    "temp_max": 11.2
+   },
+   "2026-09-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.0,
+    "temp_max": 13.6
+   },
+   "2026-09-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.0,
+    "temp_max": 20.2
+   },
+   "2026-09-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 43.9,
+    "temp_max": 12.9
+   },
+   "2026-09-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 23.2
+   },
+   "2026-09-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.4,
+    "temp_max": 21.0
+   },
+   "2026-09-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.1,
+    "temp_max": 21.0
+   },
+   "2026-09-20": {
+    "lluvia_mm": 4.0,
+    "rafaga_kmh": 56.9,
+    "temp_max": 23.0
+   },
+   "2026-09-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 79.2,
+    "temp_max": 16.1
+   },
+   "2026-09-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.8,
+    "temp_max": 12.5
+   },
+   "2026-09-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 44.3,
+    "temp_max": 16.8
+   },
+   "2026-09-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.1,
+    "temp_max": 21.4
+   },
+   "2026-09-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.6,
+    "temp_max": 25.8
+   },
+   "2026-09-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 47.5,
+    "temp_max": 21.0
+   },
+   "2026-09-27": {
+    "lluvia_mm": 20.1,
+    "rafaga_kmh": 53.6,
+    "temp_max": 16.9
+   },
+   "2026-09-28": {
+    "lluvia_mm": 15.1,
+    "rafaga_kmh": 43.2,
+    "temp_max": 19.3
+   },
+   "2026-09-29": {
+    "lluvia_mm": 20.4,
+    "rafaga_kmh": 60.1,
+    "temp_max": 19.9
+   },
+   "2026-09-30": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 31.7,
+    "temp_max": 17.6
+   },
+   "2026-10-01": {
+    "lluvia_mm": 1.7,
+    "rafaga_kmh": 49.0,
+    "temp_max": 14.6
+   },
+   "2026-10-02": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 39.2,
+    "temp_max": 16.5
+   },
+   "2026-10-03": {
+    "lluvia_mm": 10.5,
+    "rafaga_kmh": 42.5,
+    "temp_max": 16.9
+   },
+   "2026-10-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 22.1
+   },
+   "2026-10-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.4,
+    "temp_max": 20.7
+   },
+   "2026-10-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.5,
+    "temp_max": 19.7
+   },
+   "2026-10-07": {
+    "lluvia_mm": 13.3,
+    "rafaga_kmh": 50.0,
+    "temp_max": 19.1
+   },
+   "2026-10-08": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 42.5,
+    "temp_max": 18.2
+   },
+   "2026-10-09": {
+    "lluvia_mm": 2.7,
+    "rafaga_kmh": 49.7,
+    "temp_max": 16.3
+   },
+   "2026-10-10": {
+    "lluvia_mm": 3.2,
+    "rafaga_kmh": 41.4,
+    "temp_max": 16.7
+   },
+   "2026-10-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.2,
+    "temp_max": 15.8
+   },
+   "2026-10-12": {
+    "lluvia_mm": 1.5,
+    "rafaga_kmh": 45.0,
+    "temp_max": 15.6
+   },
+   "2026-10-13": {
+    "lluvia_mm": 3.1,
+    "rafaga_kmh": 47.2,
+    "temp_max": 18.6
+   },
+   "2026-10-14": {
+    "lluvia_mm": 1.9,
+    "rafaga_kmh": 32.4,
+    "temp_max": 20.3
+   },
+   "2026-10-15": {
+    "lluvia_mm": 19.2,
+    "rafaga_kmh": 47.5,
+    "temp_max": 18.5
+   },
+   "2026-10-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.2,
+    "temp_max": 15.4
+   },
+   "2026-10-17": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 42.1,
+    "temp_max": 12.9
+   },
+   "2026-10-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.6,
+    "temp_max": 16.0
+   },
+   "2026-10-19": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 32.4,
+    "temp_max": 16.6
+   },
+   "2026-10-20": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 42.8,
+    "temp_max": 19.5
+   },
+   "2026-10-21": {
+    "lluvia_mm": 1.4,
+    "rafaga_kmh": 51.8,
+    "temp_max": 19.5
+   },
+   "2026-10-22": {
+    "lluvia_mm": 4.0,
+    "rafaga_kmh": 42.8,
+    "temp_max": 20.8
+   },
+   "2026-10-23": {
+    "lluvia_mm": 2.3,
+    "rafaga_kmh": 41.4,
+    "temp_max": 24.5
+   },
+   "2026-10-24": {
+    "lluvia_mm": 2.4,
+    "rafaga_kmh": 45.0,
+    "temp_max": 17.4
+   },
+   "2026-10-25": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 42.1,
+    "temp_max": 16.1
+   },
+   "2026-10-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.8,
+    "temp_max": 15.8
+   },
+   "2026-10-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.0,
+    "temp_max": 18.4
+   },
+   "2026-10-28": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 33.1,
+    "temp_max": 19.9
+   },
+   "2026-10-29": {
+    "lluvia_mm": 1.8,
+    "rafaga_kmh": 32.4,
+    "temp_max": 22.4
+   },
+   "2026-10-30": {
+    "lluvia_mm": 13.1,
+    "rafaga_kmh": 39.2,
+    "temp_max": 20.7
+   },
+   "2026-10-31": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 31.7,
+    "temp_max": 22.5
+   },
+   "2026-11-01": {
+    "lluvia_mm": 2.5,
+    "rafaga_kmh": 29.5,
+    "temp_max": 24.6
+   },
+   "2026-11-02": {
+    "lluvia_mm": 7.4,
+    "rafaga_kmh": 30.2,
+    "temp_max": 25.5
+   },
+   "2026-11-03": {
+    "lluvia_mm": 10.9,
+    "rafaga_kmh": 33.8,
+    "temp_max": 20.8
+   },
+   "2026-11-04": {
+    "lluvia_mm": 2.5,
+    "rafaga_kmh": 43.6,
+    "temp_max": 25.0
+   },
+   "2026-11-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.3,
+    "temp_max": 26.6
+   },
+   "2026-11-06": {
+    "lluvia_mm": 3.2,
+    "rafaga_kmh": 62.6,
+    "temp_max": 26.1
+   },
+   "2026-11-07": {
+    "lluvia_mm": 2.2,
+    "rafaga_kmh": 52.6,
+    "temp_max": 18.7
+   },
+   "2026-11-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.1,
+    "temp_max": 19.5
+   },
+   "2026-11-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 44.3,
+    "temp_max": 24.3
+   },
+   "2026-11-10": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 41.8,
+    "temp_max": 26.2
+   },
+   "2026-11-11": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 42.5,
+    "temp_max": 27.6
+   },
+   "2026-11-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.3,
+    "temp_max": 28.8
+   },
+   "2026-11-13": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 41.0,
+    "temp_max": 26.0
+   },
+   "2026-11-14": {
+    "lluvia_mm": 2.9,
+    "rafaga_kmh": 37.4,
+    "temp_max": 28.7
+   },
+   "2026-11-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.8,
+    "temp_max": 25.5
+   },
+   "2026-11-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.1,
+    "temp_max": 27.9
+   },
+   "2026-11-17": {
+    "lluvia_mm": 23.0,
+    "rafaga_kmh": 48.2,
+    "temp_max": 26.5
+   },
+   "2026-11-18": {
+    "lluvia_mm": 5.0,
+    "rafaga_kmh": 46.4,
+    "temp_max": 25.3
+   },
+   "2026-11-19": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 36.4,
+    "temp_max": 29.0
+   },
+   "2026-11-20": {
+    "lluvia_mm": 4.8,
+    "rafaga_kmh": 46.8,
+    "temp_max": 28.1
+   },
+   "2026-11-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.1,
+    "temp_max": 28.7
+   },
+   "2026-11-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.7,
+    "temp_max": 27.4
+   },
+   "2026-11-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.0,
+    "temp_max": 29.6
+   },
+   "2026-11-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 53.3,
+    "temp_max": 30.0
+   },
+   "2026-11-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 51.1,
+    "temp_max": 29.5
+   },
+   "2026-11-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 49.3,
+    "temp_max": 25.2
+   },
+   "2026-11-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.4,
+    "temp_max": 29.8
+   },
+   "2026-11-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 43.9,
+    "temp_max": 31.9
+   }
+  },
+  "Córdoba": {
+   "2025-12-01": {
+    "lluvia_mm": 3.4,
+    "rafaga_kmh": 44.3,
+    "temp_max": 24.3
+   },
+   "2025-12-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.0,
+    "temp_max": 26.5
+   },
+   "2025-12-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 31.5
+   },
+   "2025-12-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.6,
+    "temp_max": 35.6
+   },
+   "2025-12-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.6,
+    "temp_max": 36.6
+   },
+   "2025-12-06": {
+    "lluvia_mm": 3.9,
+    "rafaga_kmh": 48.6,
+    "temp_max": 27.9
+   },
+   "2025-12-07": {
+    "lluvia_mm": 13.4,
+    "rafaga_kmh": 38.2,
+    "temp_max": 22.6
+   },
+   "2025-12-08": {
+    "lluvia_mm": 1.2,
+    "rafaga_kmh": 38.2,
+    "temp_max": 26.1
+   },
+   "2025-12-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.8,
+    "temp_max": 28.9
+   },
+   "2025-12-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.5,
+    "temp_max": 33.0
+   },
+   "2025-12-11": {
+    "lluvia_mm": 2.2,
+    "rafaga_kmh": 54.4,
+    "temp_max": 29.9
+   },
+   "2025-12-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.9,
+    "temp_max": 34.8
+   },
+   "2025-12-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 48.6,
+    "temp_max": 35.8
+   },
+   "2025-12-14": {
+    "lluvia_mm": 3.6,
+    "rafaga_kmh": 56.2,
+    "temp_max": 26.3
+   },
+   "2025-12-15": {
+    "lluvia_mm": 3.9,
+    "rafaga_kmh": 33.5,
+    "temp_max": 25.4
+   },
+   "2025-12-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.1,
+    "temp_max": 29.3
+   },
+   "2025-12-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 56.2,
+    "temp_max": 31.7
+   },
+   "2025-12-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.8,
+    "temp_max": 34.0
+   },
+   "2025-12-19": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 50.4,
+    "temp_max": 35.0
+   },
+   "2025-12-20": {
+    "lluvia_mm": 2.8,
+    "rafaga_kmh": 39.2,
+    "temp_max": 29.5
+   },
+   "2025-12-21": {
+    "lluvia_mm": 3.3,
+    "rafaga_kmh": 28.4,
+    "temp_max": 30.4
+   },
+   "2025-12-22": {
+    "lluvia_mm": 1.3,
+    "rafaga_kmh": 30.6,
+    "temp_max": 27.7
+   },
+   "2025-12-23": {
+    "lluvia_mm": 2.2,
+    "rafaga_kmh": 35.3,
+    "temp_max": 31.5
+   },
+   "2025-12-24": {
+    "lluvia_mm": 0.9,
+    "rafaga_kmh": 36.0,
+    "temp_max": 34.6
+   },
+   "2025-12-25": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 26.6,
+    "temp_max": 30.7
+   },
+   "2025-12-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.7,
+    "temp_max": 33.0
+   },
+   "2025-12-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 63.7,
+    "temp_max": 32.1
+   },
+   "2025-12-28": {
+    "lluvia_mm": 1.9,
+    "rafaga_kmh": 33.5,
+    "temp_max": 32.8
+   },
+   "2025-12-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.2,
+    "temp_max": 31.8
+   },
+   "2025-12-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.8,
+    "temp_max": 34.5
+   },
+   "2025-12-31": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 43.9,
+    "temp_max": 36.0
+   },
+   "2026-01-01": {
+    "lluvia_mm": 0.9,
+    "rafaga_kmh": 30.6,
+    "temp_max": 35.5
+   },
+   "2026-01-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.7,
+    "temp_max": 30.7
+   },
+   "2026-01-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 46.4,
+    "temp_max": 28.4
+   },
+   "2026-01-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.1,
+    "temp_max": 29.6
+   },
+   "2026-01-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 48.2,
+    "temp_max": 31.7
+   },
+   "2026-01-06": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 49.0,
+    "temp_max": 34.1
+   },
+   "2026-01-07": {
+    "lluvia_mm": 2.4,
+    "rafaga_kmh": 51.5,
+    "temp_max": 31.7
+   },
+   "2026-01-08": {
+    "lluvia_mm": 46.3,
+    "rafaga_kmh": 37.1,
+    "temp_max": 23.4
+   },
+   "2026-01-09": {
+    "lluvia_mm": 2.9,
+    "rafaga_kmh": 34.2,
+    "temp_max": 23.3
+   },
+   "2026-01-10": {
+    "lluvia_mm": 1.2,
+    "rafaga_kmh": 32.4,
+    "temp_max": 26.4
+   },
+   "2026-01-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.4,
+    "temp_max": 30.5
+   },
+   "2026-01-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 48.6,
+    "temp_max": 31.6
+   },
+   "2026-01-13": {
+    "lluvia_mm": 7.4,
+    "rafaga_kmh": 35.3,
+    "temp_max": 29.5
+   },
+   "2026-01-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.2,
+    "temp_max": 30.3
+   },
+   "2026-01-15": {
+    "lluvia_mm": 2.5,
+    "rafaga_kmh": 40.3,
+    "temp_max": 27.8
+   },
+   "2026-01-16": {
+    "lluvia_mm": 0.9,
+    "rafaga_kmh": 34.6,
+    "temp_max": 30.3
+   },
+   "2026-01-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.6,
+    "temp_max": 32.8
+   },
+   "2026-01-18": {
+    "lluvia_mm": 4.6,
+    "rafaga_kmh": 45.7,
+    "temp_max": 25.3
+   },
+   "2026-01-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.4,
+    "temp_max": 24.9
+   },
+   "2026-01-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.0,
+    "temp_max": 29.1
+   },
+   "2026-01-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 50.4,
+    "temp_max": 30.9
+   },
+   "2026-01-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 50.8,
+    "temp_max": 31.8
+   },
+   "2026-01-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 44.3,
+    "temp_max": 35.0
+   },
+   "2026-01-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.6,
+    "temp_max": 32.3
+   },
+   "2026-01-25": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 45.0,
+    "temp_max": 33.9
+   },
+   "2026-01-26": {
+    "lluvia_mm": 10.3,
+    "rafaga_kmh": 47.2,
+    "temp_max": 26.5
+   },
+   "2026-01-27": {
+    "lluvia_mm": 18.2,
+    "rafaga_kmh": 19.8,
+    "temp_max": 26.2
+   },
+   "2026-01-28": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 25.6,
+    "temp_max": 31.4
+   },
+   "2026-01-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.7,
+    "temp_max": 34.8
+   },
+   "2026-01-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.4,
+    "temp_max": 33.6
+   },
+   "2026-01-31": {
+    "lluvia_mm": 1.3,
+    "rafaga_kmh": 35.6,
+    "temp_max": 32.8
+   },
+   "2026-02-01": {
+    "lluvia_mm": 30.1,
+    "rafaga_kmh": 32.4,
+    "temp_max": 25.6
+   },
+   "2026-02-02": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 36.7,
+    "temp_max": 30.5
+   },
+   "2026-02-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.2,
+    "temp_max": 34.7
+   },
+   "2026-02-04": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 56.5,
+    "temp_max": 28.4
+   },
+   "2026-02-05": {
+    "lluvia_mm": 2.1,
+    "rafaga_kmh": 34.9,
+    "temp_max": 27.1
+   },
+   "2026-02-06": {
+    "lluvia_mm": 12.5,
+    "rafaga_kmh": 31.0,
+    "temp_max": 24.0
+   },
+   "2026-02-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 28.0
+   },
+   "2026-02-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.2,
+    "temp_max": 29.5
+   },
+   "2026-02-09": {
+    "lluvia_mm": 11.8,
+    "rafaga_kmh": 48.2,
+    "temp_max": 26.1
+   },
+   "2026-02-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.4,
+    "temp_max": 29.6
+   },
+   "2026-02-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 64.1,
+    "temp_max": 24.9
+   },
+   "2026-02-12": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 31.7,
+    "temp_max": 26.5
+   },
+   "2026-02-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 26.7
+   },
+   "2026-02-14": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 47.9,
+    "temp_max": 29.2
+   },
+   "2026-02-15": {
+    "lluvia_mm": 9.5,
+    "rafaga_kmh": 55.8,
+    "temp_max": 28.6
+   },
+   "2026-02-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.0,
+    "temp_max": 26.5
+   },
+   "2026-02-17": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 25.6,
+    "temp_max": 30.5
+   },
+   "2026-02-18": {
+    "lluvia_mm": 3.8,
+    "rafaga_kmh": 32.4,
+    "temp_max": 31.2
+   },
+   "2026-02-19": {
+    "lluvia_mm": 7.9,
+    "rafaga_kmh": 52.9,
+    "temp_max": 27.3
+   },
+   "2026-02-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.2,
+    "temp_max": 29.2
+   },
+   "2026-02-21": {
+    "lluvia_mm": 1.2,
+    "rafaga_kmh": 28.4,
+    "temp_max": 26.2
+   },
+   "2026-02-22": {
+    "lluvia_mm": 2.9,
+    "rafaga_kmh": 31.0,
+    "temp_max": 28.3
+   },
+   "2026-02-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.5,
+    "temp_max": 29.6
+   },
+   "2026-02-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 46.1,
+    "temp_max": 32.3
+   },
+   "2026-02-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.2,
+    "temp_max": 25.6
+   },
+   "2026-02-26": {
+    "lluvia_mm": 9.2,
+    "rafaga_kmh": 42.1,
+    "temp_max": 23.3
+   },
+   "2026-02-27": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 41.4,
+    "temp_max": 27.5
+   },
+   "2026-02-28": {
+    "lluvia_mm": 1.1,
+    "rafaga_kmh": 28.1,
+    "temp_max": 28.9
+   },
+   "2026-03-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 54.0,
+    "temp_max": 30.8
+   },
+   "2026-03-02": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 58.3,
+    "temp_max": 32.8
+   },
+   "2026-03-03": {
+    "lluvia_mm": 6.4,
+    "rafaga_kmh": 46.1,
+    "temp_max": 24.6
+   },
+   "2026-03-04": {
+    "lluvia_mm": 4.6,
+    "rafaga_kmh": 24.8,
+    "temp_max": 28.3
+   },
+   "2026-03-05": {
+    "lluvia_mm": 35.3,
+    "rafaga_kmh": 30.6,
+    "temp_max": 23.2
+   },
+   "2026-03-06": {
+    "lluvia_mm": 12.2,
+    "rafaga_kmh": 33.5,
+    "temp_max": 23.7
+   },
+   "2026-03-07": {
+    "lluvia_mm": 2.4,
+    "rafaga_kmh": 24.8,
+    "temp_max": 24.6
+   },
+   "2026-03-08": {
+    "lluvia_mm": 8.5,
+    "rafaga_kmh": 29.5,
+    "temp_max": 22.0
+   },
+   "2026-03-09": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 19.8,
+    "temp_max": 23.9
+   },
+   "2026-03-10": {
+    "lluvia_mm": 4.5,
+    "rafaga_kmh": 24.5,
+    "temp_max": 24.0
+   },
+   "2026-03-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.8,
+    "temp_max": 25.1
+   },
+   "2026-03-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 21.6,
+    "temp_max": 25.7
+   },
+   "2026-03-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 27.7
+   },
+   "2026-03-14": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 27.7,
+    "temp_max": 24.1
+   },
+   "2026-03-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 57.6,
+    "temp_max": 27.9
+   },
+   "2026-03-16": {
+    "lluvia_mm": 2.2,
+    "rafaga_kmh": 33.5,
+    "temp_max": 28.1
+   },
+   "2026-03-17": {
+    "lluvia_mm": 5.4,
+    "rafaga_kmh": 54.7,
+    "temp_max": 27.6
+   },
+   "2026-03-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.2,
+    "temp_max": 26.5
+   },
+   "2026-03-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.5,
+    "temp_max": 28.8
+   },
+   "2026-03-20": {
+    "lluvia_mm": 4.0,
+    "rafaga_kmh": 44.3,
+    "temp_max": 28.0
+   },
+   "2026-03-21": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 55.1,
+    "temp_max": 22.1
+   },
+   "2026-03-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 47.2,
+    "temp_max": 22.8
+   },
+   "2026-03-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 52.9,
+    "temp_max": 21.3
+   },
+   "2026-03-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 48.2,
+    "temp_max": 25.8
+   },
+   "2026-03-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.6,
+    "temp_max": 24.1
+   },
+   "2026-03-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 24.5
+   },
+   "2026-03-27": {
+    "lluvia_mm": 2.1,
+    "rafaga_kmh": 23.8,
+    "temp_max": 23.8
+   },
+   "2026-03-28": {
+    "lluvia_mm": 6.1,
+    "rafaga_kmh": 33.5,
+    "temp_max": 27.7
+   },
+   "2026-03-29": {
+    "lluvia_mm": 1.3,
+    "rafaga_kmh": 40.0,
+    "temp_max": 30.5
+   },
+   "2026-03-30": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 43.2,
+    "temp_max": 32.0
+   },
+   "2026-03-31": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 43.2,
+    "temp_max": 33.2
+   },
+   "2026-04-01": {
+    "lluvia_mm": 1.8,
+    "rafaga_kmh": 38.5,
+    "temp_max": 32.7
+   },
+   "2026-04-02": {
+    "lluvia_mm": 16.9,
+    "rafaga_kmh": 26.3,
+    "temp_max": 23.8
+   },
+   "2026-04-03": {
+    "lluvia_mm": 4.3,
+    "rafaga_kmh": 33.5,
+    "temp_max": 28.5
+   },
+   "2026-04-04": {
+    "lluvia_mm": 37.9,
+    "rafaga_kmh": 46.1,
+    "temp_max": 22.2
+   },
+   "2026-04-05": {
+    "lluvia_mm": 8.2,
+    "rafaga_kmh": 19.1,
+    "temp_max": 13.5
+   },
+   "2026-04-06": {
+    "lluvia_mm": 2.5,
+    "rafaga_kmh": 44.3,
+    "temp_max": 15.7
+   },
+   "2026-04-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 43.9,
+    "temp_max": 20.0
+   },
+   "2026-04-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 19.4,
+    "temp_max": 19.6
+   },
+   "2026-04-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.6,
+    "temp_max": 21.3
+   },
+   "2026-04-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.2,
+    "temp_max": 23.4
+   },
+   "2026-04-11": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 40.0,
+    "temp_max": 23.4
+   },
+   "2026-04-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.1,
+    "temp_max": 25.7
+   },
+   "2026-04-13": {
+    "lluvia_mm": 1.8,
+    "rafaga_kmh": 33.1,
+    "temp_max": 22.8
+   },
+   "2026-04-14": {
+    "lluvia_mm": 20.0,
+    "rafaga_kmh": 30.6,
+    "temp_max": 20.9
+   },
+   "2026-04-15": {
+    "lluvia_mm": 1.3,
+    "rafaga_kmh": 50.0,
+    "temp_max": 24.2
+   },
+   "2026-04-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 17.3,
+    "temp_max": 25.8
+   },
+   "2026-04-17": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 34.6,
+    "temp_max": 26.5
+   },
+   "2026-04-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 47.5,
+    "temp_max": 26.4
+   },
+   "2026-04-19": {
+    "lluvia_mm": 12.3,
+    "rafaga_kmh": 41.4,
+    "temp_max": 21.2
+   },
+   "2026-04-20": {
+    "lluvia_mm": 1.3,
+    "rafaga_kmh": 33.5,
+    "temp_max": 17.3
+   },
+   "2026-04-21": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 27.7,
+    "temp_max": 18.1
+   },
+   "2026-04-22": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 20.2,
+    "temp_max": 16.4
+   },
+   "2026-04-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.6,
+    "temp_max": 21.7
+   },
+   "2026-04-24": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 29.2,
+    "temp_max": 24.5
+   },
+   "2026-04-25": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 31.3,
+    "temp_max": 19.6
+   },
+   "2026-04-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 51.5,
+    "temp_max": 19.0
+   },
+   "2026-04-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.4,
+    "temp_max": 15.2
+   },
+   "2026-04-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.3,
+    "temp_max": 21.2
+   },
+   "2026-04-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.9,
+    "temp_max": 24.9
+   },
+   "2026-04-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 51.5,
+    "temp_max": 23.5
+   },
+   "2026-05-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 46.4,
+    "temp_max": 25.5
+   },
+   "2026-05-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.4,
+    "temp_max": 17.7
+   },
+   "2026-05-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 50.4,
+    "temp_max": 18.7
+   },
+   "2026-05-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.4,
+    "temp_max": 24.0
+   },
+   "2026-05-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.8,
+    "temp_max": 26.3
+   },
+   "2026-05-06": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 65.5,
+    "temp_max": 30.1
+   },
+   "2026-05-07": {
+    "lluvia_mm": 1.3,
+    "rafaga_kmh": 66.2,
+    "temp_max": 21.1
+   },
+   "2026-05-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.1,
+    "temp_max": 17.8
+   },
+   "2026-05-09": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 45.7,
+    "temp_max": 14.4
+   },
+   "2026-05-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 16.6,
+    "temp_max": 16.0
+   },
+   "2026-05-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.0,
+    "temp_max": 22.1
+   },
+   "2026-05-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.0,
+    "temp_max": 25.3
+   },
+   "2026-05-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.4,
+    "temp_max": 19.3
+   },
+   "2026-05-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 18.0,
+    "temp_max": 16.2
+   },
+   "2026-05-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.0,
+    "temp_max": 17.9
+   },
+   "2026-05-16": {
+    "lluvia_mm": 2.6,
+    "rafaga_kmh": 57.2,
+    "temp_max": 14.6
+   },
+   "2026-05-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.6,
+    "temp_max": 13.0
+   },
+   "2026-05-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 14.8
+   },
+   "2026-05-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 15.8,
+    "temp_max": 18.3
+   },
+   "2026-05-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.3,
+    "temp_max": 17.7
+   },
+   "2026-05-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 19.1,
+    "temp_max": 14.5
+   },
+   "2026-05-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.4,
+    "temp_max": 13.4
+   },
+   "2026-05-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.5,
+    "temp_max": 14.3
+   },
+   "2026-05-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.7,
+    "temp_max": 15.8
+   },
+   "2026-05-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 15.8,
+    "temp_max": 17.8
+   },
+   "2026-05-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 21.6,
+    "temp_max": 18.6
+   },
+   "2026-05-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.8,
+    "temp_max": 18.7
+   },
+   "2026-05-28": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 32.8,
+    "temp_max": 16.9
+   },
+   "2026-05-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 15.5,
+    "temp_max": 18.1
+   },
+   "2026-05-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.4,
+    "temp_max": 19.2
+   },
+   "2026-05-31": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.3,
+    "temp_max": 21.9
+   },
+   "2026-06-01": {
+    "lluvia_mm": 4.5,
+    "rafaga_kmh": 36.4,
+    "temp_max": 19.2
+   },
+   "2026-06-02": {
+    "lluvia_mm": 0.9,
+    "rafaga_kmh": 23.0,
+    "temp_max": 15.7
+   },
+   "2026-06-03": {
+    "lluvia_mm": 2.4,
+    "rafaga_kmh": 25.9,
+    "temp_max": 16.2
+   },
+   "2026-06-04": {
+    "lluvia_mm": 4.0,
+    "rafaga_kmh": 32.0,
+    "temp_max": 20.9
+   },
+   "2026-06-05": {
+    "lluvia_mm": 4.3,
+    "rafaga_kmh": 23.8,
+    "temp_max": 21.2
+   },
+   "2026-06-06": {
+    "lluvia_mm": 1.0,
+    "rafaga_kmh": 18.4,
+    "temp_max": 17.9
+   },
+   "2026-06-07": {
+    "lluvia_mm": 8.4,
+    "rafaga_kmh": 26.3,
+    "temp_max": 16.3
+   },
+   "2026-06-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.4,
+    "temp_max": 15.8
+   },
+   "2026-06-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.5,
+    "temp_max": 14.6
+   },
+   "2026-06-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.8,
+    "temp_max": 15.3
+   },
+   "2026-06-11": {
+    "lluvia_mm": 4.2,
+    "rafaga_kmh": 19.8,
+    "temp_max": 16.9
+   },
+   "2026-06-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.8,
+    "temp_max": 19.4
+   },
+   "2026-06-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 50.4,
+    "temp_max": 16.9
+   },
+   "2026-06-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.4,
+    "temp_max": 10.9
+   },
+   "2026-06-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.8,
+    "temp_max": 16.7
+   },
+   "2026-06-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 13.3,
+    "temp_max": 19.3
+   },
+   "2026-06-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 17.0
+   },
+   "2026-06-18": {
+    "lluvia_mm": 1.9,
+    "rafaga_kmh": 41.8,
+    "temp_max": 15.7
+   },
+   "2026-06-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.5,
+    "temp_max": 17.1
+   },
+   "2026-06-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 43.6,
+    "temp_max": 20.1
+   },
+   "2026-06-21": {
+    "lluvia_mm": 2.0,
+    "rafaga_kmh": 22.0,
+    "temp_max": 14.7
+   },
+   "2026-06-22": {
+    "lluvia_mm": 2.5,
+    "rafaga_kmh": 29.5,
+    "temp_max": 13.8
+   },
+   "2026-06-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.1,
+    "temp_max": 15.0
+   },
+   "2026-06-24": {
+    "lluvia_mm": 0.6,
+    "rafaga_kmh": 27.4,
+    "temp_max": 14.1
+   },
+   "2026-06-25": {
+    "lluvia_mm": 0.6,
+    "rafaga_kmh": 29.9,
+    "temp_max": 16.5
+   },
+   "2026-06-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.4,
+    "temp_max": 20.2
+   },
+   "2026-06-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 15.8,
+    "temp_max": 17.4
+   },
+   "2026-06-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.4,
+    "temp_max": 15.0
+   },
+   "2026-06-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 14.8,
+    "temp_max": 14.6
+   },
+   "2026-06-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.2,
+    "temp_max": 14.8
+   },
+   "2026-07-01": {
+    "lluvia_mm": 0.6,
+    "rafaga_kmh": 40.3,
+    "temp_max": 9.6
+   },
+   "2026-07-02": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 38.2,
+    "temp_max": 6.8
+   },
+   "2026-07-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.0,
+    "temp_max": 7.4
+   },
+   "2026-07-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.9,
+    "temp_max": 8.8
+   },
+   "2026-07-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 16.9,
+    "temp_max": 12.0
+   },
+   "2026-07-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.0,
+    "temp_max": 16.8
+   },
+   "2026-07-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.1,
+    "temp_max": 20.3
+   },
+   "2026-07-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.0,
+    "temp_max": 19.6
+   },
+   "2026-07-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 22.7
+   },
+   "2026-07-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 16.2,
+    "temp_max": 16.2
+   },
+   "2026-07-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.2,
+    "temp_max": 14.2
+   },
+   "2026-07-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 21.2,
+    "temp_max": 13.6
+   },
+   "2026-07-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.8,
+    "temp_max": 18.1
+   },
+   "2026-07-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.0,
+    "temp_max": 20.2
+   },
+   "2026-07-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.1,
+    "temp_max": 22.3
+   },
+   "2026-07-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.7,
+    "temp_max": 27.8
+   },
+   "2026-07-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.5,
+    "temp_max": 23.4
+   },
+   "2026-07-18": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 36.0,
+    "temp_max": 19.0
+   },
+   "2026-07-19": {
+    "lluvia_mm": 2.8,
+    "rafaga_kmh": 38.5,
+    "temp_max": 16.4
+   },
+   "2026-07-20": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 22.0,
+    "temp_max": 16.0
+   },
+   "2026-07-21": {
+    "lluvia_mm": 4.8,
+    "rafaga_kmh": 24.1,
+    "temp_max": 12.1
+   },
+   "2026-07-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 12.2
+   },
+   "2026-07-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 44.6,
+    "temp_max": 13.1
+   },
+   "2026-07-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 15.8
+   },
+   "2026-07-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.4,
+    "temp_max": 19.8
+   },
+   "2026-07-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.0,
+    "temp_max": 19.7
+   },
+   "2026-07-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.2,
+    "temp_max": 26.3
+   },
+   "2026-07-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 21.1
+   },
+   "2026-07-29": {
+    "lluvia_mm": 1.6,
+    "rafaga_kmh": 27.4,
+    "temp_max": 18.6
+   },
+   "2026-07-30": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 40.7,
+    "temp_max": 18.7
+   },
+   "2026-07-31": {
+    "lluvia_mm": 1.2,
+    "rafaga_kmh": 33.5,
+    "temp_max": 26.9
+   },
+   "2026-08-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 64.1,
+    "temp_max": 21.3
+   },
+   "2026-08-02": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 31.0,
+    "temp_max": 24.8
+   },
+   "2026-08-03": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 26.3,
+    "temp_max": 20.6
+   },
+   "2026-08-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.5,
+    "temp_max": 20.3
+   },
+   "2026-08-05": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 27.4,
+    "temp_max": 20.9
+   },
+   "2026-08-06": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 85.0,
+    "temp_max": 17.7
+   },
+   "2026-08-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.0,
+    "temp_max": 16.7
+   },
+   "2026-08-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 56.5,
+    "temp_max": 13.9
+   },
+   "2026-08-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.2,
+    "temp_max": 15.2
+   },
+   "2026-08-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.9,
+    "temp_max": 12.7
+   },
+   "2026-08-11": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 26.6,
+    "temp_max": 10.7
+   },
+   "2026-08-12": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 22.3,
+    "temp_max": 13.8
+   },
+   "2026-08-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.1,
+    "temp_max": 12.7
+   },
+   "2026-08-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.9,
+    "temp_max": 12.4
+   },
+   "2026-08-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.9,
+    "temp_max": 14.6
+   },
+   "2026-08-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.0,
+    "temp_max": 19.1
+   },
+   "2026-08-17": {
+    "lluvia_mm": 1.1,
+    "rafaga_kmh": 46.4,
+    "temp_max": 15.2
+   },
+   "2026-08-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.9,
+    "temp_max": 14.8
+   },
+   "2026-08-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 18.7,
+    "temp_max": 17.6
+   },
+   "2026-08-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.8,
+    "temp_max": 24.5
+   },
+   "2026-08-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 13.8
+   },
+   "2026-08-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.1,
+    "temp_max": 15.4
+   },
+   "2026-08-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.0,
+    "temp_max": 14.4
+   },
+   "2026-08-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.7,
+    "temp_max": 17.9
+   },
+   "2026-08-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.5,
+    "temp_max": 20.4
+   },
+   "2026-08-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.6,
+    "temp_max": 26.3
+   },
+   "2026-08-27": {
+    "lluvia_mm": 1.2,
+    "rafaga_kmh": 53.6,
+    "temp_max": 17.5
+   },
+   "2026-08-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.1,
+    "temp_max": 20.8
+   },
+   "2026-08-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 21.0
+   },
+   "2026-08-30": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 27.0,
+    "temp_max": 21.5
+   },
+   "2026-08-31": {
+    "lluvia_mm": 1.3,
+    "rafaga_kmh": 45.0,
+    "temp_max": 22.6
+   },
+   "2026-09-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.0,
+    "temp_max": 22.7
+   },
+   "2026-09-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.7,
+    "temp_max": 27.9
+   },
+   "2026-09-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 60.8,
+    "temp_max": 20.3
+   },
+   "2026-09-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 18.0,
+    "temp_max": 20.6
+   },
+   "2026-09-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 48.2,
+    "temp_max": 12.9
+   },
+   "2026-09-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.6,
+    "temp_max": 11.0
+   },
+   "2026-09-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 52.6,
+    "temp_max": 15.0
+   },
+   "2026-09-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.9,
+    "temp_max": 22.4
+   },
+   "2026-09-09": {
+    "lluvia_mm": 0.6,
+    "rafaga_kmh": 56.9,
+    "temp_max": 24.4
+   },
+   "2026-09-10": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 39.2,
+    "temp_max": 21.0
+   },
+   "2026-09-11": {
+    "lluvia_mm": 5.5,
+    "rafaga_kmh": 44.6,
+    "temp_max": 19.5
+   },
+   "2026-09-12": {
+    "lluvia_mm": 7.4,
+    "rafaga_kmh": 47.5,
+    "temp_max": 11.7
+   },
+   "2026-09-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.1,
+    "temp_max": 9.2
+   },
+   "2026-09-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.6,
+    "temp_max": 17.2
+   },
+   "2026-09-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.2,
+    "temp_max": 23.3
+   },
+   "2026-09-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.4,
+    "temp_max": 22.0
+   },
+   "2026-09-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.4,
+    "temp_max": 26.4
+   },
+   "2026-09-18": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 40.7,
+    "temp_max": 24.7
+   },
+   "2026-09-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.5,
+    "temp_max": 27.1
+   },
+   "2026-09-20": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 83.5,
+    "temp_max": 30.4
+   },
+   "2026-09-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 67.3,
+    "temp_max": 18.4
+   },
+   "2026-09-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.3,
+    "temp_max": 18.5
+   },
+   "2026-09-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.7,
+    "temp_max": 27.2
+   },
+   "2026-09-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.4,
+    "temp_max": 34.7
+   },
+   "2026-09-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 46.1,
+    "temp_max": 27.5
+   },
+   "2026-09-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.0,
+    "temp_max": 30.4
+   },
+   "2026-09-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.2,
+    "temp_max": 31.0
+   },
+   "2026-09-28": {
+    "lluvia_mm": 11.2,
+    "rafaga_kmh": 34.9,
+    "temp_max": 20.9
+   },
+   "2026-09-29": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 58.7,
+    "temp_max": 20.8
+   },
+   "2026-09-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 22.5
+   },
+   "2026-10-01": {
+    "lluvia_mm": 2.5,
+    "rafaga_kmh": 44.3,
+    "temp_max": 20.5
+   },
+   "2026-10-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 63.0,
+    "temp_max": 22.8
+   },
+   "2026-10-03": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 46.8,
+    "temp_max": 23.6
+   },
+   "2026-10-04": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 41.8,
+    "temp_max": 22.5
+   },
+   "2026-10-05": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 32.4,
+    "temp_max": 24.7
+   },
+   "2026-10-06": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 43.2,
+    "temp_max": 25.9
+   },
+   "2026-10-07": {
+    "lluvia_mm": 4.8,
+    "rafaga_kmh": 38.2,
+    "temp_max": 24.9
+   },
+   "2026-10-08": {
+    "lluvia_mm": 2.2,
+    "rafaga_kmh": 46.1,
+    "temp_max": 20.0
+   },
+   "2026-10-09": {
+    "lluvia_mm": 3.3,
+    "rafaga_kmh": 35.3,
+    "temp_max": 15.0
+   },
+   "2026-10-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.7,
+    "temp_max": 15.9
+   },
+   "2026-10-11": {
+    "lluvia_mm": 2.3,
+    "rafaga_kmh": 25.2,
+    "temp_max": 16.1
+   },
+   "2026-10-12": {
+    "lluvia_mm": 4.1,
+    "rafaga_kmh": 21.2,
+    "temp_max": 15.3
+   },
+   "2026-10-13": {
+    "lluvia_mm": 1.2,
+    "rafaga_kmh": 26.6,
+    "temp_max": 17.3
+   },
+   "2026-10-14": {
+    "lluvia_mm": 4.9,
+    "rafaga_kmh": 28.1,
+    "temp_max": 18.7
+   },
+   "2026-10-15": {
+    "lluvia_mm": 3.1,
+    "rafaga_kmh": 28.1,
+    "temp_max": 19.9
+   },
+   "2026-10-16": {
+    "lluvia_mm": 3.3,
+    "rafaga_kmh": 25.6,
+    "temp_max": 18.5
+   },
+   "2026-10-17": {
+    "lluvia_mm": 2.0,
+    "rafaga_kmh": 21.6,
+    "temp_max": 16.2
+   },
+   "2026-10-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.8,
+    "temp_max": 18.2
+   },
+   "2026-10-19": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 40.3,
+    "temp_max": 17.7
+   },
+   "2026-10-20": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 33.8,
+    "temp_max": 21.7
+   },
+   "2026-10-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.1,
+    "temp_max": 28.7
+   },
+   "2026-10-22": {
+    "lluvia_mm": 3.9,
+    "rafaga_kmh": 36.7,
+    "temp_max": 26.4
+   },
+   "2026-10-23": {
+    "lluvia_mm": 1.3,
+    "rafaga_kmh": 39.2,
+    "temp_max": 19.6
+   },
+   "2026-10-24": {
+    "lluvia_mm": 6.1,
+    "rafaga_kmh": 49.3,
+    "temp_max": 18.7
+   },
+   "2026-10-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.0,
+    "temp_max": 19.6
+   },
+   "2026-10-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.3,
+    "temp_max": 20.5
+   },
+   "2026-10-27": {
+    "lluvia_mm": 6.7,
+    "rafaga_kmh": 22.3,
+    "temp_max": 18.1
+   },
+   "2026-10-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.3,
+    "temp_max": 24.6
+   },
+   "2026-10-29": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 34.2,
+    "temp_max": 29.3
+   },
+   "2026-10-30": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 33.8,
+    "temp_max": 26.5
+   },
+   "2026-10-31": {
+    "lluvia_mm": 2.5,
+    "rafaga_kmh": 32.4,
+    "temp_max": 28.8
+   },
+   "2026-11-01": {
+    "lluvia_mm": 17.0,
+    "rafaga_kmh": 38.2,
+    "temp_max": 27.7
+   },
+   "2026-11-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.5,
+    "temp_max": 26.9
+   },
+   "2026-11-03": {
+    "lluvia_mm": 11.1,
+    "rafaga_kmh": 82.4,
+    "temp_max": 30.2
+   },
+   "2026-11-04": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 50.8,
+    "temp_max": 23.9
+   },
+   "2026-11-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 48.6,
+    "temp_max": 27.6
+   },
+   "2026-11-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 66.2,
+    "temp_max": 28.3
+   },
+   "2026-11-07": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 65.5,
+    "temp_max": 21.4
+   },
+   "2026-11-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.8,
+    "temp_max": 24.1
+   },
+   "2026-11-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 51.5,
+    "temp_max": 26.9
+   },
+   "2026-11-10": {
+    "lluvia_mm": 4.6,
+    "rafaga_kmh": 45.0,
+    "temp_max": 27.8
+   },
+   "2026-11-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 19.1,
+    "temp_max": 31.1
+   },
+   "2026-11-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 34.5
+   },
+   "2026-11-13": {
+    "lluvia_mm": 14.6,
+    "rafaga_kmh": 73.1,
+    "temp_max": 35.3
+   },
+   "2026-11-14": {
+    "lluvia_mm": 15.3,
+    "rafaga_kmh": 34.6,
+    "temp_max": 25.8
+   },
+   "2026-11-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.3,
+    "temp_max": 27.2
+   },
+   "2026-11-16": {
+    "lluvia_mm": 1.7,
+    "rafaga_kmh": 76.7,
+    "temp_max": 31.7
+   },
+   "2026-11-17": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 32.4,
+    "temp_max": 28.1
+   },
+   "2026-11-18": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 40.3,
+    "temp_max": 23.7
+   },
+   "2026-11-19": {
+    "lluvia_mm": 7.8,
+    "rafaga_kmh": 36.4,
+    "temp_max": 26.1
+   },
+   "2026-11-20": {
+    "lluvia_mm": 8.5,
+    "rafaga_kmh": 34.6,
+    "temp_max": 25.1
+   },
+   "2026-11-21": {
+    "lluvia_mm": 11.5,
+    "rafaga_kmh": 35.3,
+    "temp_max": 20.8
+   },
+   "2026-11-22": {
+    "lluvia_mm": 12.2,
+    "rafaga_kmh": 23.0,
+    "temp_max": 23.9
+   },
+   "2026-11-23": {
+    "lluvia_mm": 22.4,
+    "rafaga_kmh": 33.8,
+    "temp_max": 23.1
+   },
+   "2026-11-24": {
+    "lluvia_mm": 4.8,
+    "rafaga_kmh": 40.3,
+    "temp_max": 25.1
+   },
+   "2026-11-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.0,
+    "temp_max": 27.0
+   },
+   "2026-11-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.8,
+    "temp_max": 25.5
+   },
+   "2026-11-27": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 29.9,
+    "temp_max": 27.4
+   },
+   "2026-11-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.7,
+    "temp_max": 30.5
+   }
+  },
+  "Rosario": {
+   "2025-12-01": {
+    "lluvia_mm": 1.3,
+    "rafaga_kmh": 33.5,
+    "temp_max": 25.9
+   },
+   "2025-12-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 16.6,
+    "temp_max": 28.6
+   },
+   "2025-12-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.0,
+    "temp_max": 30.9
+   },
+   "2025-12-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.3,
+    "temp_max": 31.8
+   },
+   "2025-12-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.5,
+    "temp_max": 32.8
+   },
+   "2025-12-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.0,
+    "temp_max": 33.1
+   },
+   "2025-12-07": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 42.8,
+    "temp_max": 26.1
+   },
+   "2025-12-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.0,
+    "temp_max": 24.7
+   },
+   "2025-12-09": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 41.0,
+    "temp_max": 28.0
+   },
+   "2025-12-10": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 38.5,
+    "temp_max": 31.4
+   },
+   "2025-12-11": {
+    "lluvia_mm": 8.9,
+    "rafaga_kmh": 55.4,
+    "temp_max": 32.8
+   },
+   "2025-12-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.9,
+    "temp_max": 35.3
+   },
+   "2025-12-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 49.3,
+    "temp_max": 33.9
+   },
+   "2025-12-14": {
+    "lluvia_mm": 16.7,
+    "rafaga_kmh": 51.1,
+    "temp_max": 25.5
+   },
+   "2025-12-15": {
+    "lluvia_mm": 10.6,
+    "rafaga_kmh": 46.8,
+    "temp_max": 25.4
+   },
+   "2025-12-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 27.5
+   },
+   "2025-12-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 44.6,
+    "temp_max": 29.9
+   },
+   "2025-12-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 33.7
+   },
+   "2025-12-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 44.6,
+    "temp_max": 34.4
+   },
+   "2025-12-20": {
+    "lluvia_mm": 27.4,
+    "rafaga_kmh": 50.8,
+    "temp_max": 26.8
+   },
+   "2025-12-21": {
+    "lluvia_mm": 3.1,
+    "rafaga_kmh": 28.4,
+    "temp_max": 28.0
+   },
+   "2025-12-22": {
+    "lluvia_mm": 0.6,
+    "rafaga_kmh": 27.0,
+    "temp_max": 28.3
+   },
+   "2025-12-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.7,
+    "temp_max": 32.1
+   },
+   "2025-12-24": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 27.0,
+    "temp_max": 33.7
+   },
+   "2025-12-25": {
+    "lluvia_mm": 1.9,
+    "rafaga_kmh": 37.8,
+    "temp_max": 29.9
+   },
+   "2025-12-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.4,
+    "temp_max": 33.3
+   },
+   "2025-12-27": {
+    "lluvia_mm": 1.1,
+    "rafaga_kmh": 30.6,
+    "temp_max": 34.9
+   },
+   "2025-12-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.6,
+    "temp_max": 34.6
+   },
+   "2025-12-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.5,
+    "temp_max": 34.8
+   },
+   "2025-12-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.4,
+    "temp_max": 36.4
+   },
+   "2025-12-31": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 37.3
+   },
+   "2026-01-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.7,
+    "temp_max": 33.8
+   },
+   "2026-01-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 44.3,
+    "temp_max": 29.6
+   },
+   "2026-01-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 47.2,
+    "temp_max": 22.8
+   },
+   "2026-01-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.6,
+    "temp_max": 27.0
+   },
+   "2026-01-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.6,
+    "temp_max": 29.5
+   },
+   "2026-01-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.0,
+    "temp_max": 31.9
+   },
+   "2026-01-07": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 55.8,
+    "temp_max": 30.0
+   },
+   "2026-01-08": {
+    "lluvia_mm": 2.7,
+    "rafaga_kmh": 52.9,
+    "temp_max": 24.4
+   },
+   "2026-01-09": {
+    "lluvia_mm": 5.7,
+    "rafaga_kmh": 40.0,
+    "temp_max": 22.0
+   },
+   "2026-01-10": {
+    "lluvia_mm": 2.1,
+    "rafaga_kmh": 40.3,
+    "temp_max": 26.9
+   },
+   "2026-01-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 35.2
+   },
+   "2026-01-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.2,
+    "temp_max": 36.4
+   },
+   "2026-01-13": {
+    "lluvia_mm": 1.6,
+    "rafaga_kmh": 33.8,
+    "temp_max": 32.4
+   },
+   "2026-01-14": {
+    "lluvia_mm": 0.9,
+    "rafaga_kmh": 37.8,
+    "temp_max": 34.7
+   },
+   "2026-01-15": {
+    "lluvia_mm": 1.1,
+    "rafaga_kmh": 47.5,
+    "temp_max": 29.2
+   },
+   "2026-01-16": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 36.4,
+    "temp_max": 30.7
+   },
+   "2026-01-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.6,
+    "temp_max": 34.2
+   },
+   "2026-01-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 59.4,
+    "temp_max": 28.3
+   },
+   "2026-01-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 26.3
+   },
+   "2026-01-20": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 36.7,
+    "temp_max": 29.2
+   },
+   "2026-01-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.2,
+    "temp_max": 30.6
+   },
+   "2026-01-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.6,
+    "temp_max": 32.4
+   },
+   "2026-01-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.4,
+    "temp_max": 34.9
+   },
+   "2026-01-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.4,
+    "temp_max": 35.1
+   },
+   "2026-01-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.9,
+    "temp_max": 36.3
+   },
+   "2026-01-26": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 34.9,
+    "temp_max": 33.6
+   },
+   "2026-01-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.9,
+    "temp_max": 33.9
+   },
+   "2026-01-28": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 34.9,
+    "temp_max": 33.5
+   },
+   "2026-01-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.8,
+    "temp_max": 32.6
+   },
+   "2026-01-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.5,
+    "temp_max": 34.3
+   },
+   "2026-01-31": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 32.4
+   },
+   "2026-02-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.2,
+    "temp_max": 32.1
+   },
+   "2026-02-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.6,
+    "temp_max": 35.3
+   },
+   "2026-02-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.6,
+    "temp_max": 36.2
+   },
+   "2026-02-04": {
+    "lluvia_mm": 0.6,
+    "rafaga_kmh": 55.4,
+    "temp_max": 28.7
+   },
+   "2026-02-05": {
+    "lluvia_mm": 6.8,
+    "rafaga_kmh": 34.9,
+    "temp_max": 28.0
+   },
+   "2026-02-06": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 32.0,
+    "temp_max": 26.7
+   },
+   "2026-02-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.6,
+    "temp_max": 29.4
+   },
+   "2026-02-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.8,
+    "temp_max": 31.9
+   },
+   "2026-02-09": {
+    "lluvia_mm": 1.9,
+    "rafaga_kmh": 31.7,
+    "temp_max": 30.5
+   },
+   "2026-02-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.5,
+    "temp_max": 31.7
+   },
+   "2026-02-11": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 50.8,
+    "temp_max": 28.4
+   },
+   "2026-02-12": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 34.9,
+    "temp_max": 28.5
+   },
+   "2026-02-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.4,
+    "temp_max": 28.5
+   },
+   "2026-02-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 46.1,
+    "temp_max": 31.2
+   },
+   "2026-02-15": {
+    "lluvia_mm": 4.2,
+    "rafaga_kmh": 31.0,
+    "temp_max": 27.5
+   },
+   "2026-02-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.1,
+    "temp_max": 27.3
+   },
+   "2026-02-17": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 26.3,
+    "temp_max": 30.6
+   },
+   "2026-02-18": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 24.8,
+    "temp_max": 33.0
+   },
+   "2026-02-19": {
+    "lluvia_mm": 27.9,
+    "rafaga_kmh": 47.5,
+    "temp_max": 26.4
+   },
+   "2026-02-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.9,
+    "temp_max": 28.2
+   },
+   "2026-02-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.0,
+    "temp_max": 28.9
+   },
+   "2026-02-22": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 28.8,
+    "temp_max": 29.2
+   },
+   "2026-02-23": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 21.6,
+    "temp_max": 30.1
+   },
+   "2026-02-24": {
+    "lluvia_mm": 0.9,
+    "rafaga_kmh": 41.4,
+    "temp_max": 31.5
+   },
+   "2026-02-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.7,
+    "temp_max": 24.0
+   },
+   "2026-02-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.4,
+    "temp_max": 25.7
+   },
+   "2026-02-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.0,
+    "temp_max": 27.7
+   },
+   "2026-02-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.8,
+    "temp_max": 27.8
+   },
+   "2026-03-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.1,
+    "temp_max": 29.7
+   },
+   "2026-03-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.7,
+    "temp_max": 30.7
+   },
+   "2026-03-03": {
+    "lluvia_mm": 4.1,
+    "rafaga_kmh": 50.0,
+    "temp_max": 26.3
+   },
+   "2026-03-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.0,
+    "temp_max": 29.0
+   },
+   "2026-03-05": {
+    "lluvia_mm": 2.1,
+    "rafaga_kmh": 35.6,
+    "temp_max": 27.7
+   },
+   "2026-03-06": {
+    "lluvia_mm": 20.9,
+    "rafaga_kmh": 41.0,
+    "temp_max": 25.0
+   },
+   "2026-03-07": {
+    "lluvia_mm": 0.6,
+    "rafaga_kmh": 36.4,
+    "temp_max": 25.9
+   },
+   "2026-03-08": {
+    "lluvia_mm": 2.6,
+    "rafaga_kmh": 40.0,
+    "temp_max": 25.3
+   },
+   "2026-03-09": {
+    "lluvia_mm": 0.9,
+    "rafaga_kmh": 36.0,
+    "temp_max": 25.8
+   },
+   "2026-03-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.2,
+    "temp_max": 26.9
+   },
+   "2026-03-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.2,
+    "temp_max": 26.4
+   },
+   "2026-03-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.2,
+    "temp_max": 26.0
+   },
+   "2026-03-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.0,
+    "temp_max": 28.4
+   },
+   "2026-03-14": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 18.0,
+    "temp_max": 26.1
+   },
+   "2026-03-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.6,
+    "temp_max": 30.7
+   },
+   "2026-03-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.7,
+    "temp_max": 30.7
+   },
+   "2026-03-17": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 47.2,
+    "temp_max": 28.1
+   },
+   "2026-03-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.0,
+    "temp_max": 26.4
+   },
+   "2026-03-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.1,
+    "temp_max": 27.7
+   },
+   "2026-03-20": {
+    "lluvia_mm": 34.4,
+    "rafaga_kmh": 43.9,
+    "temp_max": 27.2
+   },
+   "2026-03-21": {
+    "lluvia_mm": 7.4,
+    "rafaga_kmh": 57.6,
+    "temp_max": 21.7
+   },
+   "2026-03-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.4,
+    "temp_max": 22.7
+   },
+   "2026-03-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.4,
+    "temp_max": 23.5
+   },
+   "2026-03-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.2,
+    "temp_max": 23.1
+   },
+   "2026-03-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 15.8,
+    "temp_max": 25.0
+   },
+   "2026-03-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.9,
+    "temp_max": 25.1
+   },
+   "2026-03-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.1,
+    "temp_max": 27.9
+   },
+   "2026-03-28": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 34.6,
+    "temp_max": 31.1
+   },
+   "2026-03-29": {
+    "lluvia_mm": 1.3,
+    "rafaga_kmh": 27.4,
+    "temp_max": 32.8
+   },
+   "2026-03-30": {
+    "lluvia_mm": 2.8,
+    "rafaga_kmh": 28.1,
+    "temp_max": 32.3
+   },
+   "2026-03-31": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.5,
+    "temp_max": 33.3
+   },
+   "2026-04-01": {
+    "lluvia_mm": 12.7,
+    "rafaga_kmh": 45.4,
+    "temp_max": 31.5
+   },
+   "2026-04-02": {
+    "lluvia_mm": 15.7,
+    "rafaga_kmh": 23.4,
+    "temp_max": 28.3
+   },
+   "2026-04-03": {
+    "lluvia_mm": 3.4,
+    "rafaga_kmh": 30.2,
+    "temp_max": 30.0
+   },
+   "2026-04-04": {
+    "lluvia_mm": 8.5,
+    "rafaga_kmh": 51.8,
+    "temp_max": 22.3
+   },
+   "2026-04-05": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 40.7,
+    "temp_max": 17.7
+   },
+   "2026-04-06": {
+    "lluvia_mm": 61.2,
+    "rafaga_kmh": 43.2,
+    "temp_max": 17.3
+   },
+   "2026-04-07": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 52.6,
+    "temp_max": 20.5
+   },
+   "2026-04-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.0,
+    "temp_max": 21.4
+   },
+   "2026-04-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.5,
+    "temp_max": 21.7
+   },
+   "2026-04-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.2,
+    "temp_max": 23.5
+   },
+   "2026-04-11": {
+    "lluvia_mm": 2.9,
+    "rafaga_kmh": 28.8,
+    "temp_max": 21.4
+   },
+   "2026-04-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.5,
+    "temp_max": 24.8
+   },
+   "2026-04-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.6,
+    "temp_max": 25.3
+   },
+   "2026-04-14": {
+    "lluvia_mm": 3.1,
+    "rafaga_kmh": 44.6,
+    "temp_max": 24.5
+   },
+   "2026-04-15": {
+    "lluvia_mm": 35.7,
+    "rafaga_kmh": 47.5,
+    "temp_max": 21.0
+   },
+   "2026-04-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.2,
+    "temp_max": 25.3
+   },
+   "2026-04-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 18.4,
+    "temp_max": 26.0
+   },
+   "2026-04-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 26.1
+   },
+   "2026-04-19": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 24.1,
+    "temp_max": 26.6
+   },
+   "2026-04-20": {
+    "lluvia_mm": 1.5,
+    "rafaga_kmh": 25.2,
+    "temp_max": 24.7
+   },
+   "2026-04-21": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 38.9,
+    "temp_max": 20.1
+   },
+   "2026-04-22": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 30.2,
+    "temp_max": 20.4
+   },
+   "2026-04-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.2,
+    "temp_max": 22.3
+   },
+   "2026-04-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 17.3,
+    "temp_max": 22.6
+   },
+   "2026-04-25": {
+    "lluvia_mm": 6.9,
+    "rafaga_kmh": 26.3,
+    "temp_max": 23.1
+   },
+   "2026-04-26": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 58.7,
+    "temp_max": 18.4
+   },
+   "2026-04-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.6,
+    "temp_max": 15.3
+   },
+   "2026-04-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.8,
+    "temp_max": 20.3
+   },
+   "2026-04-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.9,
+    "temp_max": 22.9
+   },
+   "2026-04-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.8,
+    "temp_max": 23.0
+   },
+   "2026-05-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.2,
+    "temp_max": 24.9
+   },
+   "2026-05-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.6,
+    "temp_max": 17.9
+   },
+   "2026-05-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.2,
+    "temp_max": 17.3
+   },
+   "2026-05-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.2,
+    "temp_max": 21.2
+   },
+   "2026-05-05": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 23.0,
+    "temp_max": 24.7
+   },
+   "2026-05-06": {
+    "lluvia_mm": 24.0,
+    "rafaga_kmh": 48.2,
+    "temp_max": 29.5
+   },
+   "2026-05-07": {
+    "lluvia_mm": 10.7,
+    "rafaga_kmh": 63.4,
+    "temp_max": 21.2
+   },
+   "2026-05-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 54.0,
+    "temp_max": 13.8
+   },
+   "2026-05-09": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 70.6,
+    "temp_max": 10.8
+   },
+   "2026-05-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.2,
+    "temp_max": 15.7
+   },
+   "2026-05-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 18.2
+   },
+   "2026-05-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.2,
+    "temp_max": 21.0
+   },
+   "2026-05-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.6,
+    "temp_max": 16.9
+   },
+   "2026-05-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 21.2,
+    "temp_max": 17.2
+   },
+   "2026-05-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.2,
+    "temp_max": 17.5
+   },
+   "2026-05-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.0,
+    "temp_max": 17.4
+   },
+   "2026-05-17": {
+    "lluvia_mm": 5.0,
+    "rafaga_kmh": 41.0,
+    "temp_max": 12.2
+   },
+   "2026-05-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 19.1,
+    "temp_max": 15.0
+   },
+   "2026-05-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 19.4,
+    "temp_max": 17.0
+   },
+   "2026-05-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.7,
+    "temp_max": 17.3
+   },
+   "2026-05-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.7,
+    "temp_max": 13.0
+   },
+   "2026-05-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 18.4,
+    "temp_max": 13.0
+   },
+   "2026-05-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 21.2,
+    "temp_max": 14.6
+   },
+   "2026-05-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 15.7
+   },
+   "2026-05-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 15.8,
+    "temp_max": 16.8
+   },
+   "2026-05-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.9,
+    "temp_max": 16.5
+   },
+   "2026-05-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.4,
+    "temp_max": 15.1
+   },
+   "2026-05-28": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 25.9,
+    "temp_max": 17.5
+   },
+   "2026-05-29": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 29.2,
+    "temp_max": 17.7
+   },
+   "2026-05-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 18.4,
+    "temp_max": 16.3
+   },
+   "2026-05-31": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 18.7,
+    "temp_max": 18.1
+   },
+   "2026-06-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.8,
+    "temp_max": 18.5
+   },
+   "2026-06-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.9,
+    "temp_max": 15.9
+   },
+   "2026-06-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.3,
+    "temp_max": 18.3
+   },
+   "2026-06-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.2,
+    "temp_max": 21.8
+   },
+   "2026-06-05": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 21.6,
+    "temp_max": 20.6
+   },
+   "2026-06-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 21.2,
+    "temp_max": 21.4
+   },
+   "2026-06-07": {
+    "lluvia_mm": 10.1,
+    "rafaga_kmh": 28.8,
+    "temp_max": 16.3
+   },
+   "2026-06-08": {
+    "lluvia_mm": 5.1,
+    "rafaga_kmh": 38.9,
+    "temp_max": 15.0
+   },
+   "2026-06-09": {
+    "lluvia_mm": 1.2,
+    "rafaga_kmh": 23.0,
+    "temp_max": 14.5
+   },
+   "2026-06-10": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 16.9,
+    "temp_max": 16.2
+   },
+   "2026-06-11": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 18.0,
+    "temp_max": 17.3
+   },
+   "2026-06-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.1,
+    "temp_max": 16.2
+   },
+   "2026-06-13": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 47.5,
+    "temp_max": 15.5
+   },
+   "2026-06-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.3,
+    "temp_max": 10.7
+   },
+   "2026-06-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.7,
+    "temp_max": 13.4
+   },
+   "2026-06-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.6,
+    "temp_max": 18.1
+   },
+   "2026-06-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 15.1
+   },
+   "2026-06-18": {
+    "lluvia_mm": 22.1,
+    "rafaga_kmh": 26.3,
+    "temp_max": 11.6
+   },
+   "2026-06-19": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 40.0,
+    "temp_max": 16.0
+   },
+   "2026-06-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.7,
+    "temp_max": 15.5
+   },
+   "2026-06-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 17.3,
+    "temp_max": 14.4
+   },
+   "2026-06-22": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 41.4,
+    "temp_max": 13.0
+   },
+   "2026-06-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.0,
+    "temp_max": 13.6
+   },
+   "2026-06-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 21.6,
+    "temp_max": 11.1
+   },
+   "2026-06-25": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 27.0,
+    "temp_max": 14.5
+   },
+   "2026-06-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 17.2
+   },
+   "2026-06-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 19.1,
+    "temp_max": 16.5
+   },
+   "2026-06-28": {
+    "lluvia_mm": 1.3,
+    "rafaga_kmh": 35.6,
+    "temp_max": 14.9
+   },
+   "2026-06-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.0,
+    "temp_max": 15.7
+   },
+   "2026-06-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.8,
+    "temp_max": 15.3
+   },
+   "2026-07-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.4,
+    "temp_max": 14.7
+   },
+   "2026-07-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.0,
+    "temp_max": 9.2
+   },
+   "2026-07-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 16.9,
+    "temp_max": 9.1
+   },
+   "2026-07-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.0,
+    "temp_max": 10.5
+   },
+   "2026-07-05": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 20.2,
+    "temp_max": 8.8
+   },
+   "2026-07-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 14.2
+   },
+   "2026-07-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.4,
+    "temp_max": 16.3
+   },
+   "2026-07-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.3,
+    "temp_max": 17.9
+   },
+   "2026-07-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.2,
+    "temp_max": 20.2
+   },
+   "2026-07-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.5,
+    "temp_max": 15.7
+   },
+   "2026-07-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.2,
+    "temp_max": 15.4
+   },
+   "2026-07-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 12.1
+   },
+   "2026-07-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.9,
+    "temp_max": 14.8
+   },
+   "2026-07-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.8,
+    "temp_max": 16.8
+   },
+   "2026-07-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.2,
+    "temp_max": 20.1
+   },
+   "2026-07-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.6,
+    "temp_max": 26.1
+   },
+   "2026-07-17": {
+    "lluvia_mm": 10.5,
+    "rafaga_kmh": 64.1,
+    "temp_max": 25.2
+   },
+   "2026-07-18": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 43.6,
+    "temp_max": 20.6
+   },
+   "2026-07-19": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 52.6,
+    "temp_max": 15.5
+   },
+   "2026-07-20": {
+    "lluvia_mm": 0.9,
+    "rafaga_kmh": 38.2,
+    "temp_max": 13.2
+   },
+   "2026-07-21": {
+    "lluvia_mm": 2.0,
+    "rafaga_kmh": 36.7,
+    "temp_max": 12.5
+   },
+   "2026-07-22": {
+    "lluvia_mm": 7.5,
+    "rafaga_kmh": 37.1,
+    "temp_max": 14.1
+   },
+   "2026-07-23": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 38.2,
+    "temp_max": 14.3
+   },
+   "2026-07-24": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 17.3,
+    "temp_max": 17.6
+   },
+   "2026-07-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.4,
+    "temp_max": 18.4
+   },
+   "2026-07-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 19.7
+   },
+   "2026-07-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.1,
+    "temp_max": 22.5
+   },
+   "2026-07-28": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 32.4,
+    "temp_max": 18.1
+   },
+   "2026-07-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.0,
+    "temp_max": 16.1
+   },
+   "2026-07-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.8,
+    "temp_max": 18.5
+   },
+   "2026-07-31": {
+    "lluvia_mm": 9.4,
+    "rafaga_kmh": 53.6,
+    "temp_max": 28.4
+   },
+   "2026-08-01": {
+    "lluvia_mm": 0.9,
+    "rafaga_kmh": 37.1,
+    "temp_max": 20.1
+   },
+   "2026-08-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.8,
+    "temp_max": 21.5
+   },
+   "2026-08-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.9,
+    "temp_max": 18.6
+   },
+   "2026-08-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.0,
+    "temp_max": 16.4
+   },
+   "2026-08-05": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 20.5,
+    "temp_max": 19.5
+   },
+   "2026-08-06": {
+    "lluvia_mm": 43.3,
+    "rafaga_kmh": 86.0,
+    "temp_max": 18.6
+   },
+   "2026-08-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.8,
+    "temp_max": 13.9
+   },
+   "2026-08-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.7,
+    "temp_max": 14.4
+   },
+   "2026-08-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.4,
+    "temp_max": 15.7
+   },
+   "2026-08-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.1,
+    "temp_max": 13.2
+   },
+   "2026-08-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.2,
+    "temp_max": 12.2
+   },
+   "2026-08-12": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 37.4,
+    "temp_max": 12.3
+   },
+   "2026-08-13": {
+    "lluvia_mm": 3.8,
+    "rafaga_kmh": 38.9,
+    "temp_max": 10.4
+   },
+   "2026-08-14": {
+    "lluvia_mm": 2.6,
+    "rafaga_kmh": 27.4,
+    "temp_max": 13.8
+   },
+   "2026-08-15": {
+    "lluvia_mm": 1.0,
+    "rafaga_kmh": 28.1,
+    "temp_max": 16.3
+   },
+   "2026-08-16": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 31.7,
+    "temp_max": 18.0
+   },
+   "2026-08-17": {
+    "lluvia_mm": 10.5,
+    "rafaga_kmh": 46.4,
+    "temp_max": 14.2
+   },
+   "2026-08-18": {
+    "lluvia_mm": 2.6,
+    "rafaga_kmh": 40.7,
+    "temp_max": 12.2
+   },
+   "2026-08-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.2,
+    "temp_max": 16.3
+   },
+   "2026-08-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 19.9
+   },
+   "2026-08-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 12.3
+   },
+   "2026-08-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 18.0,
+    "temp_max": 13.4
+   },
+   "2026-08-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.8,
+    "temp_max": 15.1
+   },
+   "2026-08-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 14.5
+   },
+   "2026-08-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.2,
+    "temp_max": 18.0
+   },
+   "2026-08-26": {
+    "lluvia_mm": 1.1,
+    "rafaga_kmh": 32.0,
+    "temp_max": 20.6
+   },
+   "2026-08-27": {
+    "lluvia_mm": 2.2,
+    "rafaga_kmh": 47.5,
+    "temp_max": 17.5
+   },
+   "2026-08-28": {
+    "lluvia_mm": 1.0,
+    "rafaga_kmh": 34.6,
+    "temp_max": 20.2
+   },
+   "2026-08-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.6,
+    "temp_max": 19.6
+   },
+   "2026-08-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.2,
+    "temp_max": 22.0
+   },
+   "2026-08-31": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 30.2,
+    "temp_max": 20.4
+   },
+   "2026-09-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 21.0
+   },
+   "2026-09-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 46.4,
+    "temp_max": 23.3
+   },
+   "2026-09-03": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 44.6,
+    "temp_max": 20.0
+   },
+   "2026-09-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.2,
+    "temp_max": 19.8
+   },
+   "2026-09-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 48.6,
+    "temp_max": 14.1
+   },
+   "2026-09-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 11.2
+   },
+   "2026-09-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.8,
+    "temp_max": 13.9
+   },
+   "2026-09-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.6,
+    "temp_max": 20.1
+   },
+   "2026-09-09": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 23.0,
+    "temp_max": 19.9
+   },
+   "2026-09-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.1,
+    "temp_max": 23.2
+   },
+   "2026-09-11": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 43.9,
+    "temp_max": 18.3
+   },
+   "2026-09-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 47.5,
+    "temp_max": 12.8
+   },
+   "2026-09-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.4,
+    "temp_max": 12.5
+   },
+   "2026-09-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 17.1
+   },
+   "2026-09-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.1,
+    "temp_max": 23.1
+   },
+   "2026-09-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.8,
+    "temp_max": 20.1
+   },
+   "2026-09-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.6,
+    "temp_max": 26.2
+   },
+   "2026-09-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 24.5
+   },
+   "2026-09-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 27.7
+   },
+   "2026-09-20": {
+    "lluvia_mm": 13.6,
+    "rafaga_kmh": 45.0,
+    "temp_max": 24.5
+   },
+   "2026-09-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 64.1,
+    "temp_max": 18.0
+   },
+   "2026-09-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.8,
+    "temp_max": 14.9
+   },
+   "2026-09-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.8,
+    "temp_max": 20.1
+   },
+   "2026-09-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.5,
+    "temp_max": 25.5
+   },
+   "2026-09-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.4,
+    "temp_max": 27.7
+   },
+   "2026-09-26": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 44.3,
+    "temp_max": 28.7
+   },
+   "2026-09-27": {
+    "lluvia_mm": 17.6,
+    "rafaga_kmh": 52.9,
+    "temp_max": 20.8
+   },
+   "2026-09-28": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 37.8,
+    "temp_max": 22.5
+   },
+   "2026-09-29": {
+    "lluvia_mm": 1.4,
+    "rafaga_kmh": 54.7,
+    "temp_max": 22.3
+   },
+   "2026-09-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.8,
+    "temp_max": 20.1
+   },
+   "2026-10-01": {
+    "lluvia_mm": 3.5,
+    "rafaga_kmh": 42.1,
+    "temp_max": 17.0
+   },
+   "2026-10-02": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 41.0,
+    "temp_max": 20.0
+   },
+   "2026-10-03": {
+    "lluvia_mm": 11.7,
+    "rafaga_kmh": 33.8,
+    "temp_max": 20.6
+   },
+   "2026-10-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.4,
+    "temp_max": 22.4
+   },
+   "2026-10-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.0,
+    "temp_max": 22.6
+   },
+   "2026-10-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.6,
+    "temp_max": 23.1
+   },
+   "2026-10-07": {
+    "lluvia_mm": 39.2,
+    "rafaga_kmh": 38.9,
+    "temp_max": 23.1
+   },
+   "2026-10-08": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 46.1,
+    "temp_max": 19.4
+   },
+   "2026-10-09": {
+    "lluvia_mm": 2.1,
+    "rafaga_kmh": 41.0,
+    "temp_max": 14.9
+   },
+   "2026-10-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.3,
+    "temp_max": 17.5
+   },
+   "2026-10-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.3,
+    "temp_max": 16.9
+   },
+   "2026-10-12": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 36.4,
+    "temp_max": 16.8
+   },
+   "2026-10-13": {
+    "lluvia_mm": 5.4,
+    "rafaga_kmh": 33.5,
+    "temp_max": 18.5
+   },
+   "2026-10-14": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 34.9,
+    "temp_max": 20.3
+   },
+   "2026-10-15": {
+    "lluvia_mm": 2.2,
+    "rafaga_kmh": 42.1,
+    "temp_max": 21.3
+   },
+   "2026-10-16": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 39.6,
+    "temp_max": 18.0
+   },
+   "2026-10-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.2,
+    "temp_max": 15.3
+   },
+   "2026-10-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 17.3
+   },
+   "2026-10-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.2,
+    "temp_max": 19.1
+   },
+   "2026-10-20": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 38.9,
+    "temp_max": 22.5
+   },
+   "2026-10-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.8,
+    "temp_max": 24.4
+   },
+   "2026-10-22": {
+    "lluvia_mm": 22.8,
+    "rafaga_kmh": 44.3,
+    "temp_max": 23.5
+   },
+   "2026-10-23": {
+    "lluvia_mm": 3.1,
+    "rafaga_kmh": 40.3,
+    "temp_max": 22.0
+   },
+   "2026-10-24": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 43.9,
+    "temp_max": 17.4
+   },
+   "2026-10-25": {
+    "lluvia_mm": 2.6,
+    "rafaga_kmh": 36.7,
+    "temp_max": 18.3
+   },
+   "2026-10-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.5,
+    "temp_max": 18.3
+   },
+   "2026-10-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.0,
+    "temp_max": 21.6
+   },
+   "2026-10-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.5,
+    "temp_max": 23.9
+   },
+   "2026-10-29": {
+    "lluvia_mm": 2.1,
+    "rafaga_kmh": 26.3,
+    "temp_max": 25.2
+   },
+   "2026-10-30": {
+    "lluvia_mm": 3.8,
+    "rafaga_kmh": 38.2,
+    "temp_max": 22.6
+   },
+   "2026-10-31": {
+    "lluvia_mm": 0.9,
+    "rafaga_kmh": 29.9,
+    "temp_max": 27.6
+   },
+   "2026-11-01": {
+    "lluvia_mm": 8.7,
+    "rafaga_kmh": 34.9,
+    "temp_max": 25.1
+   },
+   "2026-11-02": {
+    "lluvia_mm": 1.1,
+    "rafaga_kmh": 36.0,
+    "temp_max": 25.8
+   },
+   "2026-11-03": {
+    "lluvia_mm": 17.7,
+    "rafaga_kmh": 46.1,
+    "temp_max": 22.5
+   },
+   "2026-11-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 49.3,
+    "temp_max": 24.7
+   },
+   "2026-11-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.0,
+    "temp_max": 25.9
+   },
+   "2026-11-06": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 28.4,
+    "temp_max": 25.6
+   },
+   "2026-11-07": {
+    "lluvia_mm": 1.4,
+    "rafaga_kmh": 50.8,
+    "temp_max": 19.6
+   },
+   "2026-11-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.4,
+    "temp_max": 20.7
+   },
+   "2026-11-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 25.1
+   },
+   "2026-11-10": {
+    "lluvia_mm": 6.3,
+    "rafaga_kmh": 30.6,
+    "temp_max": 26.4
+   },
+   "2026-11-11": {
+    "lluvia_mm": 1.6,
+    "rafaga_kmh": 24.1,
+    "temp_max": 28.2
+   },
+   "2026-11-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.3,
+    "temp_max": 30.3
+   },
+   "2026-11-13": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 41.8,
+    "temp_max": 29.4
+   },
+   "2026-11-14": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 42.8,
+    "temp_max": 29.4
+   },
+   "2026-11-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.1,
+    "temp_max": 28.3
+   },
+   "2026-11-16": {
+    "lluvia_mm": 14.2,
+    "rafaga_kmh": 38.9,
+    "temp_max": 30.2
+   },
+   "2026-11-17": {
+    "lluvia_mm": 0.6,
+    "rafaga_kmh": 42.1,
+    "temp_max": 27.7
+   },
+   "2026-11-18": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 48.6,
+    "temp_max": 26.4
+   },
+   "2026-11-19": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 29.9,
+    "temp_max": 27.8
+   },
+   "2026-11-20": {
+    "lluvia_mm": 1.4,
+    "rafaga_kmh": 44.6,
+    "temp_max": 27.2
+   },
+   "2026-11-21": {
+    "lluvia_mm": 7.0,
+    "rafaga_kmh": 20.2,
+    "temp_max": 26.1
+   },
+   "2026-11-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.0,
+    "temp_max": 26.1
+   },
+   "2026-11-23": {
+    "lluvia_mm": 3.8,
+    "rafaga_kmh": 24.8,
+    "temp_max": 23.2
+   },
+   "2026-11-24": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 37.4,
+    "temp_max": 27.8
+   },
+   "2026-11-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.1,
+    "temp_max": 28.0
+   },
+   "2026-11-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.4,
+    "temp_max": 26.8
+   },
+   "2026-11-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.1,
+    "temp_max": 30.7
+   },
+   "2026-11-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.5,
+    "temp_max": 32.0
+   }
+  },
+  "Mendoza": {
+   "2025-12-01": {
+    "lluvia_mm": 3.5,
+    "rafaga_kmh": 25.9,
+    "temp_max": 23.1
+   },
+   "2025-12-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.4,
+    "temp_max": 30.6
+   },
+   "2025-12-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 46.8,
+    "temp_max": 32.4
+   },
+   "2025-12-04": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 28.4,
+    "temp_max": 34.1
+   },
+   "2025-12-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 49.3,
+    "temp_max": 32.6
+   },
+   "2025-12-06": {
+    "lluvia_mm": 2.8,
+    "rafaga_kmh": 36.4,
+    "temp_max": 28.1
+   },
+   "2025-12-07": {
+    "lluvia_mm": 24.2,
+    "rafaga_kmh": 50.4,
+    "temp_max": 22.6
+   },
+   "2025-12-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.2,
+    "temp_max": 26.7
+   },
+   "2025-12-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.6,
+    "temp_max": 31.1
+   },
+   "2025-12-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.2,
+    "temp_max": 31.0
+   },
+   "2025-12-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 46.8,
+    "temp_max": 27.8
+   },
+   "2025-12-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 34.3
+   },
+   "2025-12-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 55.8,
+    "temp_max": 31.5
+   },
+   "2025-12-14": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 59.0,
+    "temp_max": 24.0
+   },
+   "2025-12-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.5,
+    "temp_max": 26.5
+   },
+   "2025-12-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.4,
+    "temp_max": 27.9
+   },
+   "2025-12-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.2,
+    "temp_max": 34.0
+   },
+   "2025-12-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.5,
+    "temp_max": 31.1
+   },
+   "2025-12-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.0,
+    "temp_max": 36.0
+   },
+   "2025-12-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 53.3,
+    "temp_max": 31.8
+   },
+   "2025-12-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.2,
+    "temp_max": 28.3
+   },
+   "2025-12-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.3,
+    "temp_max": 27.4
+   },
+   "2025-12-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.8,
+    "temp_max": 32.0
+   },
+   "2025-12-24": {
+    "lluvia_mm": 1.3,
+    "rafaga_kmh": 50.0,
+    "temp_max": 28.9
+   },
+   "2025-12-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 49.3,
+    "temp_max": 33.9
+   },
+   "2025-12-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 50.8,
+    "temp_max": 35.7
+   },
+   "2025-12-27": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 52.9,
+    "temp_max": 29.7
+   },
+   "2025-12-28": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 51.1,
+    "temp_max": 32.8
+   },
+   "2025-12-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.8,
+    "temp_max": 31.3
+   },
+   "2025-12-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.6,
+    "temp_max": 33.2
+   },
+   "2025-12-31": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.7,
+    "temp_max": 32.5
+   },
+   "2026-01-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.0,
+    "temp_max": 35.4
+   },
+   "2026-01-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 55.8,
+    "temp_max": 32.5
+   },
+   "2026-01-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.4,
+    "temp_max": 30.3
+   },
+   "2026-01-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.1,
+    "temp_max": 29.9
+   },
+   "2026-01-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.2,
+    "temp_max": 33.4
+   },
+   "2026-01-06": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 50.0,
+    "temp_max": 31.1
+   },
+   "2026-01-07": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 47.2,
+    "temp_max": 32.7
+   },
+   "2026-01-08": {
+    "lluvia_mm": 18.8,
+    "rafaga_kmh": 52.2,
+    "temp_max": 25.1
+   },
+   "2026-01-09": {
+    "lluvia_mm": 3.8,
+    "rafaga_kmh": 45.7,
+    "temp_max": 23.7
+   },
+   "2026-01-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.8,
+    "temp_max": 28.9
+   },
+   "2026-01-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 35.6,
+    "temp_max": 34.7
+   },
+   "2026-01-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 59.0,
+    "temp_max": 32.2
+   },
+   "2026-01-13": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 51.8,
+    "temp_max": 29.7
+   },
+   "2026-01-14": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 42.1,
+    "temp_max": 33.2
+   },
+   "2026-01-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 49.0,
+    "temp_max": 28.4
+   },
+   "2026-01-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.0,
+    "temp_max": 32.6
+   },
+   "2026-01-17": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 37.4,
+    "temp_max": 31.1
+   },
+   "2026-01-18": {
+    "lluvia_mm": 1.0,
+    "rafaga_kmh": 42.5,
+    "temp_max": 26.9
+   },
+   "2026-01-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.8,
+    "temp_max": 30.5
+   },
+   "2026-01-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.9,
+    "temp_max": 32.3
+   },
+   "2026-01-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.8,
+    "temp_max": 35.0
+   },
+   "2026-01-22": {
+    "lluvia_mm": 1.3,
+    "rafaga_kmh": 45.0,
+    "temp_max": 33.1
+   },
+   "2026-01-23": {
+    "lluvia_mm": 1.5,
+    "rafaga_kmh": 37.1,
+    "temp_max": 32.9
+   },
+   "2026-01-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 47.9,
+    "temp_max": 28.4
+   },
+   "2026-01-25": {
+    "lluvia_mm": 2.8,
+    "rafaga_kmh": 31.0,
+    "temp_max": 30.2
+   },
+   "2026-01-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.2,
+    "temp_max": 29.2
+   },
+   "2026-01-27": {
+    "lluvia_mm": 3.0,
+    "rafaga_kmh": 46.1,
+    "temp_max": 30.8
+   },
+   "2026-01-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.1,
+    "temp_max": 33.2
+   },
+   "2026-01-29": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 36.0,
+    "temp_max": 34.9
+   },
+   "2026-01-30": {
+    "lluvia_mm": 1.9,
+    "rafaga_kmh": 45.0,
+    "temp_max": 34.7
+   },
+   "2026-01-31": {
+    "lluvia_mm": 10.3,
+    "rafaga_kmh": 38.2,
+    "temp_max": 24.5
+   },
+   "2026-02-01": {
+    "lluvia_mm": 5.3,
+    "rafaga_kmh": 38.9,
+    "temp_max": 26.5
+   },
+   "2026-02-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.8,
+    "temp_max": 31.7
+   },
+   "2026-02-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 47.9,
+    "temp_max": 31.5
+   },
+   "2026-02-04": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 45.0,
+    "temp_max": 28.4
+   },
+   "2026-02-05": {
+    "lluvia_mm": 3.9,
+    "rafaga_kmh": 39.6,
+    "temp_max": 22.8
+   },
+   "2026-02-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.4,
+    "temp_max": 25.2
+   },
+   "2026-02-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.3,
+    "temp_max": 29.9
+   },
+   "2026-02-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.4,
+    "temp_max": 31.3
+   },
+   "2026-02-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 53.6,
+    "temp_max": 27.9
+   },
+   "2026-02-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.2,
+    "temp_max": 33.7
+   },
+   "2026-02-11": {
+    "lluvia_mm": 1.6,
+    "rafaga_kmh": 44.3,
+    "temp_max": 26.5
+   },
+   "2026-02-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.8,
+    "temp_max": 26.2
+   },
+   "2026-02-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.4,
+    "temp_max": 28.1
+   },
+   "2026-02-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.2,
+    "temp_max": 31.5
+   },
+   "2026-02-15": {
+    "lluvia_mm": 3.0,
+    "rafaga_kmh": 41.4,
+    "temp_max": 27.3
+   },
+   "2026-02-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.5,
+    "temp_max": 30.9
+   },
+   "2026-02-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.0,
+    "temp_max": 31.4
+   },
+   "2026-02-18": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 29.9,
+    "temp_max": 28.8
+   },
+   "2026-02-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 51.1,
+    "temp_max": 27.4
+   },
+   "2026-02-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.6,
+    "temp_max": 25.9
+   },
+   "2026-02-21": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 24.5,
+    "temp_max": 25.1
+   },
+   "2026-02-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.6,
+    "temp_max": 26.6
+   },
+   "2026-02-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.0,
+    "temp_max": 31.1
+   },
+   "2026-02-24": {
+    "lluvia_mm": 1.0,
+    "rafaga_kmh": 58.0,
+    "temp_max": 28.5
+   },
+   "2026-02-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 27.3
+   },
+   "2026-02-26": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 45.0,
+    "temp_max": 29.5
+   },
+   "2026-02-27": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 44.6,
+    "temp_max": 27.5
+   },
+   "2026-02-28": {
+    "lluvia_mm": 1.9,
+    "rafaga_kmh": 44.3,
+    "temp_max": 28.6
+   },
+   "2026-03-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.8,
+    "temp_max": 32.7
+   },
+   "2026-03-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 59.8,
+    "temp_max": 32.9
+   },
+   "2026-03-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 47.5,
+    "temp_max": 23.7
+   },
+   "2026-03-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.4,
+    "temp_max": 27.6
+   },
+   "2026-03-05": {
+    "lluvia_mm": 2.3,
+    "rafaga_kmh": 40.3,
+    "temp_max": 24.8
+   },
+   "2026-03-06": {
+    "lluvia_mm": 3.4,
+    "rafaga_kmh": 20.2,
+    "temp_max": 21.5
+   },
+   "2026-03-07": {
+    "lluvia_mm": 13.6,
+    "rafaga_kmh": 35.3,
+    "temp_max": 24.8
+   },
+   "2026-03-08": {
+    "lluvia_mm": 8.4,
+    "rafaga_kmh": 52.6,
+    "temp_max": 22.4
+   },
+   "2026-03-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.0,
+    "temp_max": 22.7
+   },
+   "2026-03-10": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 19.4,
+    "temp_max": 24.5
+   },
+   "2026-03-11": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 23.0,
+    "temp_max": 24.5
+   },
+   "2026-03-12": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 22.7,
+    "temp_max": 25.3
+   },
+   "2026-03-13": {
+    "lluvia_mm": 0.9,
+    "rafaga_kmh": 34.6,
+    "temp_max": 25.7
+   },
+   "2026-03-14": {
+    "lluvia_mm": 1.7,
+    "rafaga_kmh": 26.3,
+    "temp_max": 23.8
+   },
+   "2026-03-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.3,
+    "temp_max": 28.8
+   },
+   "2026-03-16": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 36.4,
+    "temp_max": 22.2
+   },
+   "2026-03-17": {
+    "lluvia_mm": 1.4,
+    "rafaga_kmh": 57.6,
+    "temp_max": 22.9
+   },
+   "2026-03-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.8,
+    "temp_max": 24.2
+   },
+   "2026-03-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 43.6,
+    "temp_max": 28.2
+   },
+   "2026-03-20": {
+    "lluvia_mm": 1.6,
+    "rafaga_kmh": 46.4,
+    "temp_max": 21.4
+   },
+   "2026-03-21": {
+    "lluvia_mm": 0.9,
+    "rafaga_kmh": 26.6,
+    "temp_max": 15.0
+   },
+   "2026-03-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.7,
+    "temp_max": 24.3
+   },
+   "2026-03-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 55.1,
+    "temp_max": 19.8
+   },
+   "2026-03-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.0,
+    "temp_max": 26.2
+   },
+   "2026-03-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 62.3,
+    "temp_max": 20.8
+   },
+   "2026-03-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.4,
+    "temp_max": 23.5
+   },
+   "2026-03-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.2,
+    "temp_max": 26.8
+   },
+   "2026-03-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 16.9,
+    "temp_max": 28.0
+   },
+   "2026-03-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.5,
+    "temp_max": 30.9
+   },
+   "2026-03-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.9,
+    "temp_max": 31.9
+   },
+   "2026-03-31": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 32.4,
+    "temp_max": 32.8
+   },
+   "2026-04-01": {
+    "lluvia_mm": 2.6,
+    "rafaga_kmh": 37.8,
+    "temp_max": 24.1
+   },
+   "2026-04-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.5,
+    "temp_max": 24.2
+   },
+   "2026-04-03": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 37.1,
+    "temp_max": 27.2
+   },
+   "2026-04-04": {
+    "lluvia_mm": 4.6,
+    "rafaga_kmh": 45.0,
+    "temp_max": 20.0
+   },
+   "2026-04-05": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 33.8,
+    "temp_max": 13.3
+   },
+   "2026-04-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.0,
+    "temp_max": 19.7
+   },
+   "2026-04-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.1,
+    "temp_max": 19.7
+   },
+   "2026-04-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.8,
+    "temp_max": 19.4
+   },
+   "2026-04-09": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 23.4,
+    "temp_max": 19.6
+   },
+   "2026-04-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.2,
+    "temp_max": 21.4
+   },
+   "2026-04-11": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 24.8,
+    "temp_max": 23.9
+   },
+   "2026-04-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.6,
+    "temp_max": 24.4
+   },
+   "2026-04-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 23.0
+   },
+   "2026-04-14": {
+    "lluvia_mm": 1.0,
+    "rafaga_kmh": 41.0,
+    "temp_max": 26.2
+   },
+   "2026-04-15": {
+    "lluvia_mm": 1.7,
+    "rafaga_kmh": 40.7,
+    "temp_max": 21.2
+   },
+   "2026-04-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.0,
+    "temp_max": 23.9
+   },
+   "2026-04-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.6,
+    "temp_max": 25.9
+   },
+   "2026-04-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.4,
+    "temp_max": 23.7
+   },
+   "2026-04-19": {
+    "lluvia_mm": 1.2,
+    "rafaga_kmh": 57.2,
+    "temp_max": 19.4
+   },
+   "2026-04-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.2,
+    "temp_max": 15.7
+   },
+   "2026-04-21": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 23.8,
+    "temp_max": 15.2
+   },
+   "2026-04-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.0,
+    "temp_max": 19.8
+   },
+   "2026-04-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.5,
+    "temp_max": 20.3
+   },
+   "2026-04-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.9,
+    "temp_max": 22.5
+   },
+   "2026-04-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.2,
+    "temp_max": 17.4
+   },
+   "2026-04-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 52.9,
+    "temp_max": 16.1
+   },
+   "2026-04-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.8,
+    "temp_max": 15.2
+   },
+   "2026-04-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.8,
+    "temp_max": 19.3
+   },
+   "2026-04-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.0,
+    "temp_max": 24.5
+   },
+   "2026-04-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.3,
+    "temp_max": 22.1
+   },
+   "2026-05-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.7,
+    "temp_max": 24.0
+   },
+   "2026-05-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 31.7,
+    "temp_max": 14.0
+   },
+   "2026-05-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.5,
+    "temp_max": 17.7
+   },
+   "2026-05-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 19.4,
+    "temp_max": 22.3
+   },
+   "2026-05-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.8,
+    "temp_max": 22.8
+   },
+   "2026-05-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 86.8,
+    "temp_max": 26.2
+   },
+   "2026-05-07": {
+    "lluvia_mm": 4.8,
+    "rafaga_kmh": 37.8,
+    "temp_max": 18.9
+   },
+   "2026-05-08": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 65.9,
+    "temp_max": 14.4
+   },
+   "2026-05-09": {
+    "lluvia_mm": 0.9,
+    "rafaga_kmh": 34.9,
+    "temp_max": 10.8
+   },
+   "2026-05-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 21.6,
+    "temp_max": 16.1
+   },
+   "2026-05-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.0,
+    "temp_max": 18.4
+   },
+   "2026-05-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.5,
+    "temp_max": 24.4
+   },
+   "2026-05-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 21.6,
+    "temp_max": 20.0
+   },
+   "2026-05-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.5,
+    "temp_max": 17.0
+   },
+   "2026-05-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 21.6,
+    "temp_max": 18.3
+   },
+   "2026-05-16": {
+    "lluvia_mm": 3.5,
+    "rafaga_kmh": 46.1,
+    "temp_max": 13.0
+   },
+   "2026-05-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.0,
+    "temp_max": 11.5
+   },
+   "2026-05-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.8,
+    "temp_max": 13.0
+   },
+   "2026-05-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 19.8,
+    "temp_max": 17.9
+   },
+   "2026-05-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.3,
+    "temp_max": 15.3
+   },
+   "2026-05-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.6,
+    "temp_max": 12.4
+   },
+   "2026-05-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.5,
+    "temp_max": 13.7
+   },
+   "2026-05-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.0,
+    "temp_max": 12.8
+   },
+   "2026-05-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.3,
+    "temp_max": 14.5
+   },
+   "2026-05-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.0,
+    "temp_max": 16.2
+   },
+   "2026-05-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.7,
+    "temp_max": 15.6
+   },
+   "2026-05-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.3,
+    "temp_max": 16.0
+   },
+   "2026-05-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 18.0
+   },
+   "2026-05-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 21.2,
+    "temp_max": 16.7
+   },
+   "2026-05-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.7,
+    "temp_max": 18.1
+   },
+   "2026-05-31": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.3,
+    "temp_max": 17.9
+   },
+   "2026-06-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 15.8,
+    "temp_max": 13.8
+   },
+   "2026-06-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 19.4,
+    "temp_max": 16.2
+   },
+   "2026-06-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.6,
+    "temp_max": 17.4
+   },
+   "2026-06-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 17.3,
+    "temp_max": 16.5
+   },
+   "2026-06-05": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 20.9,
+    "temp_max": 15.0
+   },
+   "2026-06-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.2,
+    "temp_max": 16.7
+   },
+   "2026-06-07": {
+    "lluvia_mm": 2.8,
+    "rafaga_kmh": 33.5,
+    "temp_max": 16.1
+   },
+   "2026-06-08": {
+    "lluvia_mm": 2.0,
+    "rafaga_kmh": 18.7,
+    "temp_max": 10.4
+   },
+   "2026-06-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 18.7,
+    "temp_max": 12.2
+   },
+   "2026-06-10": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 20.5,
+    "temp_max": 16.0
+   },
+   "2026-06-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 19.1,
+    "temp_max": 13.5
+   },
+   "2026-06-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 18.4,
+    "temp_max": 15.2
+   },
+   "2026-06-13": {
+    "lluvia_mm": 0.6,
+    "rafaga_kmh": 34.9,
+    "temp_max": 10.8
+   },
+   "2026-06-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.5,
+    "temp_max": 10.7
+   },
+   "2026-06-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.3,
+    "temp_max": 13.4
+   },
+   "2026-06-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 17.6,
+    "temp_max": 16.8
+   },
+   "2026-06-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.0,
+    "temp_max": 14.1
+   },
+   "2026-06-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 52.2,
+    "temp_max": 18.7
+   },
+   "2026-06-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.8,
+    "temp_max": 13.5
+   },
+   "2026-06-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.8,
+    "temp_max": 19.0
+   },
+   "2026-06-21": {
+    "lluvia_mm": 0.9,
+    "rafaga_kmh": 53.6,
+    "temp_max": 14.0
+   },
+   "2026-06-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.8,
+    "temp_max": 10.2
+   },
+   "2026-06-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.7,
+    "temp_max": 13.0
+   },
+   "2026-06-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.8,
+    "temp_max": 13.3
+   },
+   "2026-06-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.3,
+    "temp_max": 13.2
+   },
+   "2026-06-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.6,
+    "temp_max": 18.7
+   },
+   "2026-06-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.8,
+    "temp_max": 15.1
+   },
+   "2026-06-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 51.5,
+    "temp_max": 10.3
+   },
+   "2026-06-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.7,
+    "temp_max": 10.2
+   },
+   "2026-06-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.2,
+    "temp_max": 9.7
+   },
+   "2026-07-01": {
+    "lluvia_mm": 1.4,
+    "rafaga_kmh": 51.1,
+    "temp_max": 7.5
+   },
+   "2026-07-02": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 16.6,
+    "temp_max": 1.1
+   },
+   "2026-07-03": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 31.7,
+    "temp_max": 3.5
+   },
+   "2026-07-04": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 26.3,
+    "temp_max": 4.7
+   },
+   "2026-07-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.2,
+    "temp_max": 9.8
+   },
+   "2026-07-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 17.6,
+    "temp_max": 11.0
+   },
+   "2026-07-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 15.8,
+    "temp_max": 14.1
+   },
+   "2026-07-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 13.7,
+    "temp_max": 19.2
+   },
+   "2026-07-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.9,
+    "temp_max": 18.4
+   },
+   "2026-07-10": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 23.0,
+    "temp_max": 12.1
+   },
+   "2026-07-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.6,
+    "temp_max": 10.3
+   },
+   "2026-07-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.5,
+    "temp_max": 12.6
+   },
+   "2026-07-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.1,
+    "temp_max": 13.3
+   },
+   "2026-07-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 21.2,
+    "temp_max": 14.6
+   },
+   "2026-07-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.6,
+    "temp_max": 18.0
+   },
+   "2026-07-16": {
+    "lluvia_mm": 2.5,
+    "rafaga_kmh": 23.8,
+    "temp_max": 17.9
+   },
+   "2026-07-17": {
+    "lluvia_mm": 5.2,
+    "rafaga_kmh": 25.9,
+    "temp_max": 16.8
+   },
+   "2026-07-18": {
+    "lluvia_mm": 1.8,
+    "rafaga_kmh": 29.2,
+    "temp_max": 13.9
+   },
+   "2026-07-19": {
+    "lluvia_mm": 1.2,
+    "rafaga_kmh": 19.4,
+    "temp_max": 12.9
+   },
+   "2026-07-20": {
+    "lluvia_mm": 6.1,
+    "rafaga_kmh": 26.3,
+    "temp_max": 10.7
+   },
+   "2026-07-21": {
+    "lluvia_mm": 5.5,
+    "rafaga_kmh": 19.8,
+    "temp_max": 7.6
+   },
+   "2026-07-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.6,
+    "temp_max": 7.4
+   },
+   "2026-07-23": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 17.3,
+    "temp_max": 8.5
+   },
+   "2026-07-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 18.0,
+    "temp_max": 14.1
+   },
+   "2026-07-25": {
+    "lluvia_mm": 1.0,
+    "rafaga_kmh": 16.9,
+    "temp_max": 16.2
+   },
+   "2026-07-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 16.6,
+    "temp_max": 16.1
+   },
+   "2026-07-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.8,
+    "temp_max": 23.9
+   },
+   "2026-07-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.4,
+    "temp_max": 18.3
+   },
+   "2026-07-29": {
+    "lluvia_mm": 1.2,
+    "rafaga_kmh": 25.2,
+    "temp_max": 13.8
+   },
+   "2026-07-30": {
+    "lluvia_mm": 0.6,
+    "rafaga_kmh": 20.2,
+    "temp_max": 14.3
+   },
+   "2026-07-31": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 54.4,
+    "temp_max": 23.4
+   },
+   "2026-08-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.9,
+    "temp_max": 16.5
+   },
+   "2026-08-02": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 37.1,
+    "temp_max": 18.2
+   },
+   "2026-08-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.6,
+    "temp_max": 17.0
+   },
+   "2026-08-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 19.8,
+    "temp_max": 15.8
+   },
+   "2026-08-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.4,
+    "temp_max": 18.3
+   },
+   "2026-08-06": {
+    "lluvia_mm": 2.1,
+    "rafaga_kmh": 74.9,
+    "temp_max": 19.8
+   },
+   "2026-08-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 68.4,
+    "temp_max": 18.3
+   },
+   "2026-08-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 47.9,
+    "temp_max": 11.9
+   },
+   "2026-08-09": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 51.8,
+    "temp_max": 8.7
+   },
+   "2026-08-10": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 46.8,
+    "temp_max": 6.6
+   },
+   "2026-08-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.1,
+    "temp_max": 10.9
+   },
+   "2026-08-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.9,
+    "temp_max": 12.0
+   },
+   "2026-08-13": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 18.7,
+    "temp_max": 10.4
+   },
+   "2026-08-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 18.7,
+    "temp_max": 12.9
+   },
+   "2026-08-15": {
+    "lluvia_mm": 1.6,
+    "rafaga_kmh": 19.4,
+    "temp_max": 13.5
+   },
+   "2026-08-16": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 24.8,
+    "temp_max": 15.4
+   },
+   "2026-08-17": {
+    "lluvia_mm": 7.8,
+    "rafaga_kmh": 65.2,
+    "temp_max": 10.4
+   },
+   "2026-08-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.4,
+    "temp_max": 13.2
+   },
+   "2026-08-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 17.6,
+    "temp_max": 20.6
+   },
+   "2026-08-20": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 14.8,
+    "temp_max": 23.4
+   },
+   "2026-08-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.1,
+    "temp_max": 13.7
+   },
+   "2026-08-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.1,
+    "temp_max": 14.0
+   },
+   "2026-08-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.0,
+    "temp_max": 13.3
+   },
+   "2026-08-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 17.6,
+    "temp_max": 14.7
+   },
+   "2026-08-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 20.2,
+    "temp_max": 17.8
+   },
+   "2026-08-26": {
+    "lluvia_mm": 1.9,
+    "rafaga_kmh": 32.8,
+    "temp_max": 20.9
+   },
+   "2026-08-27": {
+    "lluvia_mm": 9.8,
+    "rafaga_kmh": 35.6,
+    "temp_max": 14.9
+   },
+   "2026-08-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.8,
+    "temp_max": 20.2
+   },
+   "2026-08-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.0,
+    "temp_max": 19.7
+   },
+   "2026-08-30": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.7,
+    "temp_max": 19.8
+   },
+   "2026-08-31": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.5,
+    "temp_max": 21.1
+   },
+   "2026-09-01": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.8,
+    "temp_max": 20.8
+   },
+   "2026-09-02": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 44.3,
+    "temp_max": 26.2
+   },
+   "2026-09-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 43.9,
+    "temp_max": 18.7
+   },
+   "2026-09-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.2,
+    "temp_max": 18.5
+   },
+   "2026-09-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 59.0,
+    "temp_max": 11.3
+   },
+   "2026-09-06": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.0,
+    "temp_max": 7.4
+   },
+   "2026-09-07": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 26.6,
+    "temp_max": 13.4
+   },
+   "2026-09-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.1,
+    "temp_max": 19.9
+   },
+   "2026-09-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 49.3,
+    "temp_max": 19.4
+   },
+   "2026-09-10": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 22.3,
+    "temp_max": 18.8
+   },
+   "2026-09-11": {
+    "lluvia_mm": 8.6,
+    "rafaga_kmh": 63.7,
+    "temp_max": 15.8
+   },
+   "2026-09-12": {
+    "lluvia_mm": 4.5,
+    "rafaga_kmh": 54.4,
+    "temp_max": 5.6
+   },
+   "2026-09-13": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.8,
+    "temp_max": 8.8
+   },
+   "2026-09-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.9,
+    "temp_max": 16.5
+   },
+   "2026-09-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.5,
+    "temp_max": 18.7
+   },
+   "2026-09-16": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.2,
+    "temp_max": 21.7
+   },
+   "2026-09-17": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.8,
+    "temp_max": 25.0
+   },
+   "2026-09-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.1,
+    "temp_max": 27.5
+   },
+   "2026-09-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 57.6,
+    "temp_max": 29.4
+   },
+   "2026-09-20": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 69.1,
+    "temp_max": 26.0
+   },
+   "2026-09-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 60.8,
+    "temp_max": 21.1
+   },
+   "2026-09-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 39.2,
+    "temp_max": 18.8
+   },
+   "2026-09-23": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 27.0,
+    "temp_max": 23.9
+   },
+   "2026-09-24": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 33.1,
+    "temp_max": 31.4
+   },
+   "2026-09-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 45.0,
+    "temp_max": 29.0
+   },
+   "2026-09-26": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.5,
+    "temp_max": 28.2
+   },
+   "2026-09-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 28.1,
+    "temp_max": 28.6
+   },
+   "2026-09-28": {
+    "lluvia_mm": 1.4,
+    "rafaga_kmh": 42.8,
+    "temp_max": 20.2
+   },
+   "2026-09-29": {
+    "lluvia_mm": 1.6,
+    "rafaga_kmh": 30.2,
+    "temp_max": 13.8
+   },
+   "2026-09-30": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 64.4,
+    "temp_max": 21.1
+   },
+   "2026-10-01": {
+    "lluvia_mm": 2.6,
+    "rafaga_kmh": 41.8,
+    "temp_max": 17.6
+   },
+   "2026-10-02": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 42.1,
+    "temp_max": 24.7
+   },
+   "2026-10-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 42.8,
+    "temp_max": 22.0
+   },
+   "2026-10-04": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 32.0,
+    "temp_max": 22.3
+   },
+   "2026-10-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.9,
+    "temp_max": 20.4
+   },
+   "2026-10-06": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 50.4,
+    "temp_max": 22.9
+   },
+   "2026-10-07": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 51.5,
+    "temp_max": 19.9
+   },
+   "2026-10-08": {
+    "lluvia_mm": 9.0,
+    "rafaga_kmh": 29.5,
+    "temp_max": 14.3
+   },
+   "2026-10-09": {
+    "lluvia_mm": 8.8,
+    "rafaga_kmh": 47.2,
+    "temp_max": 15.1
+   },
+   "2026-10-10": {
+    "lluvia_mm": 0.8,
+    "rafaga_kmh": 30.2,
+    "temp_max": 13.3
+   },
+   "2026-10-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 21.6,
+    "temp_max": 15.7
+   },
+   "2026-10-12": {
+    "lluvia_mm": 3.5,
+    "rafaga_kmh": 36.7,
+    "temp_max": 17.3
+   },
+   "2026-10-13": {
+    "lluvia_mm": 3.9,
+    "rafaga_kmh": 51.8,
+    "temp_max": 16.5
+   },
+   "2026-10-14": {
+    "lluvia_mm": 8.2,
+    "rafaga_kmh": 27.7,
+    "temp_max": 16.8
+   },
+   "2026-10-15": {
+    "lluvia_mm": 2.1,
+    "rafaga_kmh": 19.8,
+    "temp_max": 15.1
+   },
+   "2026-10-16": {
+    "lluvia_mm": 5.2,
+    "rafaga_kmh": 28.4,
+    "temp_max": 15.6
+   },
+   "2026-10-17": {
+    "lluvia_mm": 5.0,
+    "rafaga_kmh": 21.6,
+    "temp_max": 16.4
+   },
+   "2026-10-18": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.8,
+    "temp_max": 18.2
+   },
+   "2026-10-19": {
+    "lluvia_mm": 2.1,
+    "rafaga_kmh": 32.4,
+    "temp_max": 19.6
+   },
+   "2026-10-20": {
+    "lluvia_mm": 4.9,
+    "rafaga_kmh": 28.1,
+    "temp_max": 21.1
+   },
+   "2026-10-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.6,
+    "temp_max": 21.3
+   },
+   "2026-10-22": {
+    "lluvia_mm": 6.9,
+    "rafaga_kmh": 41.0,
+    "temp_max": 21.0
+   },
+   "2026-10-23": {
+    "lluvia_mm": 6.4,
+    "rafaga_kmh": 38.2,
+    "temp_max": 17.2
+   },
+   "2026-10-24": {
+    "lluvia_mm": 9.6,
+    "rafaga_kmh": 52.2,
+    "temp_max": 13.2
+   },
+   "2026-10-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.2,
+    "temp_max": 16.9
+   },
+   "2026-10-26": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 25.6,
+    "temp_max": 19.2
+   },
+   "2026-10-27": {
+    "lluvia_mm": 4.2,
+    "rafaga_kmh": 47.2,
+    "temp_max": 20.8
+   },
+   "2026-10-28": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 23.8,
+    "temp_max": 24.0
+   },
+   "2026-10-29": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 38.5,
+    "temp_max": 27.6
+   },
+   "2026-10-30": {
+    "lluvia_mm": 1.1,
+    "rafaga_kmh": 30.2,
+    "temp_max": 27.3
+   },
+   "2026-10-31": {
+    "lluvia_mm": 0.4,
+    "rafaga_kmh": 33.8,
+    "temp_max": 25.7
+   },
+   "2026-11-01": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 30.6,
+    "temp_max": 24.7
+   },
+   "2026-11-02": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 31.0,
+    "temp_max": 23.7
+   },
+   "2026-11-03": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.7,
+    "temp_max": 28.0
+   },
+   "2026-11-04": {
+    "lluvia_mm": 3.8,
+    "rafaga_kmh": 40.0,
+    "temp_max": 22.5
+   },
+   "2026-11-05": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 41.0,
+    "temp_max": 29.4
+   },
+   "2026-11-06": {
+    "lluvia_mm": 4.4,
+    "rafaga_kmh": 60.8,
+    "temp_max": 21.5
+   },
+   "2026-11-07": {
+    "lluvia_mm": 0.5,
+    "rafaga_kmh": 51.1,
+    "temp_max": 19.4
+   },
+   "2026-11-08": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 30.6,
+    "temp_max": 24.5
+   },
+   "2026-11-09": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 34.6,
+    "temp_max": 28.6
+   },
+   "2026-11-10": {
+    "lluvia_mm": 0.3,
+    "rafaga_kmh": 58.0,
+    "temp_max": 28.2
+   },
+   "2026-11-11": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.0,
+    "temp_max": 32.7
+   },
+   "2026-11-12": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 24.5,
+    "temp_max": 35.6
+   },
+   "2026-11-13": {
+    "lluvia_mm": 1.3,
+    "rafaga_kmh": 48.6,
+    "temp_max": 36.5
+   },
+   "2026-11-14": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 40.7,
+    "temp_max": 27.6
+   },
+   "2026-11-15": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 25.9,
+    "temp_max": 30.2
+   },
+   "2026-11-16": {
+    "lluvia_mm": 1.7,
+    "rafaga_kmh": 60.1,
+    "temp_max": 33.8
+   },
+   "2026-11-17": {
+    "lluvia_mm": 1.1,
+    "rafaga_kmh": 42.8,
+    "temp_max": 24.7
+   },
+   "2026-11-18": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 39.6,
+    "temp_max": 23.3
+   },
+   "2026-11-19": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 48.2,
+    "temp_max": 27.7
+   },
+   "2026-11-20": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 45.0,
+    "temp_max": 24.0
+   },
+   "2026-11-21": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 53.6,
+    "temp_max": 32.7
+   },
+   "2026-11-22": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 36.7,
+    "temp_max": 27.1
+   },
+   "2026-11-23": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 40.0,
+    "temp_max": 28.6
+   },
+   "2026-11-24": {
+    "lluvia_mm": 0.2,
+    "rafaga_kmh": 40.0,
+    "temp_max": 24.9
+   },
+   "2026-11-25": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 37.1,
+    "temp_max": 27.5
+   },
+   "2026-11-26": {
+    "lluvia_mm": 0.7,
+    "rafaga_kmh": 42.1,
+    "temp_max": 27.2
+   },
+   "2026-11-27": {
+    "lluvia_mm": 0.0,
+    "rafaga_kmh": 29.2,
+    "temp_max": 31.7
+   },
+   "2026-11-28": {
+    "lluvia_mm": 0.1,
+    "rafaga_kmh": 35.3,
+    "temp_max": 31.8
+   }
+  }
+ },
+ "feriados": [
+  {
+   "fecha": "2025-01-01",
+   "nombre": "Año nuevo",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2025-03-03",
+   "nombre": "Carnaval",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2025-03-04",
+   "nombre": "Carnaval",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2025-03-24",
+   "nombre": "Día Nacional de la Memoria por la Verdad y la Justicia",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2025-04-02",
+   "nombre": "Día del Veterano y de los Caídos en la Guerra de Malvinas",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2025-04-18",
+   "nombre": "Viernes Santo",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2025-05-01",
+   "nombre": "Día del Trabajador",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2025-05-02",
+   "nombre": "Puente turístico no laborable",
+   "tipo": "puente"
+  },
+  {
+   "fecha": "2025-05-25",
+   "nombre": "Día de la Revolución de Mayo",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2025-06-16",
+   "nombre": "Paso a la Inmortalidad del General Martín Güemes",
+   "tipo": "trasladable"
+  },
+  {
+   "fecha": "2025-06-20",
+   "nombre": "Paso a la Inmortalidad del General Manuel Belgrano",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2025-07-09",
+   "nombre": "Día de la Independencia",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2025-08-15",
+   "nombre": "Puente turístico no laborable",
+   "tipo": "puente"
+  },
+  {
+   "fecha": "2025-08-17",
+   "nombre": "Paso a la Inmortalidad del Gral. José de San Martín",
+   "tipo": "trasladable"
+  },
+  {
+   "fecha": "2025-10-10",
+   "nombre": "Puente turístico no laborable",
+   "tipo": "puente"
+  },
+  {
+   "fecha": "2025-10-12",
+   "nombre": "Día del Respeto a la Diversidad Cultural",
+   "tipo": "trasladable"
+  },
+  {
+   "fecha": "2025-11-21",
+   "nombre": "Puente turístico no laborable",
+   "tipo": "puente"
+  },
+  {
+   "fecha": "2025-11-24",
+   "nombre": "Día de la Soberanía Nacional",
+   "tipo": "trasladable"
+  },
+  {
+   "fecha": "2025-12-08",
+   "nombre": "Día de la Inmaculada Concepción de María",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2025-12-25",
+   "nombre": "Navidad",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2026-01-01",
+   "nombre": "Año nuevo",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2026-02-16",
+   "nombre": "Carnaval",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2026-02-17",
+   "nombre": "Carnaval",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2026-03-23",
+   "nombre": "Puente turístico no laborable",
+   "tipo": "puente"
+  },
+  {
+   "fecha": "2026-03-24",
+   "nombre": "Día Nacional de la Memoria por la Verdad y la Justicia",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2026-04-02",
+   "nombre": "Día del Veterano y de los Caídos en la Guerra de Malvinas",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2026-04-03",
+   "nombre": "Viernes Santo",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2026-05-01",
+   "nombre": "Día del Trabajador",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2026-05-25",
+   "nombre": "Día de la Revolución de Mayo",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2026-06-15",
+   "nombre": "Paso a la Inmortalidad del General Martín Güemes (17/6)",
+   "tipo": "trasladable"
+  },
+  {
+   "fecha": "2026-06-20",
+   "nombre": "Paso a la Inmortalidad del General Manuel Belgrano",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2026-07-09",
+   "nombre": "Día de la Independencia",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2026-07-10",
+   "nombre": "Puente turístico no laborable",
+   "tipo": "puente"
+  },
+  {
+   "fecha": "2026-08-17",
+   "nombre": "Paso a la Inmortalidad del Gral. José de San Martín",
+   "tipo": "trasladable"
+  },
+  {
+   "fecha": "2026-10-12",
+   "nombre": "Día del Respeto a la Diversidad Cultural",
+   "tipo": "trasladable"
+  },
+  {
+   "fecha": "2026-11-09",
+   "nombre": "Visita del papa León XIV",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2026-11-23",
+   "nombre": "Día de la Soberanía Nacional (20/11)",
+   "tipo": "trasladable"
+  },
+  {
+   "fecha": "2026-12-07",
+   "nombre": "Puente turístico no laborable",
+   "tipo": "puente"
+  },
+  {
+   "fecha": "2026-12-08",
+   "nombre": "Día de la Inmaculada Concepción de María",
+   "tipo": "inamovible"
+  },
+  {
+   "fecha": "2026-12-25",
+   "nombre": "Navidad",
+   "tipo": "inamovible"
+  }
+ ],
+ "ipc_nivel": {
+  "2024-12": 7694.0075,
+  "2025-01": 7864.1257,
+  "2025-02": 8052.9927,
+  "2025-03": 8353.3158,
+  "2025-04": 8585.6078,
+  "2025-05": 8714.4871,
+  "2025-06": 8855.5681,
+  "2025-07": 9023.973,
+  "2025-08": 9193.2441,
+  "2025-09": 9384.0922,
+  "2025-10": 9603.8623,
+  "2025-11": 9841.3581,
+  "2025-12": 10121.3715,
+  "2026-01": 10413.0309,
+  "2026-02": 10714.6255,
+  "2026-03": 11077.0608,
+  "2026-04": 11363.0904,
+  "2026-05": 11607.3937,
+  "2026-06": 11826.4103,
+  "2026-07": 12076.3937,
+  "2026-08": 12276.766,
+  "2026-09": 12514.1508,
+  "2026-10": 12785.9321
+ },
+ "ipc_regulados_var": {
+  "2024-12": 0.0337397900360572,
+  "2025-01": 0.0261337854328294,
+  "2025-02": 0.0232123681595903,
+  "2025-03": 0.0320774608600835,
+  "2025-04": 0.0177004558674951,
+  "2025-05": 0.0131252635849319,
+  "2025-06": 0.0222569514709087,
+  "2025-07": 0.0230555505796461,
+  "2025-08": 0.0266847268203089,
+  "2025-09": 0.0263435710657291,
+  "2025-10": 0.0256493652388209,
+  "2025-11": 0.0288874641456273,
+  "2025-12": 0.0329072047264813,
+  "2026-01": 0.0243023739980061,
+  "2026-02": 0.0425089037974124,
+  "2026-03": 0.0508242941231726,
+  "2026-04": 0.0468494064961164,
+  "2026-05": 0.0239609563107658,
+  "2026-06": 0.0229519194034295,
+  "2026-07": 0.0212717781531657,
+  "2026-08": 0.0223656566840142,
+  "2026-09": 0.0233617467891993,
+  "2026-10": 0.0285829195780313
+ },
+ "gasoil": {
+  "fuente": "APROXIMACIÓN: índice IPC Regulados (INDEC) escalado a 1000 ARS/l en dic-2024. Refrescar con la Secretaría de Energía cuando responda.",
+  "unidad": "ARS/litro (aprox.)",
+  "precios": {
+   "CAPITAL FEDERAL|2024-12": 1033.74,
+   "CORDOBA|2024-12": 1033.74,
+   "SANTA FE|2024-12": 1033.74,
+   "MENDOZA|2024-12": 1033.74,
+   "CAPITAL FEDERAL|2025-01": 1060.76,
+   "CORDOBA|2025-01": 1060.76,
+   "SANTA FE|2025-01": 1060.76,
+   "MENDOZA|2025-01": 1060.76,
+   "CAPITAL FEDERAL|2025-02": 1085.38,
+   "CORDOBA|2025-02": 1085.38,
+   "SANTA FE|2025-02": 1085.38,
+   "MENDOZA|2025-02": 1085.38,
+   "CAPITAL FEDERAL|2025-03": 1120.19,
+   "CORDOBA|2025-03": 1120.19,
+   "SANTA FE|2025-03": 1120.19,
+   "MENDOZA|2025-03": 1120.19,
+   "CAPITAL FEDERAL|2025-04": 1140.02,
+   "CORDOBA|2025-04": 1140.02,
+   "SANTA FE|2025-04": 1140.02,
+   "MENDOZA|2025-04": 1140.02,
+   "CAPITAL FEDERAL|2025-05": 1154.99,
+   "CORDOBA|2025-05": 1154.99,
+   "SANTA FE|2025-05": 1154.99,
+   "MENDOZA|2025-05": 1154.99,
+   "CAPITAL FEDERAL|2025-06": 1180.69,
+   "CORDOBA|2025-06": 1180.69,
+   "SANTA FE|2025-06": 1180.69,
+   "MENDOZA|2025-06": 1180.69,
+   "CAPITAL FEDERAL|2025-07": 1207.91,
+   "CORDOBA|2025-07": 1207.91,
+   "SANTA FE|2025-07": 1207.91,
+   "MENDOZA|2025-07": 1207.91,
+   "CAPITAL FEDERAL|2025-08": 1240.15,
+   "CORDOBA|2025-08": 1240.15,
+   "SANTA FE|2025-08": 1240.15,
+   "MENDOZA|2025-08": 1240.15,
+   "CAPITAL FEDERAL|2025-09": 1272.82,
+   "CORDOBA|2025-09": 1272.82,
+   "SANTA FE|2025-09": 1272.82,
+   "MENDOZA|2025-09": 1272.82,
+   "CAPITAL FEDERAL|2025-10": 1305.46,
+   "CORDOBA|2025-10": 1305.46,
+   "SANTA FE|2025-10": 1305.46,
+   "MENDOZA|2025-10": 1305.46,
+   "CAPITAL FEDERAL|2025-11": 1343.17,
+   "CORDOBA|2025-11": 1343.17,
+   "SANTA FE|2025-11": 1343.17,
+   "MENDOZA|2025-11": 1343.17,
+   "CAPITAL FEDERAL|2025-12": 1387.37,
+   "CORDOBA|2025-12": 1387.37,
+   "SANTA FE|2025-12": 1387.37,
+   "MENDOZA|2025-12": 1387.37,
+   "CAPITAL FEDERAL|2026-01": 1421.09,
+   "CORDOBA|2026-01": 1421.09,
+   "SANTA FE|2026-01": 1421.09,
+   "MENDOZA|2026-01": 1421.09,
+   "CAPITAL FEDERAL|2026-02": 1481.5,
+   "CORDOBA|2026-02": 1481.5,
+   "SANTA FE|2026-02": 1481.5,
+   "MENDOZA|2026-02": 1481.5,
+   "CAPITAL FEDERAL|2026-03": 1556.8,
+   "CORDOBA|2026-03": 1556.8,
+   "SANTA FE|2026-03": 1556.8,
+   "MENDOZA|2026-03": 1556.8,
+   "CAPITAL FEDERAL|2026-04": 1629.73,
+   "CORDOBA|2026-04": 1629.73,
+   "SANTA FE|2026-04": 1629.73,
+   "MENDOZA|2026-04": 1629.73,
+   "CAPITAL FEDERAL|2026-05": 1668.78,
+   "CORDOBA|2026-05": 1668.78,
+   "SANTA FE|2026-05": 1668.78,
+   "MENDOZA|2026-05": 1668.78,
+   "CAPITAL FEDERAL|2026-06": 1707.08,
+   "CORDOBA|2026-06": 1707.08,
+   "SANTA FE|2026-06": 1707.08,
+   "MENDOZA|2026-06": 1707.08,
+   "CAPITAL FEDERAL|2026-07": 1743.4,
+   "CORDOBA|2026-07": 1743.4,
+   "SANTA FE|2026-07": 1743.4,
+   "MENDOZA|2026-07": 1743.4,
+   "CAPITAL FEDERAL|2026-08": 1782.39,
+   "CORDOBA|2026-08": 1782.39,
+   "SANTA FE|2026-08": 1782.39,
+   "MENDOZA|2026-08": 1782.39,
+   "CAPITAL FEDERAL|2026-09": 1824.03,
+   "CORDOBA|2026-09": 1824.03,
+   "SANTA FE|2026-09": 1824.03,
+   "MENDOZA|2026-09": 1824.03,
+   "CAPITAL FEDERAL|2026-10": 1876.16,
+   "CORDOBA|2026-10": 1876.16,
+   "SANTA FE|2026-10": 1876.16,
+   "MENDOZA|2026-10": 1876.16
+  }
+ },
+ "eventos_ecommerce": [
+  {
+   "evento": "Hot Sale",
+   "desde": "2026-05-11",
+   "hasta": "2026-05-13"
+  },
+  {
+   "evento": "CyberMonday",
+   "desde": "2026-11-02",
+   "hasta": "2026-11-04"
+  },
+  {
+   "evento": "Black Friday",
+   "desde": "2026-11-27",
+   "hasta": "2026-11-27"
+  }
+ ]
+}

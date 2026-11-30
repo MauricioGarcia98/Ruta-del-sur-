@@ -1,0 +1,155 @@
+# Términos REALES de los 8 contratos de transporte (la "verdad" del simulador).
+#
+# En la empresa simulada nadie tiene este archivo: los contratos existen solo como PDF de 20-40 páginas
+# (simulador/documentos/contratos_pdf.py los genera a partir de acá, con redacción distinta en cada uno).
+# La plataforma tiene que recuperar estos términos leyendo los PDF (ai_parse_document + ai_extract, validado por una
+# persona) y el agente de reclamos tiene que citar la cláusula correcta. Este archivo se usa solo para:
+#   1) generar los PDF y las facturas, 2) calcular la verdad de las penalidades, 3) evaluar a la IA.
+#
+# Tarifas en ARS por entrega, vigentes a la fecha base del ajuste. Bandas de peso: hasta 5 kg / 5-20 kg / más de 20 kg.
+# Zonas: A (centro), B (conurbano / gran ciudad), C (periferia).
+#
+# penalidad.tipo:
+#   porcentaje    cada entrega fuera de SLA por encima de la tolerancia paga `valor` % de su tarifa
+#   monto_fijo    cada entrega fuera de SLA por encima de la tolerancia paga `valor` ARS (ajustado por IPC si `ajusta_ipc`)
+#   escalonada    según el % de cumplimiento del mes, se descuenta un % del total facturado del mes (tramos)
+# tolerancia_pct: % de entregas del mes que pueden llegar tarde sin penalidad (solo se penaliza el excedente)
+# tope_pct_factura: la penalidad del mes no puede superar este % del total facturado
+# fuerza_mayor_lluvia_mm: si está, las entregas de días con lluvia >= ese valor en la ciudad no se computan
+# sla.horas: plazo desde el DESPACHO del depósito (lo que pasa antes es responsabilidad de Rutas del Sur)
+
+transportistas:
+  - id: TN
+    razon_social: Transportes Norte S.A.
+    cuit: 30-71234567-1
+    canal: sftp_csv
+    ciudades: {AMBA: 0.30}
+    contrato: {numero: "RS-2025-014", firma: "2025-06-20", vigencia_desde: "2025-07-01", paginas: 34}
+    tarifas: {A: [3600, 5650, 9100], B: [4500, 7100, 11500], C: [6100, 9600, 15200]}
+    ajuste: {tipo: polinomica, peso_gasoil: 0.35, base: "2025-12", frecuencia: mensual}
+    sla: {horas: 24}
+    reentrega: {cobrable: true, pct_tarifa: 50}
+    penalidad: {tipo: porcentaje, valor: 20, tolerancia_pct: 5, tope_pct_factura: 8}
+    clausulas: {sla: "8.1", penalidad: "9.2", tope: "9.4", ajuste: "6.3", reentrega: "7.5", fuerza_mayor: "14.1"}
+    adendas:
+      - numero: 1
+        fecha: "2026-06-15"
+        vigencia_desde: "2026-07-01"
+        clausula: "Primera"
+        modifica: "9.2"
+        penalidad: {tipo: porcentaje, valor: 25, tolerancia_pct: 4, tope_pct_factura: 8}
+        motivo: "Renegociación por reclamos de clientes en zona B"
+
+  - id: LA
+    razon_social: Logística Andina S.R.L.
+    cuit: 30-70987654-3
+    canal: api
+    ciudades: {Mendoza: 0.50, Córdoba: 0.40}
+    contrato: {numero: "RS-2025-021", firma: "2025-08-01", vigencia_desde: "2025-08-15", paginas: 28}
+    tarifas: {A: [3300, 5200, 8400], B: [4200, 6650, 10800], C: [5800, 9100, 14500]}
+    ajuste: {tipo: ipc, base: "2025-12", frecuencia: trimestral}
+    sla: {horas: 48}
+    reentrega: {cobrable: true, pct_tarifa: 40}
+    penalidad:
+      tipo: escalonada
+      tramos: [{cumplimiento_menor_a: 95, pct_factura: 3}, {cumplimiento_menor_a: 90, pct_factura: 6},
+               {cumplimiento_menor_a: 85, pct_factura: 10}]
+      tope_pct_factura: 10
+    clausulas: {sla: "5.2", penalidad: "11.1", tope: "11.3", ajuste: "4.4", reentrega: "6.1", fuerza_mayor: "17.2"}
+    adendas: []
+
+  - id: RS
+    razon_social: Rápido Sur S.A.
+    cuit: 30-71555666-9
+    canal: api
+    ciudades: {AMBA: 0.25}
+    contrato: {numero: "RS-2024-077", firma: "2024-11-05", vigencia_desde: "2024-12-01", paginas: 40}
+    tarifas: {A: [3750, 5900, 9500], B: [4700, 7400, 11900], C: [6300, 9900, 15800]}
+    ajuste: {tipo: polinomica, peso_gasoil: 0.40, base: "2025-12", frecuencia: mensual}
+    sla: {horas: 24}
+    reentrega: {cobrable: false, pct_tarifa: 0}
+    penalidad: {tipo: monto_fijo, valor: 1800, ajusta_ipc: true, tolerancia_pct: 0, tope_pct_factura: 10,
+                fuerza_mayor_lluvia_mm: 20}
+    clausulas: {sla: "10.1", penalidad: "10.3", tope: "10.6", ajuste: "7.2", reentrega: "9.1", fuerza_mayor: "19.4"}
+    adendas: []
+
+  - id: EP
+    razon_social: Expreso Pampa S.A.
+    cuit: 30-69111222-5
+    canal: sftp_excel
+    ciudades: {Rosario: 0.50, Córdoba: 0.35}
+    contrato: {numero: "RS-2025-003", firma: "2025-02-10", vigencia_desde: "2025-03-01", paginas: 25}
+    tarifas: {A: [3200, 5050, 8100], B: [4050, 6400, 10300], C: [5500, 8700, 13900]}
+    ajuste: {tipo: polinomica, peso_gasoil: 0.30, base: "2025-12", frecuencia: mensual}
+    sla: {horas: 36}
+    reentrega: {cobrable: true, pct_tarifa: 60}
+    penalidad: {tipo: porcentaje, valor: 15, tolerancia_pct: 3, tope_pct_factura: 7}
+    clausulas: {sla: "7.1", penalidad: "8.4", tope: "8.6", ajuste: "5.1", reentrega: "7.3", fuerza_mayor: "15.2"}
+    adendas: []
+
+  - id: CL
+    razon_social: Correo Litoral S.A.
+    cuit: 30-70333444-7
+    canal: sftp_csv_latin1
+    ciudades: {Rosario: 0.50}
+    contrato: {numero: "RS-2025-030", firma: "2025-09-12", vigencia_desde: "2025-10-01", paginas: 22}
+    tarifas: {A: [3100, 4900, 7900], B: [3950, 6250, 10000], C: [5300, 8400, 13500]}
+    ajuste: {tipo: ipc, base: "2025-12", frecuencia: mensual}
+    sla: {horas: 24}
+    reentrega: {cobrable: true, pct_tarifa: 50}
+    penalidad: {tipo: monto_fijo, valor: 1500, ajusta_ipc: false, tolerancia_pct: 5, tope_pct_factura: 9}
+    clausulas: {sla: "6.2", penalidad: "9.1", tope: "9.3", ajuste: "5.5", reentrega: "6.4", fuerza_mayor: "13.1"}
+    adendas:
+      - numero: 1
+        fecha: "2026-03-20"
+        vigencia_desde: "2026-04-01"
+        clausula: "Segunda"
+        modifica: "9.1"
+        penalidad: {tipo: monto_fijo, valor: 2100, ajusta_ipc: false, tolerancia_pct: 5, tope_pct_factura: 9}
+        motivo: "Actualización del monto fijo por inflación"
+
+  - id: FC
+    razon_social: Flete Cuyo S.R.L.
+    cuit: 30-71888999-2
+    canal: mail_pdf
+    ciudades: {Mendoza: 0.50}
+    contrato: {numero: "RS-2025-018", firma: "2025-07-07", vigencia_desde: "2025-08-01", paginas: 31}
+    tarifas: {A: [3250, 5100, 8250], B: [4150, 6550, 10500], C: [5650, 8900, 14200]}
+    ajuste: {tipo: polinomica, peso_gasoil: 0.45, base: "2025-12", frecuencia: mensual}
+    sla: {horas: 36}
+    reentrega: {cobrable: true, pct_tarifa: 50}
+    penalidad:
+      tipo: escalonada
+      tramos: [{cumplimiento_menor_a: 93, pct_factura: 2}, {cumplimiento_menor_a: 88, pct_factura: 5},
+               {cumplimiento_menor_a: 80, pct_factura: 9}]
+      tope_pct_factura: 9
+    clausulas: {sla: "9.1", penalidad: "12.2", tope: "12.5", ajuste: "8.3", reentrega: "9.6", fuerza_mayor: "18.1"}
+    adendas: []
+
+  - id: ED
+    razon_social: Envíos Delta S.A.
+    cuit: 30-70777111-4
+    canal: mail_pdf
+    ciudades: {AMBA: 0.25}
+    contrato: {numero: "RS-2025-009", firma: "2025-04-01", vigencia_desde: "2025-04-15", paginas: 37}
+    tarifas: {A: [3550, 5600, 9000], B: [4450, 7000, 11300], C: [6000, 9450, 15100]}
+    ajuste: {tipo: polinomica, peso_gasoil: 0.35, base: "2025-12", frecuencia: mensual}
+    sla: {horas: 24}
+    reentrega: {cobrable: true, pct_tarifa: 50}
+    penalidad: {tipo: porcentaje, valor: 30, tolerancia_pct: 0, tope_pct_factura: 12, fuerza_mayor_lluvia_mm: 25}
+    clausulas: {sla: "11.2", penalidad: "13.1", tope: "13.4", ajuste: "9.2", reentrega: "11.7", fuerza_mayor: "21.3"}
+    adendas: []
+
+  - id: MY
+    razon_social: MotoYa S.A.S.
+    cuit: 30-71999000-6
+    canal: api
+    ciudades: {AMBA: 0.20, Córdoba: 0.25}
+    contrato: {numero: "RS-2026-002", firma: "2025-12-15", vigencia_desde: "2026-01-01", paginas: 20}
+    tarifas: {A: [3900, 6200, 9900], B: [4900, 7700, 12400], C: [6600, 10400, 16600]}
+    ajuste: {tipo: ipc, base: "2025-12", frecuencia: mensual}
+    sla: {horas: 24}
+    reentrega: {cobrable: true, pct_tarifa: 50}
+    penalidad: {tipo: porcentaje, valor: 10, tolerancia_pct: 2, tope_pct_factura: 6}
+    clausulas: {sla: "4.1", penalidad: "6.2", tope: "6.4", ajuste: "3.3", reentrega: "4.5", fuerza_mayor: "10.1"}
+    adendas: []
