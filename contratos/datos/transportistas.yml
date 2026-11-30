@@ -1,0 +1,23 @@
+# Contrato de datos con cada transportista: qué columnas mandan, en qué formato y zona horaria.
+# Airflow lo valida ANTES de subir a la landing (archivo que no cumple → cuarentena + alerta); la CI valida que los
+# normalizadores y este archivo estén de acuerdo. Cambiar un contrato = PR con revisión del dueño del dominio.
+version: 3
+dueno: operaciones
+garantias:
+  entrega: al_menos_una_vez          # un mismo estado puede llegar repetido → silver deduplica
+  clave_idempotencia: [transportista, guia, intento, ts]
+  frescura_max_horas: 30
+transportistas:
+  TN: {canal: sftp, formato: csv, encoding: utf-8, separador: ",", tz: America/Argentina/Buenos_Aires,
+       columnas: [guia, fecha_hora, estado, nro_intento, chofer], patron: "TN_estados_{yyyymmdd}.csv"}
+  CL: {canal: sftp, formato: csv, encoding: latin-1, separador: ";", tz: America/Argentina/Buenos_Aires,
+       columnas: ["Nº Guía", Fecha, Hora, Situación, Intento, Repartidor], patron: "CL_{ddmmyyyy}.csv"}
+  EP: {canal: sftp, formato: xlsx, fila_encabezado: 4, tz: America/Argentina/Buenos_Aires,
+       columnas: [Guía, Fecha, Hora, Estado, Intento, Chofer], patron: "EP_informe_{yyyy-mm-dd}.xlsx"}
+  LA: {canal: api, formato: json, tz: UTC, columnas: [tracking, event_time_utc, status, attempt, driver]}
+  RS: {canal: api, formato: json, tz: UTC, columnas: [tracking, event_time_utc, status, attempt, driver]}
+  MY: {canal: api, formato: json, tz: UTC, columnas: [tracking, event_time_utc, status, attempt, driver]}
+  FC: {canal: mail, formato: xlsx, fila_encabezado: 1, tz: America/Argentina/Buenos_Aires,
+       columnas: [GUIA, FECHA Y HORA, RESULTADO, INTENTO, CHOFER]}
+  ED: {canal: mail, formato: xlsx, fila_encabezado: 1, tz: America/Argentina/Buenos_Aires,
+       columnas: [GUIA, FECHA Y HORA, RESULTADO, INTENTO, CHOFER]}

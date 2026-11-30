@@ -32,3 +32,6 @@ ignore = ["E501"]
 testpaths = ["tests"]
 pythonpath = ["src", "."]
 markers = ["lento: genera la empresa completa a escala chica", "dbt: corre dbt build contra DuckDB"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["rutas_del_sur", "simulador", "fuentes", "rutas_comun", "agentes"]

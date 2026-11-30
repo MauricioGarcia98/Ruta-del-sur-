@@ -21,3 +21,4 @@ dbt/*.duckdb
 airflow/logs/
 airflow/airflow.db
 airflow/airflow.cfg
+airflow/.airflow_test/
