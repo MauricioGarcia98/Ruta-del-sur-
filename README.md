@@ -28,6 +28,8 @@ El directorio tiene tres preguntas que nadie podía contestar:
 
 ## Qué hace la plataforma
 
+![Arquitectura general](docs/arquitectura/img/01-general.png)
+
 ```mermaid
 flowchart LR
   subgraph Fuentes["Sistemas de Rutas del Sur (simulados, con defectos reales)"]

@@ -1,0 +1,1808 @@
+{
+ "type": "excalidraw",
+ "version": 2,
+ "source": "null",
+ "elements": [
+  {
+   "id": "03-ingesta-airflow-te297",
+   "type": "text",
+   "x": 40,
+   "y": 20,
+   "width": 844.279296875,
+   "height": 50,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1093496906,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656136,
+   "link": null,
+   "locked": false,
+   "text": "Ingesta: lo que pasa fuera de Databricks",
+   "fontSize": 40,
+   "fontFamily": 1,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 35,
+   "containerId": null,
+   "originalText": "Ingesta: lo que pasa fuera de Databricks",
+   "lineHeight": 1.25
+  },
+  {
+   "id": "03-ingesta-airflow-te298",
+   "type": "text",
+   "x": 42,
+   "y": 76,
+   "width": 316.1513671875,
+   "height": 20.7,
+   "angle": 0,
+   "strokeColor": "#495057",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1188565334,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656137,
+   "link": null,
+   "locked": false,
+   "text": "Airflow normaliza formato, no contenido",
+   "fontSize": 18,
+   "fontFamily": 2,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 16,
+   "containerId": null,
+   "originalText": "Airflow normaliza formato, no contenido",
+   "lineHeight": 1.15
+  },
+  {
+   "id": "03-ingesta-airflow-card299",
+   "type": "rectangle",
+   "x": 60,
+   "y": 190,
+   "width": 360,
+   "height": 80,
+   "angle": 0,
+   "strokeColor": "#e8590c",
+   "backgroundColor": "#ffd8a8",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": {
+    "type": 3
+   },
+   "seed": 1064097546,
+   "version": 2,
+   "versionNonce": 1933684234,
+   "isDeleted": false,
+   "boundElements": [
+    {
+     "id": "03-ingesta-airflow-ar337",
+     "type": "arrow"
+    }
+   ],
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false
+  },
+  {
+   "id": "03-ingesta-airflow-te301",
+   "type": "text",
+   "x": 76,
+   "y": 204,
+   "width": 142.2265625,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1538750102,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656137,
+   "link": null,
+   "locked": false,
+   "text": "TN · SFTP CSV",
+   "fontSize": 20,
+   "fontFamily": 2,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 17,
+   "containerId": null,
+   "originalText": "TN · SFTP CSV",
+   "lineHeight": 1.15
+  },
+  {
+   "id": "03-ingesta-airflow-card302",
+   "type": "rectangle",
+   "x": 60,
+   "y": 290,
+   "width": 360,
+   "height": 80,
+   "angle": 0,
+   "strokeColor": "#e8590c",
+   "backgroundColor": "#ffd8a8",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": {
+    "type": 3
+   },
+   "seed": 1989240266,
+   "version": 2,
+   "versionNonce": 662778762,
+   "isDeleted": false,
+   "boundElements": [
+    {
+     "id": "03-ingesta-airflow-ar338",
+     "type": "arrow"
+    }
+   ],
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false
+  },
+  {
+   "id": "03-ingesta-airflow-te304",
+   "type": "text",
+   "x": 76,
+   "y": 304,
+   "width": 161.162109375,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 33043414,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656137,
+   "link": null,
+   "locked": false,
+   "text": "CL · SFTP Latin-1",
+   "fontSize": 20,
+   "fontFamily": 2,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 17,
+   "containerId": null,
+   "originalText": "CL · SFTP Latin-1",
+   "lineHeight": 1.15
+  },
+  {
+   "id": "03-ingesta-airflow-card305",
+   "type": "rectangle",
+   "x": 60,
+   "y": 390,
+   "width": 360,
+   "height": 80,
+   "angle": 0,
+   "strokeColor": "#e8590c",
+   "backgroundColor": "#ffd8a8",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": {
+    "type": 3
+   },
+   "seed": 1605770378,
+   "version": 2,
+   "versionNonce": 1388140810,
+   "isDeleted": false,
+   "boundElements": [
+    {
+     "id": "03-ingesta-airflow-ar339",
+     "type": "arrow"
+    }
+   ],
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false
+  },
+  {
+   "id": "03-ingesta-airflow-te307",
+   "type": "text",
+   "x": 76,
+   "y": 404,
+   "width": 253.427734375,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 867125526,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656137,
+   "link": null,
+   "locked": false,
+   "text": "EP · SFTP Excel combinado",
+   "fontSize": 20,
+   "fontFamily": 2,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 17,
+   "containerId": null,
+   "originalText": "EP · SFTP Excel combinado",
+   "lineHeight": 1.15
+  },
+  {
+   "id": "03-ingesta-airflow-card308",
+   "type": "rectangle",
+   "x": 60,
+   "y": 490,
+   "width": 360,
+   "height": 80,
+   "angle": 0,
+   "strokeColor": "#0c8599",
+   "backgroundColor": "#c5f6fa",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": {
+    "type": 3
+   },
+   "seed": 412482378,
+   "version": 2,
+   "versionNonce": 374218378,
+   "isDeleted": false,
+   "boundElements": [
+    {
+     "id": "03-ingesta-airflow-ar340",
+     "type": "arrow"
+    }
+   ],
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false
+  },
+  {
+   "id": "03-ingesta-airflow-te310",
+   "type": "text",
+   "x": 76,
+   "y": 504,
+   "width": 136.728515625,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1615967830,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656137,
+   "link": null,
+   "locked": false,
+   "text": "LA · API OAuth",
+   "fontSize": 20,
+   "fontFamily": 2,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 17,
+   "containerId": null,
+   "originalText": "LA · API OAuth",
+   "lineHeight": 1.15
+  },
+  {
+   "id": "03-ingesta-airflow-card311",
+   "type": "rectangle",
+   "x": 60,
+   "y": 590,
+   "width": 360,
+   "height": 80,
+   "angle": 0,
+   "strokeColor": "#0c8599",
+   "backgroundColor": "#c5f6fa",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": {
+    "type": 3
+   },
+   "seed": 1334575626,
+   "version": 2,
+   "versionNonce": 495682570,
+   "isDeleted": false,
+   "boundElements": [
+    {
+     "id": "03-ingesta-airflow-ar341",
+     "type": "arrow"
+    }
+   ],
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false
+  },
+  {
+   "id": "03-ingesta-airflow-te313",
+   "type": "text",
+   "x": 76,
+   "y": 604,
+   "width": 195.078125,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1085569942,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656137,
+   "link": null,
+   "locked": false,
+   "text": "RS · API cursor + 429",
+   "fontSize": 20,
+   "fontFamily": 2,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 17,
+   "containerId": null,
+   "originalText": "RS · API cursor + 429",
+   "lineHeight": 1.15
+  },
+  {
+   "id": "03-ingesta-airflow-card314",
+   "type": "rectangle",
+   "x": 60,
+   "y": 690,
+   "width": 360,
+   "height": 80,
+   "angle": 0,
+   "strokeColor": "#0c8599",
+   "backgroundColor": "#c5f6fa",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": {
+    "type": 3
+   },
+   "seed": 798175434,
+   "version": 2,
+   "versionNonce": 500009354,
+   "isDeleted": false,
+   "boundElements": [
+    {
+     "id": "03-ingesta-airflow-ar342",
+     "type": "arrow"
+    }
+   ],
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false
+  },
+  {
+   "id": "03-ingesta-airflow-te316",
+   "type": "text",
+   "x": 76,
+   "y": 704,
+   "width": 238.984375,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 722245846,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656137,
+   "link": null,
+   "locked": false,
+   "text": "MY · API 500 intermitentes",
+   "fontSize": 20,
+   "fontFamily": 2,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 17,
+   "containerId": null,
+   "originalText": "MY · API 500 intermitentes",
+   "lineHeight": 1.15
+  },
+  {
+   "id": "03-ingesta-airflow-card317",
+   "type": "rectangle",
+   "x": 60,
+   "y": 790,
+   "width": 360,
+   "height": 80,
+   "angle": 0,
+   "strokeColor": "#c2255c",
+   "backgroundColor": "#fcc2d7",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": {
+    "type": 3
+   },
+   "seed": 1279690634,
+   "version": 2,
+   "versionNonce": 1449930506,
+   "isDeleted": false,
+   "boundElements": [
+    {
+     "id": "03-ingesta-airflow-ar343",
+     "type": "arrow"
+    }
+   ],
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false
+  },
+  {
+   "id": "03-ingesta-airflow-te319",
+   "type": "text",
+   "x": 76,
+   "y": 804,
+   "width": 197.255859375,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1726942742,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656137,
+   "link": null,
+   "locked": false,
+   "text": "FC / ED · mail + Excel",
+   "fontSize": 20,
+   "fontFamily": 2,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 17,
+   "containerId": null,
+   "originalText": "FC / ED · mail + Excel",
+   "lineHeight": 1.15
+  },
+  {
+   "id": "03-ingesta-airflow-card320",
+   "type": "rectangle",
+   "x": 520,
+   "y": 330,
+   "width": 400,
+   "height": 260,
+   "angle": 0,
+   "strokeColor": "#495057",
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": {
+    "type": 3
+   },
+   "seed": 232851018,
+   "version": 9,
+   "versionNonce": 280982666,
+   "isDeleted": false,
+   "boundElements": [
+    {
+     "id": "03-ingesta-airflow-ar337",
+     "type": "arrow"
+    },
+    {
+     "id": "03-ingesta-airflow-ar338",
+     "type": "arrow"
+    },
+    {
+     "id": "03-ingesta-airflow-ar339",
+     "type": "arrow"
+    },
+    {
+     "id": "03-ingesta-airflow-ar340",
+     "type": "arrow"
+    },
+    {
+     "id": "03-ingesta-airflow-ar341",
+     "type": "arrow"
+    },
+    {
+     "id": "03-ingesta-airflow-ar342",
+     "type": "arrow"
+    },
+    {
+     "id": "03-ingesta-airflow-ar343",
+     "type": "arrow"
+    },
+    {
+     "id": "03-ingesta-airflow-ar344",
+     "type": "arrow"
+    }
+   ],
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false
+  },
+  {
+   "id": "03-ingesta-airflow-li322",
+   "type": "line",
+   "x": 558,
+   "y": 345.44,
+   "width": 100,
+   "height": 0,
+   "angle": 0,
+   "strokeColor": "#495057",
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 0,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 22076246,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656137,
+   "link": null,
+   "locked": false,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     20.159999999999968,
+     7.199999999999989
+    ],
+    [
+     18.24000000000001,
+     26.399999999999977
+    ],
+    [
+     0,
+     45.120000000000005
+    ],
+    [
+     -18.24000000000001,
+     26.399999999999977
+    ],
+    [
+     -20.159999999999968,
+     7.199999999999989
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "lastCommittedPoint": null,
+   "startBinding": null,
+   "endBinding": null,
+   "startArrowhead": null,
+   "endArrowhead": null
+  },
+  {
+   "id": "03-ingesta-airflow-li323",
+   "type": "line",
+   "x": 548.4,
+   "y": 368,
+   "width": 100,
+   "height": 0,
+   "angle": 0,
+   "strokeColor": "#495057",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 3,
+   "strokeStyle": "solid",
+   "roughness": 0,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 490581258,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656137,
+   "link": null,
+   "locked": false,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     7.2000000000000455,
+     7.199999999999989
+    ],
+    [
+     20.159999999999968,
+     -6.720000000000027
+    ]
+   ],
+   "lastCommittedPoint": null,
+   "startBinding": null,
+   "endBinding": null,
+   "startArrowhead": null,
+   "endArrowhead": null
+  },
+  {
+   "id": "03-ingesta-airflow-te324",
+   "type": "text",
+   "x": 594,
+   "y": 344,
+   "width": 143.408203125,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 545718422,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656137,
+   "link": null,
+   "locked": false,
+   "text": "guardar_portal()",
+   "fontSize": 20,
+   "fontFamily": 2,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 17,
+   "containerId": null,
+   "originalText": "guardar_portal()",
+   "lineHeight": 1.15
+  },
+  {
+   "id": "03-ingesta-airflow-te325",
+   "type": "text",
+   "x": 594,
+   "y": 375,
+   "width": 166.34765625,
+   "height": 103.5,
+   "angle": 0,
+   "strokeColor": "#495057",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1339521994,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656138,
+   "link": null,
+   "locked": false,
+   "text": "1. contrato de datos\n   (si falla → cuarentena)\n2. crudo tal cual\n3. JSONL normalizado\n4. nombre = sha256\n   (reintento = no duplica)",
+   "fontSize": 15,
+   "fontFamily": 2,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 99,
+   "containerId": null,
+   "originalText": "1. contrato de datos\n   (si falla → cuarentena)\n2. crudo tal cual\n3. JSONL normalizado\n4. nombre = sha256\n   (reintento = no duplica)",
+   "lineHeight": 1.15
+  },
+  {
+   "id": "03-ingesta-airflow-card326",
+   "type": "rectangle",
+   "x": 1020,
+   "y": 330,
+   "width": 360,
+   "height": 120,
+   "angle": 0,
+   "strokeColor": "#f08c00",
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": {
+    "type": 3
+   },
+   "seed": 1481014742,
+   "version": 3,
+   "versionNonce": 538925578,
+   "isDeleted": false,
+   "boundElements": [
+    {
+     "id": "03-ingesta-airflow-ar344",
+     "type": "arrow"
+    },
+    {
+     "id": "03-ingesta-airflow-ar345",
+     "type": "arrow"
+    }
+   ],
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false
+  },
+  {
+   "id": "03-ingesta-airflow-li328",
+   "type": "line",
+   "x": 1035.92,
+   "y": 353.6,
+   "width": 100,
+   "height": 0,
+   "angle": 0,
+   "strokeColor": "#f08c00",
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 0,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 331969162,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656138,
+   "link": null,
+   "locked": false,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     16.319999999999936,
+     0
+    ],
+    [
+     20.159999999999854,
+     4.7999999999999545
+    ],
+    [
+     44.159999999999854,
+     4.7999999999999545
+    ],
+    [
+     44.159999999999854,
+     31.67999999999995
+    ],
+    [
+     0,
+     31.67999999999995
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "lastCommittedPoint": null,
+   "startBinding": null,
+   "endBinding": null,
+   "startArrowhead": null,
+   "endArrowhead": null
+  },
+  {
+   "id": "03-ingesta-airflow-te329",
+   "type": "text",
+   "x": 1094,
+   "y": 344,
+   "width": 136.767578125,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 2107921174,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656138,
+   "link": null,
+   "locked": false,
+   "text": "Volume landing",
+   "fontSize": 20,
+   "fontFamily": 2,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 17,
+   "containerId": null,
+   "originalText": "Volume landing",
+   "lineHeight": 1.15
+  },
+  {
+   "id": "03-ingesta-airflow-te330",
+   "type": "text",
+   "x": 1094,
+   "y": 375,
+   "width": 170.91064453125,
+   "height": 34.5,
+   "angle": 0,
+   "strokeColor": "#495057",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1540264266,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656138,
+   "link": null,
+   "locked": false,
+   "text": "portales/ · portales_norm/\ncuarentena/",
+   "fontSize": 15,
+   "fontFamily": 2,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 30,
+   "containerId": null,
+   "originalText": "portales/ · portales_norm/\ncuarentena/",
+   "lineHeight": 1.15
+  },
+  {
+   "id": "03-ingesta-airflow-card331",
+   "type": "rectangle",
+   "x": 1020,
+   "y": 520,
+   "width": 360,
+   "height": 160,
+   "angle": 0,
+   "strokeColor": "#495057",
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": {
+    "type": 3
+   },
+   "seed": 2065006678,
+   "version": 2,
+   "versionNonce": 1140558026,
+   "isDeleted": false,
+   "boundElements": [
+    {
+     "id": "03-ingesta-airflow-ar345",
+     "type": "arrow"
+    }
+   ],
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false
+  },
+  {
+   "id": "03-ingesta-airflow-li333",
+   "type": "line",
+   "x": 1078.1394365808628,
+   "y": 554.7499085850694,
+   "width": 100,
+   "height": 0,
+   "angle": 0,
+   "strokeColor": "#495057",
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 0,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 188864522,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656138,
+   "link": null,
+   "locked": false,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     6.50018282986116
+    ],
+    [
+     -4.259301067635533,
+     7.013560038625428
+    ],
+    [
+     -6.249310888701075,
+     11.81786873789747
+    ],
+    [
+     -3.6005427262846297,
+     15.192661911561459
+    ],
+    [
+     -8.196866084231942,
+     19.788985269508657
+    ],
+    [
+     -11.571659257895817,
+     17.14021710709244
+    ],
+    [
+     -16.37596795716786,
+     19.13022692815798
+    ],
+    [
+     -16.889345165932127,
+     23.3895279957934
+    ],
+    [
+     -23.389527995793514,
+     23.3895279957934
+    ],
+    [
+     -23.902905204557783,
+     19.13022692815798
+    ],
+    [
+     -28.707213903829825,
+     17.14021710709244
+    ],
+    [
+     -32.0820070774937,
+     19.788985269508657
+    ],
+    [
+     -36.67833043544101,
+     15.192661911561459
+    ],
+    [
+     -34.02956227302457,
+     11.81786873789747
+    ],
+    [
+     -36.01957209409011,
+     7.013560038625428
+    ],
+    [
+     -40.27887316172564,
+     6.50018282986116
+    ],
+    [
+     -40.27887316172564,
+     0
+    ],
+    [
+     -36.01957209409011,
+     -0.5133772087642683
+    ],
+    [
+     -34.02956227302457,
+     -5.31768590803631
+    ],
+    [
+     -36.67833043544101,
+     -8.692479081700299
+    ],
+    [
+     -32.0820070774937,
+     -13.288802439647498
+    ],
+    [
+     -28.707213903829825,
+     -10.640034277231166
+    ],
+    [
+     -23.902905204557783,
+     -12.630044098296707
+    ],
+    [
+     -23.389527995793514,
+     -16.88934516593224
+    ],
+    [
+     -16.889345165932127,
+     -16.88934516593224
+    ],
+    [
+     -16.37596795716786,
+     -12.630044098296821
+    ],
+    [
+     -11.571659257895817,
+     -10.64003427723128
+    ],
+    [
+     -8.196866084231942,
+     -13.288802439647498
+    ],
+    [
+     -3.6005427262846297,
+     -8.692479081700299
+    ],
+    [
+     -6.249310888701075,
+     -5.31768590803631
+    ],
+    [
+     -4.259301067635533,
+     -0.5133772087642683
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "lastCommittedPoint": null,
+   "startBinding": null,
+   "endBinding": null,
+   "startArrowhead": null,
+   "endArrowhead": null
+  },
+  {
+   "id": "03-ingesta-airflow-el334",
+   "type": "ellipse",
+   "x": 1051.1456,
+   "y": 551.1456,
+   "width": 13.7088,
+   "height": 13.7088,
+   "angle": 0,
+   "strokeColor": "#495057",
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 0,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 611255702,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656138,
+   "link": null,
+   "locked": false
+  },
+  {
+   "id": "03-ingesta-airflow-te335",
+   "type": "text",
+   "x": 1094,
+   "y": 534,
+   "width": 175.634765625,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1646151370,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656138,
+   "link": null,
+   "locked": false,
+   "text": "orquestador (Asset)",
+   "fontSize": 20,
+   "fontFamily": 2,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 17,
+   "containerId": null,
+   "originalText": "orquestador (Asset)",
+   "lineHeight": 1.15
+  },
+  {
+   "id": "03-ingesta-airflow-te336",
+   "type": "text",
+   "x": 1094,
+   "y": 565,
+   "width": 120.90087890625,
+   "height": 69,
+   "angle": 0,
+   "strokeColor": "#495057",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 182837974,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656138,
+   "link": null,
+   "locked": false,
+   "text": "lakeflow_refresh\n→ ia_documentos\n→ dbt (Cosmos)\n→ calidad",
+   "fontSize": 15,
+   "fontFamily": 2,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 65,
+   "containerId": null,
+   "originalText": "lakeflow_refresh\n→ ia_documentos\n→ dbt (Cosmos)\n→ calidad",
+   "lineHeight": 1.15
+  },
+  {
+   "id": "03-ingesta-airflow-ar337",
+   "type": "arrow",
+   "x": 340.17391304347825,
+   "y": 278,
+   "width": 171.82608695652175,
+   "height": 82.33333333333331,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1761533322,
+   "version": 3,
+   "versionNonce": 494899094,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false,
+   "points": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     171.32608695652175,
+     81.83333333333331
+    ]
+   ],
+   "lastCommittedPoint": null,
+   "startBinding": {
+    "elementId": "03-ingesta-airflow-card299",
+    "focus": 1.6770255454184753e-16,
+    "gap": 8
+   },
+   "endBinding": {
+    "elementId": "03-ingesta-airflow-card320",
+    "focus": 1.8750507020730554e-16,
+    "gap": 8
+   },
+   "startArrowhead": null,
+   "endArrowhead": "arrow"
+  },
+  {
+   "id": "03-ingesta-airflow-ar338",
+   "type": "arrow",
+   "x": 417.2307692307692,
+   "y": 378,
+   "width": 94.76923076923077,
+   "height": 25.666666666666686,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1359943702,
+   "version": 3,
+   "versionNonce": 1929716246,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false,
+   "points": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     94.26923076923077,
+     25.166666666666686
+    ]
+   ],
+   "lastCommittedPoint": null,
+   "startBinding": {
+    "elementId": "03-ingesta-airflow-card302",
+    "focus": -4.3253817900303873e-16,
+    "gap": 8
+   },
+   "endBinding": {
+    "elementId": "03-ingesta-airflow-card320",
+    "focus": -4.168806883603948e-16,
+    "gap": 8
+   },
+   "startArrowhead": null,
+   "endArrowhead": "arrow"
+  },
+  {
+   "id": "03-ingesta-airflow-ar339",
+   "type": "arrow",
+   "x": 428,
+   "y": 441.75,
+   "width": 84,
+   "height": 5.25,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1562287178,
+   "version": 3,
+   "versionNonce": 1160254614,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false,
+   "points": [
+    [
+     0.5,
+     0.5
+    ],
+    [
+     83.5,
+     4.75
+    ]
+   ],
+   "lastCommittedPoint": null,
+   "startBinding": {
+    "elementId": "03-ingesta-airflow-card305",
+    "focus": 0,
+    "gap": 8
+   },
+   "endBinding": {
+    "elementId": "03-ingesta-airflow-card320",
+    "focus": 0,
+    "gap": 8
+   },
+   "startArrowhead": null,
+   "endArrowhead": "arrow"
+  },
+  {
+   "id": "03-ingesta-airflow-ar340",
+   "type": "arrow",
+   "x": 428,
+   "y": 502.5833333333333,
+   "width": 84,
+   "height": 12.25,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 2128586070,
+   "version": 3,
+   "versionNonce": 1410361110,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false,
+   "points": [
+    [
+     0.5,
+     -0.5
+    ],
+    [
+     83.5,
+     -11.75
+    ]
+   ],
+   "lastCommittedPoint": null,
+   "startBinding": {
+    "elementId": "03-ingesta-airflow-card308",
+    "focus": -3.2686242651318175e-16,
+    "gap": 8
+   },
+   "endBinding": {
+    "elementId": "03-ingesta-airflow-card320",
+    "focus": 0,
+    "gap": 8
+   },
+   "startArrowhead": null,
+   "endArrowhead": "arrow"
+  },
+  {
+   "id": "03-ingesta-airflow-ar341",
+   "type": "arrow",
+   "x": 375.52941176470586,
+   "y": 582,
+   "width": 136.47058823529414,
+   "height": 48.33333333333337,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 475562762,
+   "version": 3,
+   "versionNonce": 1978014102,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false,
+   "points": [
+    [
+     0.5,
+     -0.5
+    ],
+    [
+     135.97058823529414,
+     -47.83333333333337
+    ]
+   ],
+   "lastCommittedPoint": null,
+   "startBinding": {
+    "elementId": "03-ingesta-airflow-card311",
+    "focus": 1.2847037748350453e-16,
+    "gap": 8
+   },
+   "endBinding": {
+    "elementId": "03-ingesta-airflow-card320",
+    "focus": 3.9820486298828997e-16,
+    "gap": 8
+   },
+   "startArrowhead": null,
+   "endArrowhead": "arrow"
+  },
+  {
+   "id": "03-ingesta-airflow-ar342",
+   "type": "arrow",
+   "x": 325.33333333333337,
+   "y": 682,
+   "width": 186.66666666666663,
+   "height": 105,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1437371030,
+   "version": 3,
+   "versionNonce": 382807062,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false,
+   "points": [
+    [
+     0.5,
+     -0.5
+    ],
+    [
+     186.16666666666663,
+     -104.5
+    ]
+   ],
+   "lastCommittedPoint": null,
+   "startBinding": {
+    "elementId": "03-ingesta-airflow-card314",
+    "focus": 2.069646603275943e-16,
+    "gap": 8
+   },
+   "endBinding": {
+    "elementId": "03-ingesta-airflow-card320",
+    "focus": 1.607354406667915e-16,
+    "gap": 8
+   },
+   "startArrowhead": null,
+   "endArrowhead": "arrow"
+  },
+  {
+   "id": "03-ingesta-airflow-ar343",
+   "type": "arrow",
+   "x": 302.27027027027026,
+   "y": 782,
+   "width": 238.70270270270265,
+   "height": 184,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 287805898,
+   "version": 3,
+   "versionNonce": 955883158,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false,
+   "points": [
+    [
+     0.5,
+     -0.5
+    ],
+    [
+     238.20270270270265,
+     -183.5
+    ]
+   ],
+   "lastCommittedPoint": null,
+   "startBinding": {
+    "elementId": "03-ingesta-airflow-card317",
+    "focus": 0,
+    "gap": 8
+   },
+   "endBinding": {
+    "elementId": "03-ingesta-airflow-card320",
+    "focus": 2.1453081706998818e-16,
+    "gap": 8
+   },
+   "startArrowhead": null,
+   "endArrowhead": "arrow"
+  },
+  {
+   "id": "03-ingesta-airflow-ar344",
+   "type": "arrow",
+   "x": 928,
+   "y": 429.6666666666667,
+   "width": 84,
+   "height": 12.25,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 606783446,
+   "version": 3,
+   "versionNonce": 1955033366,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false,
+   "points": [
+    [
+     0.5,
+     -0.5
+    ],
+    [
+     83.5,
+     -11.75
+    ]
+   ],
+   "lastCommittedPoint": null,
+   "startBinding": {
+    "elementId": "03-ingesta-airflow-card320",
+    "focus": 0,
+    "gap": 8
+   },
+   "endBinding": {
+    "elementId": "03-ingesta-airflow-card326",
+    "focus": -2.5106824065505267e-16,
+    "gap": 8
+   },
+   "startArrowhead": null,
+   "endArrowhead": "arrow"
+  },
+  {
+   "id": "03-ingesta-airflow-ar345",
+   "type": "arrow",
+   "x": 1200,
+   "y": 458,
+   "width": 0,
+   "height": 54,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 514246794,
+   "version": 3,
+   "versionNonce": 2007147414,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false,
+   "points": [
+    [
+     0,
+     0.5
+    ],
+    [
+     0,
+     53.5
+    ]
+   ],
+   "lastCommittedPoint": null,
+   "startBinding": {
+    "elementId": "03-ingesta-airflow-card326",
+    "focus": 0,
+    "gap": 8
+   },
+   "endBinding": {
+    "elementId": "03-ingesta-airflow-card331",
+    "focus": 0,
+    "gap": 8
+   },
+   "startArrowhead": null,
+   "endArrowhead": "arrow"
+  },
+  {
+   "id": "03-ingesta-airflow-te346",
+   "type": "text",
+   "x": 1020,
+   "y": 720,
+   "width": 680.015625,
+   "height": 21.25,
+   "angle": 0,
+   "strokeColor": "#e03131",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 443505942,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false,
+   "text": "Sin claves: workload identity → Key Vault y token de Entra ID para Databricks",
+   "fontSize": 17,
+   "fontFamily": 1,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 15,
+   "containerId": null,
+   "originalText": "Sin claves: workload identity → Key Vault y token de Entra ID para Databricks",
+   "lineHeight": 1.25
+  },
+  {
+   "id": "03-ingesta-airflow-te347",
+   "type": "text",
+   "x": 40,
+   "y": 920,
+   "width": 524.42578125,
+   "height": 16.099999999999998,
+   "angle": 0,
+   "strokeColor": "#868e96",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 210839370,
+   "version": 1,
+   "versionNonce": 0,
+   "isDeleted": false,
+   "boundElements": null,
+   "updated": 1796055656141,
+   "link": null,
+   "locked": false,
+   "text": "Rutas del Sur · Mauricio Nahuel García · github.com/MauricioGarcia98/Ruta-del-sur-",
+   "fontSize": 14,
+   "fontFamily": 2,
+   "textAlign": "left",
+   "verticalAlign": "top",
+   "baseline": 13,
+   "containerId": null,
+   "originalText": "Rutas del Sur · Mauricio Nahuel García · github.com/MauricioGarcia98/Ruta-del-sur-",
+   "lineHeight": 1.15
+  }
+ ],
+ "appState": {
+  "viewBackgroundColor": "#ffffff"
+ },
+ "files": {}
+}
