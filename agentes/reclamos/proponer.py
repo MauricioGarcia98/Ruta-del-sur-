@@ -18,7 +18,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from agentes.comun import catalogos, leer_ids, preguntar_endpoint, sql  # noqa: E402
+from agentes.comun import agente_reclamos, catalogos, leer_ids, sql  # noqa: E402
 
 DDL = """CREATE TABLE IF NOT EXISTS {fin}.agentes.reclamos_propuestos (
   reclamo_id STRING, transportista STRING, mes STRING, monto DECIMAL(18,2), monto_agente DECIMAL(18,2),
@@ -60,7 +60,7 @@ def proponer(w, target: str, mes: str) -> list[dict]:
         fn = {"monto": round(float(monto), 2)}
         pregunta = f"Prepará el borrador de reclamo de penalidad por incumplimiento de SLA para el transportista {t} en el mes {m}."
         try:
-            resp = preguntar_endpoint(w, ids["supervisor_endpoint"], pregunta)
+            resp = agente_reclamos(w, ids, pregunta)
             prop = extraer_json(resp)
         except Exception as e:  # noqa: BLE001
             resp, prop = f"ERROR: {e}", {}

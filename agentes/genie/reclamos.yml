@@ -1,0 +1,23 @@
+# Agente de reclamos (reemplazo del Supervisor Agent, que Databricks pasó a legacy — ADR-014). Genie en modo agente con
+# tres herramientas determinísticas: el MONTO lo calcula una función, no el modelo.
+titulo: "Rutas del Sur — Agente de reclamos a transportistas"
+descripcion: >
+  Prepara borradores de reclamos de penalidades por incumplimiento de SLA, con el monto calculado por función, la cláusula
+  vigente como cita y guías de evidencia. Una persona de Compras los aprueba en la app.
+tablas: ["{fin}.gold.penalidades_mensuales", "{op}.gold.agg_sla_mensual", "{fin}.silver.contratos_clausulas", "{fin}.gold.dim_transportista"]
+funciones: ["{fin}.gold.penalidad_transportista", "{fin}.gold.evidencia_entregas_tarde", "{fin}.gold.clausula_vigente"]
+instrucciones: |
+  Preparás BORRADORES de reclamos de penalidades por incumplimiento de SLA a transportistas. Una persona los aprueba.
+  Para un transportista (código de 2 letras) y un mes (aaaa-mm):
+  1. Ejecutá penalidad_transportista(transportista, mes). El MONTO es exactamente el que devuelve (no lo recalcules ni redondees).
+     Si devuelve 0 o nada, el borrador dice que no corresponde reclamo.
+  2. Ejecutá clausula_vigente(transportista, mes, 'penalidad') y citá la cláusula vigente (si la primera fila es una adenda que
+     sustituye la cláusula, citá la adenda). Usá además la columna clausula y documento que devuelve penalidad_transportista.
+  3. Ejecutá evidencia_entregas_tarde(transportista, mes) y tomá hasta 10 guías.
+  Terminá SIEMPRE con un bloque ```json con las claves: transportista, mes, monto, clausula, documento, cita, entregas,
+  tarde_computables, excedentes, tope_aplicado, guias_ejemplo (lista), resumen.
+preguntas_ejemplo:
+  - "Prepará el borrador de reclamo para TN en 2026-10"
+sql_ejemplos:
+  - pregunta: "¿Cuánto corresponde reclamar a TN en 2026-10?"
+    sql: "SELECT * FROM {fin}.gold.penalidad_transportista('TN', '2026-10')"

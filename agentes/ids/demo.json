@@ -1,1 +1,6 @@
-{"genie": "01f1ecd332b11a55837860be99271ac7"}
+{
+ "genie": "01f1ecd332b11a55837860be99271ac7",
+ "indice_contratos": "rds_finanzas_demo.silver.contratos_clausulas_idx",
+ "genie_contratos": "01f1ecd76de618379050b2a032bf88dc",
+ "genie_reclamos": "01f1ecd76e4113a093e06abf721749e0"
+}

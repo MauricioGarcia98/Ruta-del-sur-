@@ -67,28 +67,32 @@ def _id(semilla: str) -> str:
     return uuid.uuid5(uuid.NAMESPACE_URL, semilla).hex
 
 
-def genie(w, target: str, ids: dict) -> str:
+def genie(w, target: str, ids: dict, nombre: str = "operaciones") -> str:
+    """Crea o actualiza un Genie Agent desde agentes/genie/<nombre>.yml (tablas, Metric Views, funciones de UC, ejemplos)."""
     c = catalogos(target)
     fmt = {"op": c["operaciones"], "fin": c["finanzas"], "com": c["comercial"]}
-    cfg = yaml.safe_load((ROOT / "agentes/genie/operaciones.yml").read_text(encoding="utf-8"))
-    space = {
-        "version": 2,
-        "config": {"sample_questions": sorted([{"id": _id("q" + q), "question": [q]} for q in cfg["preguntas_ejemplo"]],
-                                              key=lambda x: x["id"])},
-        "data_sources": {"tables": sorted([{"identifier": t.format(**fmt)} for t in cfg["tablas"]], key=lambda x: x["identifier"]),
-                         "metric_views": sorted([{"identifier": t.format(**fmt)} for t in cfg["metric_views"]],
-                                                key=lambda x: x["identifier"])},
-        "instructions": {
-            "text_instructions": [{"id": _id("instr"), "content": [cfg["instrucciones"]]}],
-            "example_question_sqls": sorted([{"id": _id("s" + e["pregunta"]), "question": [e["pregunta"]],
-                                              "sql": [e["sql"].format(**fmt)]} for e in cfg["sql_ejemplos"]], key=lambda x: x["id"]),
-        },
+    cfg = yaml.safe_load((ROOT / f"agentes/genie/{nombre}.yml").read_text(encoding="utf-8"))
+    ds = {"tables": sorted([{"identifier": t.format(**fmt)} for t in cfg["tablas"]], key=lambda x: x["identifier"])}
+    if cfg.get("metric_views"):
+        ds["metric_views"] = sorted([{"identifier": t.format(**fmt)} for t in cfg["metric_views"]], key=lambda x: x["identifier"])
+    instr = {
+        "text_instructions": [{"id": _id(nombre + "instr"), "content": [cfg["instrucciones"]]}],
+        "example_question_sqls": sorted([{"id": _id(nombre + "s" + e["pregunta"]), "question": [e["pregunta"]],
+                                          "sql": [e["sql"].format(**fmt)]} for e in cfg["sql_ejemplos"]], key=lambda x: x["id"]),
     }
-    body = {"warehouse_id": warehouse_id(w), "title": cfg["titulo"], "description": cfg["descripcion"],
+    if cfg.get("funciones"):
+        instr["sql_functions"] = sorted([{"id": _id(nombre + f), "identifier": f.format(**fmt)} for f in cfg["funciones"]],
+                                        key=lambda x: x["id"])
+    space = {"version": 2,
+             "config": {"sample_questions": sorted([{"id": _id(nombre + "q" + q), "question": [q]} for q in cfg["preguntas_ejemplo"]],
+                                                   key=lambda x: x["id"])},
+             "data_sources": ds, "instructions": instr}
+    body = {"warehouse_id": warehouse_id(w), "title": f"{cfg['titulo']} ({target})", "description": cfg["descripcion"],
             "serialized_space": json.dumps(space, ensure_ascii=False)}
-    if ids.get("genie"):
-        w.api_client.do("PATCH", f"/api/2.0/genie/spaces/{ids['genie']}", body=body)
-        return ids["genie"]
+    clave = "genie" if nombre == "operaciones" else f"genie_{nombre}"
+    if ids.get(clave):
+        w.api_client.do("PATCH", f"/api/2.0/genie/spaces/{ids[clave]}", body=body)
+        return ids[clave]
     return w.api_client.do("POST", "/api/2.0/genie/spaces", body=body)["space_id"]
 
 
@@ -146,7 +150,7 @@ def supervisor(target: str, ids: dict, genie_id: str, ka_name: str | None, indic
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--target", default="dev")
-    ap.add_argument("--solo", default="genie,ka,supervisor")
+    ap.add_argument("--solo", default="genie,ka,contratos,supervisor")
     a = ap.parse_args()
     from databricks.sdk import WorkspaceClient
     w = WorkspaceClient()
@@ -168,10 +172,21 @@ def main() -> None:
             asegurar_endpoint(w)
             ids["indice_contratos"] = asegurar_indice(w, a.target)
         guardar_ids(a.target, ids)
+    if "contratos" in a.solo or "ka" in a.solo:
+        ids["genie_contratos"] = genie(w, a.target, ids, "contratos")
+        print(f"Genie de contratos: {ids['genie_contratos']}")
+        guardar_ids(a.target, ids)
     if "supervisor" in a.solo:
-        s = supervisor(a.target, ids, ids["genie"], ids.get("knowledge_assistant"), ids.get("indice_contratos"))
-        ids["supervisor"], ids["supervisor_endpoint"] = s["name"], s["endpoint"]
-        print(f"Supervisor: {s}")
+        try:
+            s = supervisor(a.target, ids, ids["genie"], ids.get("knowledge_assistant"), ids.get("indice_contratos"))
+            ids["supervisor"], ids["supervisor_endpoint"] = s["name"], s["endpoint"]
+            print(f"Supervisor: {s}")
+        except RuntimeError as e:
+            if "legacy" not in str(e):
+                raise
+            print("Supervisor Agent no disponible (legacy en esta cuenta): agente de reclamos como Genie Agent con funciones de UC")
+        ids["genie_reclamos"] = genie(w, a.target, ids, "reclamos")
+        print(f"Genie de reclamos: {ids['genie_reclamos']}")
     guardar_ids(a.target, ids)
 
 

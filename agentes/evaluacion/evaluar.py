@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT), str(ROOT / "src")]
-from agentes.comun import leer_ids, preguntar_endpoint, sql  # noqa: E402
+from agentes.comun import agente_reclamos, asistente_contratos, leer_ids, sql  # noqa: E402
 from agentes.evaluacion.benchmark_contratos import preguntas  # noqa: E402
 from agentes.reclamos.proponer import extraer_json  # noqa: E402
 
@@ -97,11 +97,10 @@ def main() -> None:
     out = {"target": a.target, "fecha": datetime.now(UTC).isoformat(timespec="seconds"), "umbrales": UMBRALES}
 
     if "ka" in a.solo:
-        ka_ep = w.api_client.do("GET", f"/api/2.1/{ids['knowledge_assistant']}").get("endpoint_name")
         data = [{"inputs": {"pregunta": p["pregunta"]}, "expectations": {"clausula": p["clausula"], "debe_contener": p["debe_contener"]}}
                 for p in preguntas()]
-        with mlflow.start_run(run_name="knowledge_assistant_contratos"):
-            r = mlflow.genai.evaluate(data=data, predict_fn=lambda pregunta: preguntar_endpoint(w, ka_ep, pregunta),
+        with mlflow.start_run(run_name="asistente_contratos"):
+            r = mlflow.genai.evaluate(data=data, predict_fn=lambda pregunta: asistente_contratos(w, ids, pregunta),
                                       scorers=[clausula, valores])
         out["ka_clausula"], out["ka_valores"] = tasa(r, "clausula_correcta"), tasa(r, "valores_correctos")
         print(f"KA: cláusula correcta {out['ka_clausula']:.0%} · valores correctos {out['ka_valores']:.0%}")
@@ -115,7 +114,7 @@ def main() -> None:
                  "expectations": {"monto": v["monto"], "clausula": v["clausula"]}} for v in casos]
         with mlflow.start_run(run_name="agente_reclamos"):
             r = mlflow.genai.evaluate(data=data, scorers=[monto, cita],
-                                      predict_fn=lambda pregunta: preguntar_endpoint(w, ids["supervisor_endpoint"], pregunta))
+                                      predict_fn=lambda pregunta: agente_reclamos(w, ids, pregunta))
         out["reclamos_monto_2pct"], out["reclamos_clausula"] = tasa(r, "monto_dentro_2pct"), tasa(r, "cita_clausula_reclamo")
         out["reclamos_casos"] = len(data)
         print(f"Reclamos: monto < 2 % en {out['reclamos_monto_2pct']:.0%} · cláusula correcta {out['reclamos_clausula']:.0%}")

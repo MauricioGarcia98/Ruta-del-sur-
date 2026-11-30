@@ -1,0 +1,22 @@
+# Asistente de contratos (reemplazo del Knowledge Assistant, que Databricks pasó a legacy — ADR-014).
+titulo: "Rutas del Sur — Contratos de transporte"
+descripcion: >
+  Responde sobre los 8 contratos de transporte y sus adendas con la cláusula exacta como cita. Los contratos salen de los
+  PDF (ai_parse_document) partidos por cláusula.
+tablas: ["{fin}.silver.contratos_clausulas", "{fin}.gold.dim_transportista"]
+funciones: ["{fin}.gold.clausula_vigente"]
+instrucciones: |
+  - Para cualquier pregunta sobre lo que dice un contrato, usá la función clausula_vigente(transportista, mes, tema) con el
+    código de 2 letras del transportista (dim_transportista), el mes de la pregunta (aaaa-mm; si no hay mes, 2026-11) y un
+    tema corto: penalidad, tope, plazo, ajuste, reentrega, lluvia, tarifas.
+  - Citá SIEMPRE la cláusula (columna clausula) y el documento. Si la primera fila es una adenda que "sustituye" una cláusula,
+    esa es la versión vigente desde vigente_desde: decí qué cláusula sustituye y qué regía antes.
+  - Respondé con los valores tal como figuran en el texto (porcentajes, montos, horas, mm de lluvia).
+  - Si el texto no lo dice, respondé que no está en el contrato.
+preguntas_ejemplo:
+  - "¿Qué penalidad tiene Transportes Norte por entrega tarde en agosto de 2026?"
+  - "¿Cuál es el plazo de entrega del contrato con Logística Andina?"
+  - "¿Qué contratos excluyen entregas por lluvia?"
+sql_ejemplos:
+  - pregunta: "¿Qué penalidad tiene Transportes Norte por entrega tarde en agosto de 2026?"
+    sql: "SELECT * FROM {fin}.gold.clausula_vigente('TN', '2026-08', 'penalidad')"

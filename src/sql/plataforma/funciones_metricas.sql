@@ -156,3 +156,17 @@ AS $$
     - name: Efecto tarifa
       expr: SUM(efecto_tarifa)
 $$;
+
+-- Herramienta del agente: la cláusula VIGENTE de un tema (penalidad, tope, plazo, ajuste, reentrega, lluvia) para un
+-- transportista y mes. Lee los contratos y adendas partidos por cláusula (salen de los PDF con ai_parse_document). Si una
+-- adenda vigente ese mes sustituye la cláusula, aparece primero (incidente 5: nunca citar una cláusula derogada).
+CREATE OR REPLACE FUNCTION ${cat_finanzas}.gold.clausula_vigente(p_transportista STRING, p_mes STRING, p_tema STRING)
+RETURNS TABLE (transportista STRING, documento STRING, vigente_desde STRING, clausula STRING, titulo STRING, es_adenda BOOLEAN, texto STRING)
+COMMENT 'Cláusulas de contrato/adenda vigentes para un transportista (código de 2 letras), mes (aaaa-mm) y tema (ej. penalidad, tope, plazo, ajuste, reentrega, lluvia). Primero la adenda que la sustituye, si la hay.'
+RETURN SELECT transportista, documento, vigencia_desde, clausula, titulo, es_adenda, texto
+       FROM ${cat_finanzas}.silver.contratos_clausulas
+       WHERE transportista = upper(p_transportista)
+         AND vigencia_desde <= concat(p_mes, '-31')
+         AND (titulo ILIKE concat('%', p_tema, '%') OR texto ILIKE concat('%', p_tema, '%') OR (es_adenda AND texto ILIKE '%sustituye%'))
+       ORDER BY (es_adenda AND texto ILIKE '%sustituye%') DESC, titulo ILIKE concat('%', p_tema, '%') DESC, clausula
+       LIMIT 6;
