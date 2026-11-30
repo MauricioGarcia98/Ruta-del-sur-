@@ -1,0 +1,38 @@
+{
+  "modo": "ciego",
+  "semilla": 217115032912047,
+  "eventos": [
+    {
+      "tipo": "mezcla_zonas",
+      "desde": "2026-04-01",
+      "params": {
+        "mult_zona_c": 2.19
+      }
+    },
+    {
+      "tipo": "ajuste_gasoil_mal",
+      "desde": "2026-05-01",
+      "params": {
+        "transportista": "EP"
+      }
+    },
+    {
+      "tipo": "despacho_tarde_rosario",
+      "desde": "2026-06-01",
+      "params": {
+        "demora_extra_h": 6,
+        "prob_atraso": 0.42
+      }
+    },
+    {
+      "tipo": "sobrefacturacion",
+      "desde": "2026-09-01",
+      "params": {
+        "transportista": "TN",
+        "tasa": 0.074
+      }
+    }
+  ],
+  "sal": "b8e2a1cdfc1a9fd6ab71f9a8b1d3ea11",
+  "creado": "2026-11-30T12:37:59.063134+00:00"
+}
