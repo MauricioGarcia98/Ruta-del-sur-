@@ -1,0 +1,9 @@
+transportista,razon_social,cuit,canal,contrato,vigencia_desde,ciudades
+TN,Transportes Norte S.A.,30-71234567-1,sftp_csv,RS-2025-014,2025-07-01,AMBA
+LA,Logística Andina S.R.L.,30-70987654-3,api,RS-2025-021,2025-08-15,Mendoza|Córdoba
+RS,Rápido Sur S.A.,30-71555666-9,api,RS-2024-077,2024-12-01,AMBA
+EP,Expreso Pampa S.A.,30-69111222-5,sftp_excel,RS-2025-003,2025-03-01,Rosario|Córdoba
+CL,Correo Litoral S.A.,30-70333444-7,sftp_csv_latin1,RS-2025-030,2025-10-01,Rosario
+FC,Flete Cuyo S.R.L.,30-71888999-2,mail_pdf,RS-2025-018,2025-08-01,Mendoza
+ED,Envíos Delta S.A.,30-70777111-4,mail_pdf,RS-2025-009,2025-04-15,AMBA
+MY,MotoYa S.A.S.,30-71999000-6,api,RS-2026-002,2026-01-01,AMBA|Córdoba

@@ -52,16 +52,21 @@ with DAG("datos_publicos", schedule="0 4 * * *", start_date=datetime(2026, 1, 1)
                     "Mendoza": (-32.89, -68.83)}
         hasta = datetime.utcnow().date()
         desde = hasta - timedelta(days=10)
-        out = {}
+        clima, fer = [], []
         with httpx.Client(timeout=60) as c:
             for ciudad, (lat, lon) in ciudades.items():
-                r = c.get("https://archive-api.open-meteo.com/v1/archive", params={
+                d = c.get("https://archive-api.open-meteo.com/v1/archive", params={
                     "latitude": lat, "longitude": lon, "start_date": desde.isoformat(), "end_date": hasta.isoformat(),
-                    "daily": "precipitation_sum,wind_gusts_10m_max", "timezone": "America/Argentina/Buenos_Aires"})
-                out[ciudad] = r.raise_for_status().json()["daily"]
-            fer = c.get(f"https://api.argentinadatos.com/v1/feriados/{hasta.year}").raise_for_status().json()
-        landing().escribir(f"publicos/clima/{hasta}.json", json.dumps(out).encode())
-        landing().escribir(f"publicos/feriados/{hasta.year}.json", json.dumps(fer, ensure_ascii=False).encode())
+                    "daily": "precipitation_sum,wind_gusts_10m_max", "timezone": "America/Argentina/Buenos_Aires"}
+                ).raise_for_status().json()["daily"]
+                clima += [{"ciudad": ciudad, "fecha": f, "lluvia_mm": p or 0.0, "rafaga_kmh": w or 0.0}
+                          for f, p, w in zip(d["time"], d["precipitation_sum"], d["wind_gusts_10m_max"], strict=True)]
+            fer = [{"fecha": f["fecha"], "nombre": f["nombre"], "tipo": f["tipo"]}
+                   for f in c.get(f"https://api.argentinadatos.com/v1/feriados/{hasta.year}").raise_for_status().json()]
+        jl = lambda rows: "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows).encode()  # noqa: E731
+        landing().escribir(f"publicos/clima/{hasta}.jsonl", jl(clima))
+        landing().escribir(f"publicos/feriados/{hasta.year}.jsonl", jl(fer))
+        out = {c: 1 for c in ciudades}
         return {"ciudades": len(out), "feriados": len(fer)}
 
     clima_feriados_ipc()

@@ -1,0 +1,38 @@
+name: rutas_del_sur
+version: "1.0.0"
+config-version: 2
+profile: rutas_del_sur
+
+model-paths: [models]
+seed-paths: [seeds]
+test-paths: [tests]
+macro-paths: [macros]
+
+# Catálogos por dominio. En Databricks los pasa el job/Airflow con --vars; en la CI (DuckDB) se usan los default.
+vars:
+  cat_operaciones: rds_operaciones_ci
+  cat_finanzas: rds_finanzas_ci
+  cat_comercial: rds_comercial_ci
+
+seeds:
+  rutas_del_sur:
+    +database: "{{ var('cat_finanzas', 'rds_finanzas_ci') }}"
+    +schema: gold
+    dim_zona:
+      +database: "{{ var('cat_operaciones', 'rds_operaciones_ci') }}"
+    +column_types:
+      vigencia_desde: date
+
+models:
+  rutas_del_sur:
+    +materialized: table
+    +schema: gold
+    operaciones:
+      +database: "{{ var('cat_operaciones', 'rds_operaciones_ci') }}"
+      +meta: { dominio: operaciones, dueno: data_engineers }
+    finanzas:
+      +database: "{{ var('cat_finanzas', 'rds_finanzas_ci') }}"
+      +meta: { dominio: finanzas, dueno: finanzas_analistas }
+    comercial:
+      +database: "{{ var('cat_comercial', 'rds_comercial_ci') }}"
+      +meta: { dominio: comercial, dueno: comercial_analistas }

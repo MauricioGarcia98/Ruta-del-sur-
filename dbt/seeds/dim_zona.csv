@@ -1,0 +1,14 @@
+zona_id,ciudad,zona,tier,provincia
+AMBA-CABA,AMBA,CABA,A,CAPITAL FEDERAL
+AMBA-NORTE,AMBA,GBA Norte,B,CAPITAL FEDERAL
+AMBA-OESTE,AMBA,GBA Oeste,B,CAPITAL FEDERAL
+AMBA-SUR,AMBA,GBA Sur,C,CAPITAL FEDERAL
+COR-CENTRO,Córdoba,Córdoba Centro,A,CORDOBA
+COR-NORTE,Córdoba,Córdoba Norte,B,CORDOBA
+COR-PERIF,Córdoba,Gran Córdoba,C,CORDOBA
+ROS-CENTRO,Rosario,Rosario Centro,A,SANTA FE
+ROS-OESTE,Rosario,Rosario Oeste,B,SANTA FE
+ROS-PERIF,Rosario,Gran Rosario,C,SANTA FE
+MZA-CAPITAL,Mendoza,Mendoza Capital,A,MENDOZA
+MZA-GRAN,Mendoza,Godoy Cruz / Guaymallén,B,MENDOZA
+MZA-PERIF,Mendoza,Luján / Maipú,C,MENDOZA

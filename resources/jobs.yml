@@ -1,0 +1,58 @@
+resources:
+  jobs:
+    # Lo dispara Airflow (orquestador) cuando hay archivos nuevos en la landing.
+    rutas_lakeflow_refresh:
+      name: rutas_lakeflow_refresh
+      max_concurrent_runs: 1
+      tasks:
+        - task_key: pipeline
+          pipeline_task: { pipeline_id: "${resources.pipelines.rutas_lakeflow.id}" }
+
+    # dbt (gold). En producción lo corre Airflow con Cosmos (un task por modelo); este job es el camino equivalente
+    # dentro de Databricks (y el que usa la CI por PR con un esquema efímero).
+    rutas_dbt:
+      name: rutas_dbt
+      max_concurrent_runs: 1
+      parameters:
+        - { name: dbt_target, default: databricks }
+      environments:
+        - environment_key: dbt
+          spec:
+            client: "3"
+            dependencies: ["dbt-databricks>=1.10,<2"]
+      tasks:
+        - task_key: dbt_build
+          environment_key: dbt
+          dbt_task:
+            project_directory: ../dbt
+            profiles_directory: .
+            warehouse_id: ${var.warehouse_id}
+            commands:
+              - dbt deps
+              - "dbt build --target {{job.parameters.dbt_target}} --vars '{cat_operaciones: ${var.cat_operaciones}, cat_finanzas: ${var.cat_finanzas}, cat_comercial: ${var.cat_comercial}}'"
+              - "dbt docs generate --target {{job.parameters.dbt_target}} --vars '{cat_operaciones: ${var.cat_operaciones}, cat_finanzas: ${var.cat_finanzas}, cat_comercial: ${var.cat_comercial}}'"
+
+    # Primera vez / cambios de plataforma: funciones, Metric Views, gobierno.
+    rutas_bootstrap:
+      name: rutas_bootstrap
+      tasks:
+        - task_key: lakeflow
+          pipeline_task: { pipeline_id: "${resources.pipelines.rutas_lakeflow.id}", full_refresh: false }
+        - task_key: dbt
+          depends_on: [{ task_key: lakeflow }]
+          run_job_task: { job_id: "${resources.jobs.rutas_dbt.id}" }
+        - task_key: ia_documentos
+          depends_on: [{ task_key: dbt }]
+          run_job_task: { job_id: "${resources.jobs.rutas_ia_documentos.id}" }
+        - task_key: funciones_y_metricas
+          depends_on: [{ task_key: ia_documentos }]
+          sql_task:
+            warehouse_id: ${var.warehouse_id}
+            file: { path: ../src/sql/plataforma/funciones_metricas.sql }
+            parameters: { cat_operaciones: "${var.cat_operaciones}", cat_finanzas: "${var.cat_finanzas}", cat_comercial: "${var.cat_comercial}" }
+        - task_key: gobierno
+          depends_on: [{ task_key: funciones_y_metricas }]
+          sql_task:
+            warehouse_id: ${var.warehouse_id}
+            file: { path: ../src/sql/gobierno/abac_row_filters.sql }
+            parameters: { cat_operaciones: "${var.cat_operaciones}", cat_finanzas: "${var.cat_finanzas}", cat_comercial: "${var.cat_comercial}" }

@@ -1,0 +1,11 @@
+transportista,vigencia_desde,origen,adenda,tipo,valor,tolerancia_pct,tope_pct_factura,ajusta_ipc,fuerza_mayor_lluvia_mm,clausula_penalidad,clausula_tope,documento
+TN,2025-07-01,contrato,,porcentaje,20,5,8,false,,9.2,9.4,Contrato RS-2025-014
+TN,2026-07-01,adenda,1,porcentaje,25,4,8,false,,9.2 (texto según cláusula Primera de la Adenda N° 1),9.4,Adenda N° 1 al contrato RS-2025-014
+LA,2025-08-15,contrato,,escalonada,,0,10,false,,11.1,11.3,Contrato RS-2025-021
+RS,2024-12-01,contrato,,monto_fijo,1800,0,10,true,20,10.3,10.6,Contrato RS-2024-077
+EP,2025-03-01,contrato,,porcentaje,15,3,7,false,,8.4,8.6,Contrato RS-2025-003
+CL,2025-10-01,contrato,,monto_fijo,1500,5,9,false,,9.1,9.3,Contrato RS-2025-030
+CL,2026-04-01,adenda,1,monto_fijo,2100,5,9,false,,9.1 (texto según cláusula Segunda de la Adenda N° 1),9.3,Adenda N° 1 al contrato RS-2025-030
+FC,2025-08-01,contrato,,escalonada,,0,9,false,,12.2,12.5,Contrato RS-2025-018
+ED,2025-04-15,contrato,,porcentaje,30,0,12,false,25,13.1,13.4,Contrato RS-2025-009
+MY,2026-01-01,contrato,,porcentaje,10,2,6,false,,6.2,6.4,Contrato RS-2026-002

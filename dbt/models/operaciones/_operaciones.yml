@@ -1,0 +1,49 @@
+version: 2
+
+models:
+  - name: dim_calendario
+    description: Días hábiles (sin domingos ni feriados nacionales) y acumulado de días no hábiles.
+    columns:
+      - name: fecha
+        tests: [unique, not_null]
+
+  - name: fct_intentos
+    description: Intentos de entrega reportados, con validación GPS.
+    columns:
+      - name: resultado
+        tests:
+          - accepted_values: { values: [entregado, ausente, rechazado, direccion_erronea] }
+
+  - name: fct_entregas
+    description: >
+      Una fila por orden despachada. Tiempos por responsable (depósito, transportista, cliente) en horas hábiles,
+      entrega tarde contra el SLA del contrato y contra la promesa comercial, y causa de cada demora.
+    columns:
+      - name: orden_id
+        tests: [unique, not_null]
+      - name: guia
+        tests: [unique, not_null]
+      - name: transportista
+        description: Transportista que hizo la entrega. Tiene que existir en el maestro de Compras (incidente 8).
+        tests:
+          - not_null
+          - relationships: { to: ref('dim_transportista'), field: transportista }
+      - name: zona_id
+        tests:
+          - relationships: { to: ref('dim_zona'), field: zona_id }
+      - name: horas_sla
+        tests: [not_null, { rango: { min: -1, max: 2000 } }]
+      - name: causa_demora
+        tests:
+          - accepted_values:
+              values: [cliente_cambio_direccion, clima, transportista, deposito, reentrega_o_ausencia, promesa_comercial]
+
+  - name: agg_sla_mensual
+    description: Cumplimiento del SLA por transportista, ciudad y mes (base del dashboard, Metric View y agente).
+    config:
+      contract: { enforced: false }
+    tests:
+      - dbt_utils_unique_combination: { columns: [transportista, ciudad, mes_servicio] }
+    columns:
+      - name: cumplimiento_sla_pct
+        tests: [{ rango: { min: 0, max: 100 } }]

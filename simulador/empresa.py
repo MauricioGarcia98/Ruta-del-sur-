@@ -327,13 +327,12 @@ class Empresa:
             "mes_servicio": _mes(desp_local),
         }
         fin = entregada or (intentos[-1]["ts_utc"])
-        hh = lambda a, b: round(horas_habiles(a + OFF, b + OFF, self.feriados), 2)  # noqa: E731
-        e["horas_cliente"] = hh(creada, fin)
-        e["tarde_cliente"] = e["horas_cliente"] > prom
-        e["horas_sla_real"] = hh(desp, primer_valido or fin)
-        e["tarde_sla_real"] = e["horas_sla_real"] > sla
-        e["horas_sla_reportado"] = hh(desp, intentos[0]["ts_utc"])
-        e["tarde_sla_reportado"] = e["horas_sla_reportado"] > sla
+        hh = lambda a, b: horas_habiles(a + OFF, b + OFF, self.feriados)  # noqa: E731
+        h_cli, h_sla, h_rep = hh(creada, fin), hh(desp, primer_valido or fin), hh(desp, intentos[0]["ts_utc"])
+        # se compara SIN redondear (24,004 h es tarde); se guarda redondeado para mostrar
+        e["horas_cliente"], e["tarde_cliente"] = round(h_cli, 2), h_cli > prom
+        e["horas_sla_real"], e["tarde_sla_real"] = round(h_sla, 2), h_sla > sla
+        e["horas_sla_reportado"], e["tarde_sla_reportado"] = round(h_rep, 2), h_rep > sla
         self.ds.entregas.append(e)
         o["estado"] = estado
         self.reclamo(o, e)

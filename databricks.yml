@@ -1,0 +1,58 @@
+# Declarative Automation Bundle de Rutas del Sur (lo de adentro de Databricks que es "negocio").
+#   databricks bundle validate -t dev
+#   databricks bundle deploy   -t dev
+# Terraform (infra/terraform) crea la plataforma: catálogos, storage, grupos, warehouse. El bundle crea pipelines, jobs,
+# dashboard, alertas, la app y Lakebase. dbt vive en ./dbt (proyecto propio) y lo corre el job rutas_dbt o Airflow.
+bundle:
+  name: rutas_del_sur
+
+include:
+  - resources/*.yml
+
+variables:
+  cat_operaciones: { description: Catálogo del dominio operaciones }
+  cat_finanzas: { description: Catálogo del dominio finanzas }
+  cat_comercial: { description: Catálogo del dominio comercial }
+  warehouse_id: { description: SQL warehouse serverless (dashboards, dbt, Genie, alertas) }
+  modo_fuentes:
+    description: "conectores = Lakeflow Connect + Event Hubs (Azure); archivos = el mismo CDC como archivos en la landing"
+    default: conectores
+  gps_eventhubs: { default: "true" }
+  eventhubs_namespace: { default: "" }
+  schedule_status: { default: PAUSED }
+  notification_email: { default: "${workspace.current_user.userName}" }
+
+targets:
+  dev:
+    default: true
+    presets:
+      pipelines_development: true
+      trigger_pause_status: PAUSED
+    variables:
+      cat_operaciones: rds_operaciones_dev
+      cat_finanzas: rds_finanzas_dev
+      cat_comercial: rds_comercial_dev
+
+  prod:
+    mode: production
+    workspace:
+      root_path: /Workspace/Shared/.bundle/${bundle.name}/${bundle.target}
+    variables:
+      cat_operaciones: rds_operaciones_prod
+      cat_finanzas: rds_finanzas_prod
+      cat_comercial: rds_comercial_prod
+      schedule_status: UNPAUSED
+    permissions:
+      - group_name: data_engineers
+        level: CAN_MANAGE
+
+  # Workspace de demostración sin Azure: mismas tablas, fuentes como archivos (sin Postgres/SQL Server/Event Hubs reales)
+  demo:
+    presets:
+      trigger_pause_status: PAUSED
+    variables:
+      cat_operaciones: rds_operaciones_demo
+      cat_finanzas: rds_finanzas_demo
+      cat_comercial: rds_comercial_demo
+      modo_fuentes: archivos
+      gps_eventhubs: "false"

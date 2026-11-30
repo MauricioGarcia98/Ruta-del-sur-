@@ -1,0 +1,9 @@
+version: 2
+models:
+  - name: fct_reclamos
+    columns:
+      - name: reclamo_id
+        tests: [unique, not_null]
+  - name: promesa_cumplimiento
+    tests:
+      - dbt_utils_unique_combination: { columns: [ciudad, mes_servicio, promesa_h] }

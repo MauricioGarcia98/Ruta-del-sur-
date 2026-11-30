@@ -31,9 +31,13 @@ jobs:
         run: |
           .venv/bin/python -m simulador.run seed --escala 0.004 --escenario historia --sin-pdfs --reset
           .venv/bin/python scripts/local_silver.py
+      - name: Seeds = maestros validados (sin drift)
+        run: .venv/bin/python scripts/generar_seeds.py && git diff --exit-code dbt/seeds/
       - name: dbt build (DuckDB)
         working-directory: dbt
         run: ../.venv/bin/dbt build --target ci --profiles-dir .
+      - name: Gold contra la verdad del simulador (penalidades < 2 %, sobrefacturación ≥ 95 %, conciliación)
+        run: .venv/bin/python scripts/verificar_contra_verdad.py
 
   airflow:
     runs-on: ubuntu-latest

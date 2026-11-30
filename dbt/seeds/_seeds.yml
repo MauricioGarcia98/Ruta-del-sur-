@@ -1,0 +1,18 @@
+version: 2
+seeds:
+  - name: dim_transportista
+    description: Maestro de transportistas (Compras). Un transportista que entrega sin estar acá rompe fct_entregas (incidente 8).
+    columns:
+      - name: transportista
+        tests: [unique, not_null]
+  - name: dim_zona
+    columns:
+      - name: zona_id
+        tests: [unique, not_null]
+  - name: contrato_terminos
+    description: Términos de penalidad VALIDADOS por Compras (la IA los propone desde los PDF; una persona confirma).
+    config:
+      column_types: { valor: double, tolerancia_pct: double, tope_pct_factura: double, fuerza_mayor_lluvia_mm: double, ajusta_ipc: boolean, adenda: string }
+  - name: contrato_tramos
+  - name: tarifas_base
+  - name: contrato_ajuste

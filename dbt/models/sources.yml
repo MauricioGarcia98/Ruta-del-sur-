@@ -1,0 +1,35 @@
+version: 2
+
+sources:
+  - name: operaciones
+    description: Silver de operaciones (Lakeflow Declarative Pipelines)
+    database: "{{ var('cat_operaciones', 'rds_operaciones_ci') }}"
+    schema: silver
+    tables:
+      - name: ordenes
+      - name: ordenes_cambios
+      - name: despachos
+      - name: intentos_validados
+      - name: reclamos
+      - name: clima_diario
+  - name: operaciones_bronze
+    database: "{{ var('cat_operaciones', 'rds_operaciones_ci') }}"
+    schema: bronze
+    tables:
+      - name: feriados
+      - name: indices
+  - name: finanzas
+    description: Documentos parseados con IA (job rutas_ia_documentos)
+    database: "{{ var('cat_finanzas', 'rds_finanzas_ci') }}"
+    schema: silver
+    tables:
+      - name: facturas_extraidas
+        description: Cabecera de cada factura PDF (ai_parse_document + ai_extract), deduplicada por CUIT + número
+      - name: facturas_lineas_extraidas
+        description: Líneas del anexo de reentregas facturadas
+  - name: comercial
+    database: "{{ var('cat_comercial', 'rds_comercial_ci') }}"
+    schema: silver
+    tables:
+      - name: reclamos_clasificados
+        description: Reclamos con motivo, guía y sentimiento (ai_classify / ai_extract)

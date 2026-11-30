@@ -1,0 +1,67 @@
+version: 2
+
+models:
+  - name: tarifa_mensual
+    description: Tarifa que corresponde cada mes por transportista, ciudad, zona y banda de peso (cláusula de ajuste).
+    tests:
+      - dbt_utils_unique_combination: { columns: [transportista, ciudad, mes_servicio, tier, banda_peso] }
+    columns:
+      - name: factor_ajuste
+        tests: [not_null, { rango: { min: 0.8, max: 3 } }]
+
+  - name: fct_costo_entrega
+    description: Costo correcto por entrega (tarifa del mes + reentregas verificadas por GPS).
+    columns:
+      - name: orden_id
+        tests: [unique, not_null]
+
+  - name: conciliacion_facturas
+    description: Cada factura PDF (leída con IA) contra las entregas reales, con la diferencia explicada.
+    config:
+      contract: { enforced: true }
+    columns:
+      - { name: factura_id, data_type: string, tests: [unique, not_null] }
+      - { name: transportista, data_type: string, tests: [{ relationships: { to: ref('dim_transportista'), field: transportista } }] }
+      - { name: cuit, data_type: string }
+      - { name: numero, data_type: string }
+      - { name: mes_servicio, data_type: string }
+      - { name: neto_facturado, data_type: "decimal(18,2)", tests: [not_null] }
+      - { name: neto_esperado, data_type: "decimal(18,2)", tests: [not_null] }
+      - { name: diferencia, data_type: "decimal(18,2)" }
+      - { name: diferencia_pct, data_type: double }
+      - { name: entregas_facturadas, data_type: bigint }
+      - { name: entregas_reales, data_type: bigint }
+      - { name: efecto_tarifa, data_type: "decimal(18,2)" }
+      - { name: reentregas_facturadas, data_type: bigint }
+      - { name: reentregas_fantasma, data_type: "decimal(18,2)" }
+      - { name: reentregas_ausente_sin_visita, data_type: "decimal(18,2)" }
+      - { name: estado, data_type: string, tests: [{ accepted_values: { values: [conciliada, con_diferencias] } }] }
+      - { name: confianza_extraccion, data_type: double }
+
+  - name: penalidades_mensuales
+    description: Penalidad por incumplimiento de SLA según el contrato vigente (adendas incluidas), con tope contractual.
+    config:
+      contract: { enforced: true }
+    tests:
+      - dbt_utils_unique_combination: { columns: [transportista, mes] }
+    columns:
+      - { name: transportista, data_type: string, tests: [not_null] }
+      - { name: mes, data_type: string, tests: [not_null] }
+      - { name: tipo, data_type: string, tests: [{ accepted_values: { values: [porcentaje, monto_fijo, escalonada] } }] }
+      - { name: entregas, data_type: bigint }
+      - { name: tarde_computables, data_type: bigint }
+      - { name: excluidas_fuerza_mayor, data_type: bigint }
+      - { name: cumplimiento_pct, data_type: double, tests: [{ rango: { min: 0, max: 100 } }] }
+      - { name: tolerancia_entregas, data_type: bigint }
+      - { name: excedentes, data_type: bigint }
+      - { name: monto_bruto, data_type: "decimal(18,2)" }
+      - { name: tope, data_type: "decimal(18,2)" }
+      - name: monto
+        data_type: "decimal(18,2)"
+        description: Nunca supera el tope contractual (guardrail del incidente 6)
+        tests: [not_null, { rango: { min: 0 } }]
+      - { name: tope_aplicado, data_type: boolean }
+      - { name: neto_correcto, data_type: "decimal(18,2)" }
+      - { name: clausula, data_type: string, tests: [not_null] }
+      - { name: clausula_tope, data_type: string }
+      - { name: documento, data_type: string }

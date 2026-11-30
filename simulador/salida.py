@@ -47,7 +47,7 @@ def _json_default(o):
 
 def _parquet(rows: list[dict], path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    pd.DataFrame(rows).to_parquet(path, index=False)
+    pd.DataFrame(rows).to_parquet(path, index=False, coerce_timestamps="us", allow_truncated_timestamps=True)
 
 
 def oms(ds: Dataset, out: Path) -> None:
@@ -193,7 +193,8 @@ def sistemas(ds: Dataset, out: Path) -> None:
     erp.mkdir(parents=True, exist_ok=True)
     pd.DataFrame(ds.erp).to_csv(erp / "asientos_fletes.csv", index=False, sep=";", decimal=",")
     _parquet(ds.choferes, out / "sistemas/maestros/choferes.parquet")
-    fac = [{k: f[k] for k in f if k != "resumen"} for f in ds.facturas]
+    fac = [{**{k: f[k] for k in f if k != "resumen"}, "cantidad_entregas": sum(r["cantidad"] for r in f["resumen"]),
+            "subtotal_entregas": round(sum(r["cantidad"] * r["tarifa"] for r in f["resumen"]), 2)} for f in ds.facturas]
     _parquet(fac, out / "verdad/facturas_cabecera.parquet")
 
 
