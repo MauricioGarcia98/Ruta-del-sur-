@@ -1,0 +1,16 @@
+{
+ "target": "demo",
+ "fecha": "2026-11-30T16:06:39+00:00",
+ "umbrales": {
+  "ka_clausula": 0.8,
+  "ka_valores": 0.8,
+  "reclamos_monto_2pct": 0.95,
+  "reclamos_clausula": 0.9
+ },
+ "ka_clausula": 0.98,
+ "ka_valores": 1.0,
+ "reclamos_monto_2pct": 1.0,
+ "reclamos_clausula": 1.0,
+ "reclamos_casos": 16,
+ "decisiones": "sin decisiones todavía (SELECT decision, count(*), sum(monto_propuesto), sum(coalesce(monto_aprobado, 0))"
+}

@@ -131,6 +131,16 @@ def setup(w: WorkspaceClient) -> None:
     system_tables(w)
 
 
+def permisos_app(w: WorkspaceClient) -> None:
+    """El service principal de la app lee las propuestas del agente (Lakebase lo da el recurso `database` del bundle).
+    Correr después de agentes/reclamos/proponer.py (que crea la tabla)."""
+    sp = w.apps.get(f"rutas-reclamos-{ENTORNO}").service_principal_client_id
+    for s in [f"GRANT USE CATALOG ON CATALOG {CAT_FIN} TO `{sp}`", f"GRANT USE SCHEMA ON SCHEMA {CAT_FIN}.agentes TO `{sp}`",
+              f"GRANT SELECT ON TABLE {CAT_FIN}.agentes.reclamos_propuestos TO `{sp}`"]:
+        sql(w, s)
+    print(f"permisos de la app ({sp}) listos")
+
+
 def teardown(w: WorkspaceClient) -> None:
     for p in w.pipelines.list_pipelines():
         if p.name.startswith(("rds_gateway_", "rds_ingesta_")):
@@ -146,4 +156,4 @@ def teardown(w: WorkspaceClient) -> None:
 
 if __name__ == "__main__":
     accion = sys.argv[1] if len(sys.argv) > 1 else "setup"
-    {"setup": setup, "demo": demo, "teardown": teardown}[accion](WorkspaceClient())
+    {"setup": setup, "demo": demo, "teardown": teardown, "permisos-app": permisos_app}[accion](WorkspaceClient())

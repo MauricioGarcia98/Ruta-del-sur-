@@ -1,0 +1,29 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>La plataforma contra la verdad del simulador (después de revelar)</title><style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#1c2230;--mute:#5d6676;--line:#e2e5ea;--ok:#1a7f4e;--bad:#b4231a;--acc:#2f5bd3;--warn:#a15c00}
+body{margin:0;font:14px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+.top{display:flex;align-items:center;gap:10px;padding:10px 18px;background:#1b3139;color:#fff}
+.top b{font-weight:600}.top .crumb{opacity:.75;font-size:13px}
+.wrap{padding:18px 22px;max-width:1380px}
+h1{font-size:19px;margin:0 0 4px}.sub{color:var(--mute);margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:14px}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#f1f3f6;font-weight:600;color:#3a4252}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}.warn{color:var(--warn);font-weight:600}
+.pill{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;border:1px solid var(--line)}
+.kpis{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}.kpi{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;min-width:150px}
+.kpi b{display:block;font-size:22px}.kpi span{color:var(--mute);font-size:12px}
+pre{background:#0f1720;color:#e6edf3;padding:12px;border-radius:6px;overflow:auto;font-size:12px;white-space:pre-wrap}
+.pie{color:var(--mute);font-size:11px;margin-top:8px}.bar{height:12px;background:var(--acc);border-radius:3px}
+</style></head>
+<body><div class="top"><b>Databricks</b><span class="crumb">scripts › verificar_contra_verdad.py</span></div><div class="wrap">
+<h1>La plataforma contra la verdad del simulador (después de revelar)</h1><p class="sub">Penalidades, sobrefacturación, conciliación y SLA calculados por la plataforma vs. lo que realmente pasó.</p><div class="card"><pre>PENALIDADES  80 transportista-mes · total real $16,137,198 · plataforma $16,123,019 · error total 0.09 %
+             meses con error &gt; 2.0 %: 0 (0 %)
+✔ penalidades: error total 0.09 % (&lt; 2.0 %), meses fuera de umbral 0/80
+SOBREFACTURACIÓN  real $1,257,460 · detectada $1,257,460 (100.0 %)
+✔ sobrefacturación detectada ≥ 95 %
+AJUSTE MAL APLICADO  6 facturas · efecto tarifa detectado $-1,010,463
+CONCILIACIÓN  80 facturas cruzadas automáticamente · veredicto correcto en 100.0 % (con diferencias reales: 12, marcadas por la plataforma: 12)
+✔ conciliación: veredicto correcto en 100.0 % de 80 facturas
+✔ SLA  diferencia media |real − plataforma| = 0.01 puntos de % tarde
+✔ criterios cumplidos</pre></div>
+<p class="pie">Render de datos reales obtenidos de la API del workspace (no es una captura de la interfaz) · 2026-11-30 16:09 UTC</p></div></body></html>

@@ -109,13 +109,15 @@ jobs:
         if: steps.q.outputs.accion == 'up'
         run: python scripts/plataforma/airflow_api.py backfill --esperar
 
-      - name: "7. Genie, Knowledge Assistant, Supervisor: desplegar y evaluar (MLflow)"
+      - name: "7. Agentes (Genie de operaciones, contratos y reclamos): desplegar, evaluar (MLflow), proponer reclamos y app"
         if: contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion)
         run: |
           python agentes/desplegar.py --target dev
           python agentes/evaluacion/evaluar.py --target dev || echo "::warning::la evaluación de agentes no pasó todos los umbrales"
           python scripts/genie_eval.py --target dev || echo "::warning::evaluación de Genie con errores"
           python agentes/reclamos/proponer.py --target dev --mes ultimo
+          python scripts/plataforma/databricks_setup.py permisos-app
+          databricks bundle run rutas_reclamos -t dev --var warehouse_id=$DATABRICKS_WAREHOUSE_ID
 
       - name: "8. Capturas reales (Azure, Airflow, Databricks, app)"
         if: contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion)
