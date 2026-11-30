@@ -68,7 +68,9 @@ def gps_llegadas(sim: Path) -> pd.DataFrame:
                       lat0.map(lambda x: math.cos(math.radians(x)) if x == x else float("nan")) * g["lat"].map(lambda x: math.cos(math.radians(x))) *
                       (((g["lon"] - lon0).map(math.radians) / 2).map(math.sin) ** 2)) ** 0.5).map(lambda x: math.asin(min(1, x)) if x == x else float("nan"))
     g["kmh"] = km / dt.clip(lower=1 / 3600)
-    g["salto"] = (g["kmh"] > 150) & (g.groupby(["device_id", "guia"])["kmh"].shift(-1) > 150)
+    g["km"] = km
+    sig = g.groupby(["device_id", "guia"])
+    g["salto"] = ((g["kmh"] > 150) & (sig["kmh"].shift(-1) > 150)) | ((g["km"] > 30) & (sig["km"].shift(-1) > 30))
     return g[(g["tipo"] == "llegada") & ~g["salto"]][["guia", "ts_dispositivo"]]
 
 

@@ -34,7 +34,10 @@ def gps_eventos():
     dt_h = (F.col("ts_dispositivo").cast("long") - F.lag("ts_dispositivo").over(w).cast("long")) / 3600
     km = 6371 * 2 * F.asin(F.sqrt(F.pow(F.sin(F.radians(F.col("lat") - lat0) / 2), 2) + F.cos(F.radians(lat0)) *
                                   F.cos(F.radians(F.col("lat"))) * F.pow(F.sin(F.radians(F.col("lon") - lon0) / 2), 2)))
-    # un salto es un pico: se llega "volando" y se vuelve "volando" (velocidad de entrada Y de salida > 150 km/h)
-    return (g.withColumn("km_desde_anterior", km).withColumn("kmh", km / F.greatest(dt_h, F.lit(1 / 3600)))
-            .withColumn("kmh_siguiente", F.lead("kmh").over(w))
-            .withColumn("salto_sospechoso", F.coalesce((F.col("kmh") > 150) & (F.col("kmh_siguiente") > 150), F.lit(False))))
+    # un salto es un pico de ida y vuelta: se "vuela" (> 150 km/h) o se aleja > 30 km Y vuelve en el evento siguiente.
+    # Con pings espaciados la velocidad no alcanza para verlo; la distancia de ida y vuelta sí.
+    g = (g.withColumn("km_desde_anterior", km).withColumn("kmh", km / F.greatest(dt_h, F.lit(1 / 3600))))
+    g = g.withColumn("km_siguiente", F.lead("km_desde_anterior").over(w)).withColumn("kmh_siguiente", F.lead("kmh").over(w))
+    return g.withColumn("salto_sospechoso", F.coalesce(
+        ((F.col("kmh") > 150) & (F.col("kmh_siguiente") > 150)) |
+        ((F.col("km_desde_anterior") > 30) & (F.col("km_siguiente") > 30)), F.lit(False)))

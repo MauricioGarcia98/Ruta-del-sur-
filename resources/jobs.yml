@@ -8,8 +8,32 @@ resources:
         - task_key: pipeline
           pipeline_task: { pipeline_id: "${resources.pipelines.rutas_lakeflow.id}" }
 
+    # IA de documentos: facturas y contratos PDF, reclamos. Incremental (cada documento se procesa una sola vez).
+    rutas_ia_documentos:
+      name: rutas_ia_documentos
+      max_concurrent_runs: 1
+      environments:
+        - environment_key: default
+          spec: { client: "3" }
+      tasks:
+        - task_key: facturas
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/jobs/ia_documentos.py
+            parameters: [--paso, facturas, --cat-operaciones, "${var.cat_operaciones}", --cat-finanzas, "${var.cat_finanzas}", --cat-comercial, "${var.cat_comercial}", --seeds, "${workspace.file_path}/dbt/seeds"]
+        - task_key: contratos
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/jobs/ia_documentos.py
+            parameters: [--paso, contratos, --cat-operaciones, "${var.cat_operaciones}", --cat-finanzas, "${var.cat_finanzas}", --cat-comercial, "${var.cat_comercial}", --seeds, "${workspace.file_path}/dbt/seeds"]
+        - task_key: reclamos
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/jobs/ia_documentos.py
+            parameters: [--paso, reclamos, --cat-operaciones, "${var.cat_operaciones}", --cat-finanzas, "${var.cat_finanzas}", --cat-comercial, "${var.cat_comercial}", --seeds, "${workspace.file_path}/dbt/seeds"]
+
     # dbt (gold). En producción lo corre Airflow con Cosmos (un task por modelo); este job es el camino equivalente
-    # dentro de Databricks (y el que usa la CI por PR con un esquema efímero).
+    # dentro de Databricks (y el que usa la CI por PR con un esquema efímero: dbt_target=pr).
     rutas_dbt:
       name: rutas_dbt
       max_concurrent_runs: 1
@@ -27,32 +51,51 @@ resources:
             project_directory: ../dbt
             profiles_directory: .
             warehouse_id: ${var.warehouse_id}
+            catalog: ${var.cat_operaciones}
+            schema: gold
             commands:
-              - dbt deps
               - "dbt build --target {{job.parameters.dbt_target}} --vars '{cat_operaciones: ${var.cat_operaciones}, cat_finanzas: ${var.cat_finanzas}, cat_comercial: ${var.cat_comercial}}'"
               - "dbt docs generate --target {{job.parameters.dbt_target}} --vars '{cat_operaciones: ${var.cat_operaciones}, cat_finanzas: ${var.cat_finanzas}, cat_comercial: ${var.cat_comercial}}'"
 
-    # Primera vez / cambios de plataforma: funciones, Metric Views, gobierno.
+    rutas_calidad:
+      name: rutas_calidad
+      environments:
+        - environment_key: default
+          spec: { client: "3" }
+      tasks:
+        - task_key: controles
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/jobs/run_sql.py
+            parameters: [--archivo, "${workspace.file_path}/src/sql/plataforma/calidad.sql", --var, "cat_operaciones=${var.cat_operaciones}", --var, "cat_finanzas=${var.cat_finanzas}"]
+
+    # Primera carga completa / cambios de plataforma, en orden.
     rutas_bootstrap:
       name: rutas_bootstrap
+      environments:
+        - environment_key: default
+          spec: { client: "3" }
       tasks:
         - task_key: lakeflow
-          pipeline_task: { pipeline_id: "${resources.pipelines.rutas_lakeflow.id}", full_refresh: false }
-        - task_key: dbt
-          depends_on: [{ task_key: lakeflow }]
-          run_job_task: { job_id: "${resources.jobs.rutas_dbt.id}" }
+          pipeline_task: { pipeline_id: "${resources.pipelines.rutas_lakeflow.id}" }
         - task_key: ia_documentos
-          depends_on: [{ task_key: dbt }]
+          depends_on: [{ task_key: lakeflow }]
           run_job_task: { job_id: "${resources.jobs.rutas_ia_documentos.id}" }
-        - task_key: funciones_y_metricas
+        - task_key: dbt
           depends_on: [{ task_key: ia_documentos }]
-          sql_task:
-            warehouse_id: ${var.warehouse_id}
-            file: { path: ../src/sql/plataforma/funciones_metricas.sql }
-            parameters: { cat_operaciones: "${var.cat_operaciones}", cat_finanzas: "${var.cat_finanzas}", cat_comercial: "${var.cat_comercial}" }
+          run_job_task: { job_id: "${resources.jobs.rutas_dbt.id}" }
+        - task_key: funciones_y_metricas
+          depends_on: [{ task_key: dbt }]
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/jobs/run_sql.py
+            parameters: [--archivo, "${workspace.file_path}/src/sql/plataforma/funciones_metricas.sql", --var, "cat_operaciones=${var.cat_operaciones}", --var, "cat_finanzas=${var.cat_finanzas}"]
         - task_key: gobierno
           depends_on: [{ task_key: funciones_y_metricas }]
-          sql_task:
-            warehouse_id: ${var.warehouse_id}
-            file: { path: ../src/sql/gobierno/abac_row_filters.sql }
-            parameters: { cat_operaciones: "${var.cat_operaciones}", cat_finanzas: "${var.cat_finanzas}", cat_comercial: "${var.cat_comercial}" }
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/jobs/run_sql.py
+            parameters: [--archivo, "${workspace.file_path}/src/sql/gobierno/abac_row_filters.sql", --var, "cat_operaciones=${var.cat_operaciones}", --var, "cat_finanzas=${var.cat_finanzas}", --var, "cat_comercial=${var.cat_comercial}", --var, "entorno=${bundle.target}"]
+        - task_key: calidad
+          depends_on: [{ task_key: gobierno }]
+          run_job_task: { job_id: "${resources.jobs.rutas_calidad.id}" }

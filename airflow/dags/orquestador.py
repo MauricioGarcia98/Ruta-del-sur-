@@ -2,8 +2,8 @@
 
   [Asset portales | reclamos | publicos]
       → lakeflow_refresh   (job de Databricks: pipelines bronze/silver; el CDC de OMS/WMS y el GPS corren solos)
-      → dbt (Cosmos: un task por modelo/test, con el linaje de dbt visible en Airflow) → gold
-      → ia_documentos      (job: ai_parse_document + ai_extract de facturas nuevas, conciliación)
+      → ia_documentos      (job: ai_parse_document + ai_extract de facturas nuevas, clasificación de reclamos)
+      → dbt (Cosmos: un task por modelo/test, con el linaje de dbt visible en Airflow) → gold (conciliación, penalidades)
       → calidad            (job: controles, frescura, SLOs)
 Por qué Airflow y no Lakeflow Jobs: la mitad del trabajo está fuera de Databricks (SFTP, APIs, mails) y cada fuente
 tiene sus horarios y reintentos; Databricks queda como motor (ADR-002).
@@ -53,7 +53,7 @@ with DAG("orquestador", schedule=AssetAny(Asset("rutas://landing/portales"), Ass
     ia = DatabricksRunNowOperator(task_id="ia_documentos", job_name="rutas_ia_documentos")
     calidad = DatabricksRunNowOperator(task_id="calidad", job_name="rutas_calidad", trigger_rule="all_done")
     if (DBT_DIR / "target" / "manifest.json").exists():
-        lakeflow >> dbt_group(dag) >> ia >> calidad
+        lakeflow >> ia >> dbt_group(dag) >> calidad
     else:  # sin manifest (p.ej. entorno sin dbt): dbt corre como job de Databricks
         dbt_job = DatabricksRunNowOperator(task_id="dbt_gold", job_name="rutas_dbt")
-        lakeflow >> dbt_job >> ia >> calidad
+        lakeflow >> ia >> dbt_job >> calidad

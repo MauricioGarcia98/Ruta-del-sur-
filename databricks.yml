@@ -13,7 +13,7 @@ variables:
   cat_operaciones: { description: Catálogo del dominio operaciones }
   cat_finanzas: { description: Catálogo del dominio finanzas }
   cat_comercial: { description: Catálogo del dominio comercial }
-  warehouse_id: { description: SQL warehouse serverless (dashboards, dbt, Genie, alertas) }
+  warehouse_id: { description: "SQL warehouse serverless (dashboards, dbt, Genie, alertas)" }
   modo_fuentes:
     description: "conectores = Lakeflow Connect + Event Hubs (Azure); archivos = el mismo CDC como archivos en la landing"
     default: conectores

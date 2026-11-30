@@ -1,0 +1,18 @@
+{
+  "sha256": "6395f634e365962aed9f9930ee6e58c3b13b7af1336c306f1677ad442b5b6c22",
+  "creado": "2026-11-30T12:37:59.063134+00:00",
+  "como_verificar": "python -m simulador.escenario revelar (recalcula el hash del escenario secreto)",
+  "catalogo_de_causas_posibles": {
+    "sobrefacturacion": "Un transportista factura re-entregas que no hizo (líneas fantasma en el anexo de la factura)",
+    "promesa_48h_cordoba": "Comercial baja la promesa de entrega en Córdoba de 72 h a 48 h",
+    "despacho_tarde_rosario": "El depósito de Rosario pierde el turno noche por falta de personal y despacha tarde",
+    "reemplazo_choferes": "Un transportista reemplaza choferes: más 'no estaba en el domicilio' falsos (sin visita)",
+    "mezcla_zonas": "Crecen las ventas en zonas periféricas (tarifa C): sube el costo por mezcla, no por precio",
+    "ajuste_gasoil_mal": "Un transportista aplica el componente combustible del ajuste con el IPC en vez del gasoil"
+  },
+  "siempre_presentes_no_sorteadas": [
+    "lluvia real (Open-Meteo)",
+    "crecimiento del volumen ≈2 %/mes",
+    "inflación real (IPC INDEC) en las tarifas"
+  ]
+}

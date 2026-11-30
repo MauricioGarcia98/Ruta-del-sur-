@@ -9,14 +9,22 @@ from pyspark.sql import functions as F
 
 MODO = spark.conf.get("modo_fuentes", "archivos")
 LANDING = spark.conf.get("landing")
+
+
+def sin_ntz(df):
+    """Los Parquet traen TIMESTAMP_NTZ (sin zona). Se pasan a TIMESTAMP SIN mover el reloj (la sesión está en UTC):
+    el OMS ya está en UTC y el WMS queda con su hora local tal cual; silver la convierte por depósito."""
+    from pyspark.sql.types import TimestampNTZType
+    return df.select([F.col(f.name).cast("timestamp").alias(f.name) if isinstance(f.dataType, TimestampNTZType)
+                      else F.col(f.name) for f in df.schema.fields])
 CAT = spark.conf.get("cat_operaciones")
 
 if MODO == "archivos":
 
     @dp.table(name=f"{CAT}.bronze.oms_ordenes_cambios", comment="Log de cambios del OMS (formato CDC) tal cual llega")
     def oms_ordenes_cambios():
-        return (spark.readStream.format("cloudFiles").option("cloudFiles.format", "parquet")
-                .load(f"{LANDING}/sistemas/oms/cdc/")
+        return (sin_ntz(spark.readStream.format("cloudFiles").option("cloudFiles.format", "parquet")
+                        .load(f"{LANDING}/sistemas/oms/cdc/"))
                 .withColumn("_archivo", F.col("_metadata.file_path"))
                 .withColumn("_ingestado", F.current_timestamp()))
 
@@ -29,5 +37,5 @@ if MODO == "archivos":
 
     @dp.table(name=f"{CAT}.bronze.wms_despachos", comment="WMS: despachos (fecha_hora_despacho en hora LOCAL del servidor)")
     def wms_despachos():
-        return (spark.readStream.format("cloudFiles").option("cloudFiles.format", "parquet")
-                .load(f"{LANDING}/sistemas/wms/").withColumn("_ingestado", F.current_timestamp()))
+        return (sin_ntz(spark.readStream.format("cloudFiles").option("cloudFiles.format", "parquet")
+                        .load(f"{LANDING}/sistemas/wms/")).withColumn("_ingestado", F.current_timestamp()))
