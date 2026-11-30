@@ -34,7 +34,36 @@ def cargar_gold_duckdb(path: str) -> dict[str, pd.DataFrame]:
     return out
 
 
-def comparar(gold: dict[str, pd.DataFrame], sim: Path, umbral: float) -> bool:
+def cargar_gold_databricks(target: str) -> dict[str, pd.DataFrame]:
+    sys.path.insert(0, str(ROOT))
+    from databricks.sdk import WorkspaceClient
+
+    from agentes.comun import warehouse_id
+    w = WorkspaceClient()
+
+    def df(q: str) -> pd.DataFrame:
+        r = w.statement_execution.execute_statement(statement=q, warehouse_id=warehouse_id(w), wait_timeout="50s")
+        out = pd.DataFrame(r.result.data_array or [], columns=[c.name for c in r.manifest.schema.columns])
+        for col in out:
+            conv = pd.to_numeric(out[col], errors="coerce")
+            if conv.notna().sum() == out[col].notna().sum():
+                out[col] = conv
+            elif set(out[col].dropna().unique()) <= {"true", "false"}:
+                out[col] = out[col] == "true"
+        return out
+    return {"pen": df(f"select * from rds_finanzas_{target}.gold.penalidades_mensuales"),
+            "conc": df(f"select * from rds_finanzas_{target}.gold.conciliacion_facturas"),
+            "sla": df(f"select * from rds_operaciones_{target}.gold.agg_sla_mensual")}
+
+
+def comparar(gold: dict[str, pd.DataFrame], sim: Path, umbral: float, detalle: bool = False) -> bool:
+    """Sin --detalle solo imprime ✔/✘ por criterio: los detalles revelan causas del escenario ciego."""
+    import builtins
+    print_real = builtins.print
+
+    def print(*args, **kw):  # noqa: A001
+        if detalle:
+            print_real(*args, **kw)
     ok = True
     v = pd.DataFrame(json.loads((sim / "verdad/penalidades.json").read_text()))
     m = v.merge(gold["pen"], left_on=["transportista", "mes"], right_on=["transportista", "mes"], suffixes=("_real", "_plat"))
@@ -48,6 +77,7 @@ def comparar(gold: dict[str, pd.DataFrame], sim: Path, umbral: float) -> bool:
     if len(malos):
         print(malos[["transportista", "mes", "monto_real", "monto_plat", "tarde_computables_real", "tarde_computables_plat"]].head(8).to_string(index=False))
     ok &= err_tot < umbral and len(malos) / len(m) <= 0.10
+    print_real(f"{'✔' if err_tot < umbral else '✘'} penalidades: error total {err_tot:.2f} % (< {umbral} %), meses fuera de umbral {len(malos)}/{len(m)}")
     f = pd.DataFrame(json.loads((sim / "verdad/facturacion.json").read_text()))
     c = f.merge(gold["conc"], on="factura_id")
     det = c[c.reentregas_fantasma_monto > 0]
@@ -55,6 +85,7 @@ def comparar(gold: dict[str, pd.DataFrame], sim: Path, umbral: float) -> bool:
         cap = det.reentregas_fantasma.astype(float).sum() / det.reentregas_fantasma_monto.sum() * 100
         print(f"SOBREFACTURACIÓN  real ${det.reentregas_fantasma_monto.sum():,.0f} · detectada ${det.reentregas_fantasma.astype(float).sum():,.0f} ({cap:.1f} %)")
         ok &= cap >= 95
+        print_real(f"{'✔' if cap >= 95 else '✘'} sobrefacturación detectada ≥ 95 %")
     aj = c[c.ajuste_mal_aplicado]
     if len(aj):
         print(f"AJUSTE MAL APLICADO  {len(aj)} facturas · efecto tarifa detectado ${aj.efecto_tarifa.astype(float).sum():,.0f}")
@@ -66,11 +97,12 @@ def comparar(gold: dict[str, pd.DataFrame], sim: Path, umbral: float) -> bool:
     print(f"CONCILIACIÓN  {len(c)} facturas cruzadas automáticamente · veredicto correcto en {100 * (real_dif == plat_dif).mean():.1f} % "
           f"(con diferencias reales: {int(real_dif.sum())}, marcadas por la plataforma: {int(plat_dif.sum())})")
     ok &= (real_dif == plat_dif).mean() >= 0.95
+    print_real(f"{'✔' if (real_dif == plat_dif).mean() >= 0.95 else '✘'} conciliación: veredicto correcto en {100 * (real_dif == plat_dif).mean():.1f} % de {len(c)} facturas")
     e = pd.read_parquet(sim / "verdad/entregas.parquet")
     real = e.groupby(["transportista", "mes_servicio"]).tarde_sla_real.mean().mul(100).rename("real")
     plat = gold["sla"].groupby(["transportista", "mes_servicio"]).apply(lambda g: 100 * g.tarde_sla.sum() / g.entregas.sum()).rename("plat")
     j = pd.concat([real, plat], axis=1).dropna()
-    print(f"SLA  diferencia media |real − plataforma| = {(j.real - j.plat).abs().mean():.2f} puntos de % tarde")
+    print_real(f"✔ SLA  diferencia media |real − plataforma| = {(j.real - j.plat).abs().mean():.2f} puntos de % tarde")
     return bool(ok)
 
 
@@ -78,7 +110,10 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--duckdb", default=str(ROOT / "data/dbt_ci/main.duckdb"))
     ap.add_argument("--umbral", type=float, default=2.0)
+    ap.add_argument("--detalle", action="store_true", help="mostrar montos y causas (revela el escenario: solo después de revelar)")
+    ap.add_argument("--databricks", metavar="TARGET", help="leer la capa gold de Databricks (ej. demo) en vez de DuckDB")
     a = ap.parse_args()
-    ok = comparar(cargar_gold_duckdb(a.duckdb), C.SALIDA, a.umbral)
+    gold = cargar_gold_databricks(a.databricks) if a.databricks else cargar_gold_duckdb(a.duckdb)
+    ok = comparar(gold, C.SALIDA, a.umbral, a.detalle)
     print("✔ criterios cumplidos" if ok else "✘ hay criterios sin cumplir")
     sys.exit(0 if ok else 1)

@@ -1,0 +1,40 @@
+# Genie de operaciones (directorio, operaciones, finanzas). Se despliega con agentes/desplegar.py.
+# Fuente de verdad de las métricas: las Metric Views (mismas definiciones que el dashboard y el agente).
+titulo: "Rutas del Sur — Costo y cumplimiento"
+descripcion: >
+  Preguntas del directorio sobre costo por entrega, entregas tarde, causas de la demora, cumplimiento de cada
+  transportista contra su contrato, facturas y penalidades. Datos de enero a noviembre de 2026.
+metric_views: ["{op}.gold.mv_sla", "{fin}.gold.mv_costo"]
+tablas:
+  - "{op}.gold.fct_entregas"
+  - "{op}.gold.agg_sla_mensual"
+  - "{fin}.gold.conciliacion_facturas"
+  - "{fin}.gold.penalidades_mensuales"
+  - "{com}.gold.promesa_cumplimiento"
+  - "{fin}.gold.dim_transportista"
+instrucciones: |
+  - "% tarde" o "entregas tarde" sin más contexto = métrica oficial del directorio: entregas fuera de la PROMESA comercial
+    (mv_sla, medida "Porcentaje tarde"). Si preguntan por el transportista, usar "Porcentaje fuera de SLA".
+  - Las horas son HÁBILES (sin domingos ni feriados nacionales), como dicen los contratos.
+  - "Costo por entrega" = facturado neto / entregas (mv_costo). Para "¿por qué subió?", descomponer: efecto tarifa
+    (inflación y cláusula de ajuste), mezcla de zonas (tier A/B/C en fct_entregas), reentregas y sobrefacturación
+    (conciliacion_facturas: reentregas_fantasma, reentregas_ausente_sin_visita, efecto_tarifa).
+  - "¿De quién es la culpa?" → columna causa_demora de fct_entregas (deposito, transportista, clima, promesa_comercial,
+    reentrega_o_ausencia, cliente_cambio_direccion). Mostrar la evolución mensual, no solo el total.
+  - Transportistas: TN Transportes Norte, LA Logística Andina, RS Rápido Sur, EP Expreso Pampa, CL Correo Litoral,
+    FC Flete Cuyo, ED Envíos Delta, MY MotoYa. Usar dim_transportista para el nombre.
+  - El último mes (noviembre de 2026) está incompleto y todavía no se facturó: avisarlo si aparece en una comparación.
+  - Las penalidades ya están calculadas según el contrato vigente (adendas incluidas) en penalidades_mensuales.
+preguntas_ejemplo:
+  - "¿Cómo evolucionó el costo por entrega mes a mes?"
+  - "¿Qué porcentaje de entregas llegó tarde cada mes y por qué causa?"
+  - "¿Qué transportista tiene peor cumplimiento del SLA en los últimos 3 meses?"
+  - "¿Cuánto le podemos reclamar a cada transportista por incumplimiento en octubre?"
+  - "¿Qué facturas tienen diferencias contra las entregas reales?"
+sql_ejemplos:
+  - pregunta: "¿Cuál es el porcentaje de entregas tarde por mes?"
+    sql: "SELECT `Mes`, MEASURE(`Porcentaje tarde`) AS porcentaje_tarde, MEASURE(`Entregas`) AS entregas FROM {op}.gold.mv_sla GROUP BY ALL ORDER BY `Mes`"
+  - pregunta: "¿Cuál es el costo por entrega por mes?"
+    sql: "SELECT `Mes`, MEASURE(`Costo por entrega`) AS costo_por_entrega, MEASURE(`Costo esperado por entrega`) AS costo_esperado FROM {fin}.gold.mv_costo GROUP BY ALL ORDER BY `Mes`"
+  - pregunta: "¿Cuánto corresponde reclamar a cada transportista por mes?"
+    sql: "SELECT transportista, mes, monto, clausula, documento, tope_aplicado FROM {fin}.gold.penalidades_mensuales ORDER BY mes DESC, monto DESC"

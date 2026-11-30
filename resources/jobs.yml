@@ -22,6 +22,7 @@ resources:
             python_file: ../src/jobs/ia_documentos.py
             parameters: [--paso, facturas, --cat-operaciones, "${var.cat_operaciones}", --cat-finanzas, "${var.cat_finanzas}", --cat-comercial, "${var.cat_comercial}", --seeds, "${workspace.file_path}/dbt/seeds"]
         - task_key: contratos
+          depends_on: [{ task_key: facturas }]   # misma tabla de documentos parseados: MERGE en serie
           environment_key: default
           spark_python_task:
             python_file: ../src/jobs/ia_documentos.py
@@ -37,8 +38,6 @@ resources:
     rutas_dbt:
       name: rutas_dbt
       max_concurrent_runs: 1
-      parameters:
-        - { name: dbt_target, default: databricks }
       environments:
         - environment_key: dbt
           spec:
@@ -49,13 +48,13 @@ resources:
           environment_key: dbt
           dbt_task:
             project_directory: ../dbt
-            profiles_directory: .
+            # sin profiles_directory: Databricks genera el perfil con la identidad del job (sin tokens)
             warehouse_id: ${var.warehouse_id}
             catalog: ${var.cat_operaciones}
             schema: gold
             commands:
-              - "dbt build --target {{job.parameters.dbt_target}} --vars '{cat_operaciones: ${var.cat_operaciones}, cat_finanzas: ${var.cat_finanzas}, cat_comercial: ${var.cat_comercial}}'"
-              - "dbt docs generate --target {{job.parameters.dbt_target}} --vars '{cat_operaciones: ${var.cat_operaciones}, cat_finanzas: ${var.cat_finanzas}, cat_comercial: ${var.cat_comercial}}'"
+              - "dbt build --vars '{cat_operaciones: ${var.cat_operaciones}, cat_finanzas: ${var.cat_finanzas}, cat_comercial: ${var.cat_comercial}}'"
+              - "dbt docs generate --vars '{cat_operaciones: ${var.cat_operaciones}, cat_finanzas: ${var.cat_finanzas}, cat_comercial: ${var.cat_comercial}}'"
 
     rutas_calidad:
       name: rutas_calidad

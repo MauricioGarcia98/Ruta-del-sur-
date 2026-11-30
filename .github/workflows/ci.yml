@@ -37,7 +37,7 @@ jobs:
         working-directory: dbt
         run: ../.venv/bin/dbt build --target ci --profiles-dir .
       - name: Gold contra la verdad del simulador (penalidades < 2 %, sobrefacturación ≥ 95 %, conciliación)
-        run: .venv/bin/python scripts/verificar_contra_verdad.py
+        run: .venv/bin/python scripts/verificar_contra_verdad.py --detalle
 
   airflow:
     runs-on: ubuntu-latest

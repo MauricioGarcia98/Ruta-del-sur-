@@ -115,13 +115,15 @@ def facturas(spark, a) -> None:
       COMMENT 'Cabecera de cada factura (ai_extract), una por CUIT + número: la copia con mejor confianza gana (incidente 3)'
       AS WITH x AS (
         SELECT e.path, d.confianza AS confianza_extraccion, {r}:cuit_emisor::STRING AS cuit, {r}:numero::STRING AS numero,
-               to_date({r}:fecha_emision::STRING, 'dd/MM/yyyy') AS emision,
-               concat(substr({r}:periodo::STRING, 4, 4), '-', substr({r}:periodo::STRING, 1, 2)) AS mes_servicio,
+               coalesce(try_to_date({r}:fecha_emision::STRING, 'dd/MM/yyyy'), try_to_date({r}:fecha_emision::STRING, 'yyyy-MM-dd'))
+                 AS emision,
+               concat(regexp_extract({r}:periodo::STRING, '(20[0-9]{{2}})', 1), '-',
+                      lpad(regexp_extract({r}:periodo::STRING, '^\\s*([0-9]{{1,2}})', 1), 2, '0')) AS mes_servicio,
                {MONTO.format(x=f"{r}:neto::STRING")} AS neto, {MONTO.format(x=f"{r}:iva::STRING")} AS iva,
                {MONTO.format(x=f"{r}:total::STRING")} AS total,
                aggregate(cast({r}:resumen AS ARRAY<VARIANT>), 0L, (acc, f) -> acc + coalesce(f:cantidad::BIGINT, 0)) AS cantidad_entregas,
-               aggregate(cast({r}:resumen AS ARRAY<VARIANT>), cast(0 AS decimal(18,2)),
-                         (acc, f) -> acc + coalesce({MONTO.format(x='f:subtotal::STRING')}, 0)) AS subtotal_entregas,
+               cast(aggregate(cast({r}:resumen AS ARRAY<VARIANT>), 0D,
+                              (acc, f) -> acc + coalesce(cast({MONTO.format(x='f:subtotal::STRING')} AS DOUBLE), 0D)) AS decimal(18,2)) AS subtotal_entregas,
                e.extraccion:error_message::STRING AS error_extraccion
         FROM {ext} e JOIN {docs} d ON d.path = e.path),
       y AS (SELECT x.*, m.transportista,
@@ -129,13 +131,33 @@ def facturas(spark, a) -> None:
                    row_number() OVER (PARTITION BY x.cuit, x.numero ORDER BY x.confianza_extraccion DESC, x.path) AS rn
             FROM x LEFT JOIN VALUES {cuits} AS m(cuit, transportista) ON m.cuit = x.cuit)
       SELECT concat('F-', transportista, '-', mes_servicio) AS factura_id, * EXCEPT (rn) FROM y WHERE rn = 1""")
+    # Anexo de reentregas PÁGINA POR PÁGINA: en una factura larga, una sola extracción corta la lista (medido: 96 % de
+    # las líneas). Por página la lista es corta y se recupera completa.
+    pag = f"{cf}.silver.facturas_paginas_extraccion"
+    spark.sql(f"CREATE TABLE IF NOT EXISTS {pag} (path STRING, pagina INT, extraccion VARIANT, extraido_en TIMESTAMP)")
+    spark.sql(f"""
+      INSERT INTO {pag}
+      WITH el AS (
+        SELECT d.path, e:bbox[0]:page_id::INT AS pagina, e:content::STRING AS contenido, pos
+        FROM {docs} d LATERAL VIEW posexplode(cast(d.parsed:document:elements AS ARRAY<VARIANT>)) t AS pos, e
+        WHERE d.tipo = 'factura'),
+      pg AS (SELECT path, pagina, concat_ws('\\n', transform(array_sort(collect_list(struct(pos, contenido))), x -> x.contenido)) AS texto
+             FROM el GROUP BY path, pagina)
+      SELECT pg.path, pg.pagina,
+             ai_extract(pg.texto, '{json.dumps({"reentregas": ESQUEMA_FACTURA["reentregas"]}, ensure_ascii=False)}',
+                        map('version', '2.0', 'instructions', '{INSTR_FACTURA} Extraer TODAS las filas del anexo de reentregas de esta página; si no hay, devolver lista vacía.')),
+             current_timestamp()
+      FROM pg LEFT ANTI JOIN {pag} x ON x.path = pg.path AND x.pagina = pg.pagina
+      WHERE pg.texto RLIKE 'RDS[0-9A-F]{{6}}'""")
     spark.sql(f"""
       CREATE OR REPLACE TABLE {cf}.silver.facturas_lineas_extraidas
-      COMMENT 'Anexo de reentregas facturadas (una fila por guía facturada)'
-      AS SELECT f.factura_id, f.transportista, l:guia::STRING AS guia, to_date(l:fecha::STRING, 'dd/MM/yyyy') AS fecha,
+      COMMENT 'Anexo de reentregas facturadas (una fila por guía facturada), extraído página por página'
+      AS SELECT DISTINCT f.factura_id, f.transportista, upper(trim(l:guia::STRING)) AS guia,
+                coalesce(try_to_date(l:fecha::STRING, 'dd/MM/yyyy'), try_to_date(l:fecha::STRING, 'yyyy-MM-dd')) AS fecha,
                 l:zona::STRING AS zona, 'Reentrega' AS concepto, {MONTO.format(x='l:importe::STRING')} AS monto
-      FROM {cf}.silver.facturas_extraidas f JOIN {ext} e ON e.path = f.path
-      LATERAL VIEW explode(cast(e.extraccion:response:reentregas AS ARRAY<VARIANT>)) t AS l""")
+      FROM {cf}.silver.facturas_extraidas f JOIN {pag} p ON p.path = f.path
+      LATERAL VIEW explode(cast(p.extraccion:response:reentregas AS ARRAY<VARIANT>)) t AS l
+      WHERE l:guia::STRING RLIKE '^\\s*RDS'""")
     print(spark.sql(f"SELECT count(*) n, sum(copias_recibidas - 1) duplicadas FROM {cf}.silver.facturas_extraidas").collect())
 
 

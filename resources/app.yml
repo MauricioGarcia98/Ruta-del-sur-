@@ -1,0 +1,34 @@
+resources:
+  # Lakebase: Postgres administrado para las decisiones humanas (transaccional, lo escribe la app)
+  database_instances:
+    rutas_lakebase:
+      name: rutas-lakebase-${bundle.target}
+      capacity: CU_1
+
+  # La base de Lakebase registrada en Unity Catalog: la evaluación del agente lee las decisiones con SQL
+  database_catalogs:
+    rutas_lakebase_uc:
+      name: rds_lakebase_${bundle.target}
+      database_instance_name: ${resources.database_instances.rutas_lakebase.name}
+      database_name: reclamos
+      create_database_if_not_exists: true
+
+  apps:
+    rutas_reclamos:
+      name: rutas-reclamos-${bundle.target}
+      description: Aprobación humana de reclamos de penalidades propuestos por el agente
+      source_code_path: ../app
+      config:
+        command: ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000"]
+        env:
+          - { name: DATABRICKS_WAREHOUSE_ID, value_from: sql-warehouse }
+          - { name: LAKEBASE_INSTANCE, value: "rutas-lakebase-${bundle.target}" }
+          - { name: CAT_FINANZAS, value: "${var.cat_finanzas}" }
+      resources:
+        - name: sql-warehouse
+          sql_warehouse: { id: "${var.warehouse_id}", permission: CAN_USE }
+        - name: lakebase
+          database:
+            instance_name: ${resources.database_instances.rutas_lakebase.name}
+            database_name: reclamos
+            permission: CAN_CONNECT_AND_CREATE
