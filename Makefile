@@ -16,13 +16,13 @@ test:               ## biblioteca, simulador, fuentes, run_sql
 seed:               ## la empresa completa a escala de demo (escenario revelado si existe)
 	$(PY) -m simulador.run seed --escala 0.03 --reset
 
-seed-ci:
-	$(PY) -m simulador.run seed --escala 0.004 --escenario historia --sin-pdfs --reset
+seed-ci:            ## empresa chica (escenario historia) en data/sim_ci: no pisa la demo
+	RUTAS_SALIDA=data/sim_ci $(PY) -m simulador.run seed --escala 0.004 --escenario historia --sin-pdfs --reset
 
 dbt-ci: seed-ci     ## dbt build contra DuckDB + verificación contra la verdad
-	$(PY) scripts/local_silver.py
+	RUTAS_SALIDA=data/sim_ci $(PY) scripts/local_silver.py
 	cd dbt && ../.venv/bin/dbt build --target ci --profiles-dir .
-	$(PY) scripts/verificar_contra_verdad.py --detalle
+	RUTAS_SALIDA=data/sim_ci $(PY) scripts/verificar_contra_verdad.py --detalle
 
 airflow-test:       ## DAGs (requiere .venv-airflow con airflow/requirements.txt)
 	.venv-airflow/bin/pytest -q airflow/tests

@@ -14,6 +14,10 @@ Dedupe **semántico** en `facturas_extraidas`: una fila por CUIT + número de fa
 ## Detección
 `copias_recibidas > 1` en el dashboard de conciliación.
 
+## Resultado en el workspace real
+Se subió la factura `A-0003-00026010` de TN re-escaneada (4,5° de inclinación, otro nombre de archivo). Después del job:
+`copias_recibidas = 2`, se conservó la copia digital (confianza 0,998) y `facturas_extraidas` siguió con **80 facturas únicas**.
+
 ## Evidencia
 ```sql
 SELECT numero, copias_recibidas FROM <cat_fin>.silver.facturas_extraidas WHERE copias_recibidas > 1;

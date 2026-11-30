@@ -20,6 +20,8 @@ jobs:
           ! git grep -nE "(SharedAccessKey=[A-Za-z0-9+/=]{20,}|dapi[0-9a-f]{32}|postgresql://[^:]+:[^@]{12,}@)" -- . ':!*.md'
 
   dbt:
+    env:
+      RUTAS_SALIDA: data/sim_ci
     # dbt build completo contra DuckDB con datos del simulador: modelos, tests y contratos de modelo.
     # En Databricks corre lo mismo contra un esquema efímero por PR (job dbt_pr del bundle).
     runs-on: ubuntu-latest
