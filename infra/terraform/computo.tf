@@ -1,0 +1,187 @@
+# =====================================================================
+# Cómputo fuera de Databricks: APIs simuladas (Container Apps) y Airflow (AKS + Helm chart oficial).
+# =====================================================================
+
+resource "azurerm_container_registry" "main" {
+  name                = "acr${local.short}${local.suffix}"
+  location            = azurerm_resource_group.main.location
+  resource_group_name = azurerm_resource_group.main.name
+  sku                 = "Basic"
+  admin_enabled       = false
+  tags                = local.tags
+}
+
+resource "azurerm_user_assigned_identity" "fuentes" {
+  name                = "id-${local.short}-fuentes"
+  location            = azurerm_resource_group.main.location
+  resource_group_name = azurerm_resource_group.main.name
+}
+
+resource "azurerm_role_assignment" "fuentes_pull" {
+  scope                = azurerm_container_registry.main.id
+  role_definition_name = "AcrPull"
+  principal_id         = azurerm_user_assigned_identity.fuentes.principal_id
+}
+
+resource "azurerm_log_analytics_workspace" "main" {
+  name                = "log-${local.short}"
+  location            = azurerm_resource_group.main.location
+  resource_group_name = azurerm_resource_group.main.name
+  sku                 = "PerGB2018"
+  retention_in_days   = 30
+}
+
+resource "azurerm_container_app_environment" "main" {
+  name                       = "cae-${local.short}"
+  location                   = azurerm_resource_group.main.location
+  resource_group_name        = azurerm_resource_group.main.name
+  log_analytics_workspace_id = azurerm_log_analytics_workspace.main.id
+  tags                       = local.tags
+}
+
+resource "azurerm_container_app" "fuentes" {
+  count                        = var.fuentes_image == "" ? 0 : 1
+  name                         = "ca-${local.short}-fuentes"
+  container_app_environment_id = azurerm_container_app_environment.main.id
+  resource_group_name          = azurerm_resource_group.main.name
+  revision_mode                = "Single"
+  tags                         = local.tags
+  depends_on                   = [azurerm_role_assignment.fuentes_pull]
+
+  identity {
+    type         = "UserAssigned"
+    identity_ids = [azurerm_user_assigned_identity.fuentes.id]
+  }
+  registry {
+    server   = azurerm_container_registry.main.login_server
+    identity = azurerm_user_assigned_identity.fuentes.id
+  }
+  ingress {
+    external_enabled = true
+    target_port      = 8000
+    traffic_weight {
+      latest_revision = true
+      percentage      = 100
+    }
+  }
+  secret {
+    name  = "admin-token"
+    value = random_password.p["admin-token"].result
+  }
+  secret {
+    name  = "oauth-clients"
+    value = jsonencode({ "rutas-ingesta" = random_password.p["la-client-secret"].result })
+  }
+  secret {
+    name  = "api-keys"
+    value = jsonencode({ RS = random_password.p["rs-api-key"].result, MY = random_password.p["my-api-key"].result })
+  }
+  template {
+    min_replicas = 1
+    max_replicas = 1
+    container {
+      name   = "fuentes"
+      image  = var.fuentes_image
+      cpu    = 0.5
+      memory = "1Gi"
+      env {
+        name        = "ADMIN_TOKEN"
+        secret_name = "admin-token"
+      }
+      env {
+        name        = "OAUTH_CLIENTS"
+        secret_name = "oauth-clients"
+      }
+      env {
+        name        = "CARRIER_API_KEYS"
+        secret_name = "api-keys"
+      }
+    }
+  }
+}
+
+locals {
+  fuentes_url = var.fuentes_image == "" ? "" : "https://${azurerm_container_app.fuentes[0].ingress[0].fqdn}"
+}
+
+# ---------------------------------------------------------------- AKS para Airflow
+resource "azurerm_kubernetes_cluster" "airflow" {
+  count                     = var.airflow_en_aks ? 1 : 0
+  name                      = "aks-${local.short}"
+  location                  = azurerm_resource_group.main.location
+  resource_group_name       = azurerm_resource_group.main.name
+  dns_prefix                = "aks-${local.short}"
+  oidc_issuer_enabled       = true # identidad de carga de trabajo: los pods de Airflow leen Key Vault sin claves
+  workload_identity_enabled = true
+  sku_tier                  = "Free"
+  tags                      = local.tags
+
+  default_node_pool {
+    name       = "sistema"
+    vm_size    = "Standard_D4s_v3" # 1 nodo: scheduler, api-server, triggerer, worker y Postgres de metadatos
+    node_count = 1
+  }
+  identity {
+    type = "SystemAssigned"
+  }
+}
+
+resource "azurerm_role_assignment" "aks_pull" {
+  count                            = var.airflow_en_aks ? 1 : 0
+  scope                            = azurerm_container_registry.main.id
+  role_definition_name             = "AcrPull"
+  principal_id                     = azurerm_kubernetes_cluster.airflow[0].kubelet_identity[0].object_id
+  skip_service_principal_aad_check = true
+}
+
+resource "azurerm_user_assigned_identity" "airflow" {
+  name                = "id-${local.short}-airflow"
+  location            = azurerm_resource_group.main.location
+  resource_group_name = azurerm_resource_group.main.name
+}
+
+resource "azurerm_role_assignment" "airflow_kv" {
+  scope                = azurerm_key_vault.main.id
+  role_definition_name = "Key Vault Secrets User" # solo lectura
+  principal_id         = azurerm_user_assigned_identity.airflow.principal_id
+}
+
+resource "azurerm_federated_identity_credential" "airflow" {
+  for_each            = var.airflow_en_aks ? toset(["airflow-worker", "airflow-scheduler", "airflow-triggerer", "airflow-api-server", "airflow-dag-processor"]) : toset([])
+  name                = each.key
+  resource_group_name = azurerm_resource_group.main.name
+  parent_id           = azurerm_user_assigned_identity.airflow.id
+  audience            = ["api://AzureADTokenExchange"]
+  issuer              = azurerm_kubernetes_cluster.airflow[0].oidc_issuer_url
+  subject             = "system:serviceaccount:airflow:${each.key}"
+}
+
+provider "helm" {
+  kubernetes {
+    host                   = try(azurerm_kubernetes_cluster.airflow[0].kube_config[0].host, "")
+    client_certificate     = try(base64decode(azurerm_kubernetes_cluster.airflow[0].kube_config[0].client_certificate), "")
+    client_key             = try(base64decode(azurerm_kubernetes_cluster.airflow[0].kube_config[0].client_key), "")
+    cluster_ca_certificate = try(base64decode(azurerm_kubernetes_cluster.airflow[0].kube_config[0].cluster_ca_certificate), "")
+  }
+}
+
+resource "helm_release" "airflow" {
+  count            = var.airflow_en_aks && var.airflow_image != "" ? 1 : 0
+  name             = "airflow"
+  repository       = "https://airflow.apache.org"
+  chart            = "airflow"
+  version          = "1.18.0"
+  namespace        = "airflow"
+  create_namespace = true
+  timeout          = 1200
+  values = [templatefile("${path.module}/../../airflow/helm/values.yaml.tftpl", {
+    image_repo   = split(":", var.airflow_image)[0]
+    image_tag    = split(":", var.airflow_image)[1]
+    client_id    = azurerm_user_assigned_identity.airflow.client_id
+    tenant_id    = data.azurerm_client_config.current.tenant_id
+    key_vault    = azurerm_key_vault.main.vault_uri
+    databricks   = "https://${azurerm_databricks_workspace.main.workspace_url}"
+    warehouse_id = databricks_sql_endpoint.main.id
+  })]
+  depends_on = [azurerm_role_assignment.aks_pull, azurerm_federated_identity_credential.airflow]
+}

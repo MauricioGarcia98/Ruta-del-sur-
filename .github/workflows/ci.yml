@@ -1,0 +1,72 @@
+name: ci
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv venv -p 3.12 && uv pip install -e '.[dev,simulador,fuentes]'
+      - name: Lint
+        run: .venv/bin/ruff check .
+      - name: Tests (biblioteca, simulador, fuentes, agentes, app)
+        run: .venv/bin/pytest -q
+      - name: Sin secretos en el repo
+        run: |
+          ! git grep -nE "(SharedAccessKey=[A-Za-z0-9+/=]{20,}|dapi[0-9a-f]{32}|postgresql://[^:]+:[^@]{12,}@)" -- . ':!*.md'
+
+  dbt:
+    # dbt build completo contra DuckDB con datos del simulador: modelos, tests y contratos de modelo.
+    # En Databricks corre lo mismo contra un esquema efímero por PR (job dbt_pr del bundle).
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv venv -p 3.12 && uv pip install -e '.[dev,simulador]'
+      - name: Empresa simulada chica + silver local (DuckDB)
+        run: |
+          .venv/bin/python -m simulador.run seed --escala 0.004 --escenario historia --sin-pdfs --reset
+          .venv/bin/python scripts/local_silver.py
+      - name: dbt build (DuckDB)
+        working-directory: dbt
+        run: ../.venv/bin/dbt build --target ci --profiles-dir .
+
+  airflow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Airflow 3.1 con constraints oficiales
+        run: |
+          uv venv -p 3.12 .venv-airflow
+          uv pip install --python .venv-airflow/bin/python -r airflow/requirements.txt \
+            --constraint https://raw.githubusercontent.com/apache/airflow/constraints-3.1.3/constraints-3.12.txt
+          uv pip install --python .venv-airflow/bin/python pytest
+      - name: DAGs cargan sin errores + tests de tareas
+        run: .venv-airflow/bin/pytest -q airflow/tests
+
+  terraform:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with: { terraform_version: "1.9.8" }
+      - working-directory: infra/terraform
+        run: terraform fmt -check -recursive && terraform init -backend=false -input=false && terraform validate
+
+  bundle-validate:
+    runs-on: ubuntu-latest
+    if: ${{ vars.DATABRICKS_HOST != '' }}
+    env:
+      DATABRICKS_HOST: ${{ vars.DATABRICKS_HOST }}
+      DATABRICKS_CLIENT_ID: ${{ secrets.DATABRICKS_CLIENT_ID }}
+      DATABRICKS_CLIENT_SECRET: ${{ secrets.DATABRICKS_CLIENT_SECRET }}
+      BUNDLE_VAR_warehouse_id: ${{ vars.DATABRICKS_WAREHOUSE_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: databricks/setup-cli@main
+      - run: databricks bundle validate -t dev && databricks bundle validate -t prod

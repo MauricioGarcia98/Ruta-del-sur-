@@ -1,0 +1,143 @@
+name: plataforma
+# Levanta o borra TODA la plataforma de Rutas del Sur con un botón (Actions → plataforma → Run workflow) o con GitOps
+# (cambiar infra/estado.yml y hacer push).
+#   up         seed determinístico → Terraform (Azure + Unity Catalog + AKS/Airflow) → carga de fuentes (Postgres, SQL Server,
+#              SFTP, documentos, Event Hubs) → Lakeflow Connect → bundle → Airflow orquesta todo → Genie, agentes,
+#              evaluación → capturas reales → commit de evidencias
+#   capturas   vuelve a sacar capturas
+#   down       borra todo (Azure en cero)
+# Sin contraseñas: Azure por OIDC (infra/azure/bootstrap_github_oidc.sh); Databricks con la misma identidad.
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        type: choice
+        options: [up, capturas, diagnostico, down]
+        default: up
+  push:
+    paths: [infra/estado.yml]
+
+permissions:
+  id-token: write
+  contents: write
+
+concurrency: plataforma
+
+jobs:
+  plataforma:
+    runs-on: ubuntu-latest
+    environment: azure
+    timeout-minutes: 300
+    env:
+      AZURE_CLIENT_ID: ${{ vars.AZURE_CLIENT_ID }}
+      AZURE_TENANT_ID: ${{ vars.AZURE_TENANT_ID }}
+      AZURE_SUBSCRIPTION_ID: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      AZURE_DOMAIN: ${{ vars.AZURE_DOMAIN }}
+      BUDGET_EMAIL: ${{ vars.BUDGET_EMAIL }}
+      NOTIFICATION_EMAIL: ${{ vars.BUDGET_EMAIL }}
+      DATABRICKS_AUTH_TYPE: azure-cli
+      RUTAS_ESCALA: "0.03"
+      SIM_HASTA: "2026-11-28"
+      PYTHONPATH: src:.
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Qué hacer
+        id: q
+        run: |
+          A="${{ github.event.inputs.accion }}"
+          [ -z "$A" ] && A=$(sed -n 's/^accion: *//p' infra/estado.yml | tr -d '"[:space:]')
+          for v in AZURE_CLIENT_ID AZURE_TENANT_ID AZURE_SUBSCRIPTION_ID; do
+            if [ -z "${!v}" ]; then echo "::warning::Falta la variable $v (ver docs/plataforma.md)"; A=none; fi
+          done
+          echo "accion=$A" >> "$GITHUB_OUTPUT"; echo "Acción: $A"
+
+      - uses: astral-sh/setup-uv@v5
+        if: steps.q.outputs.accion != 'none'
+      - uses: actions/setup-node@v4
+        if: steps.q.outputs.accion != 'none'
+        with: { node-version: "20" }
+      - uses: databricks/setup-cli@main
+        if: steps.q.outputs.accion != 'none'
+      - uses: hashicorp/setup-terraform@v3
+        if: steps.q.outputs.accion != 'none'
+        with: { terraform_version: "1.9.8", terraform_wrapper: false }
+      - name: Dependencias
+        if: steps.q.outputs.accion != 'none'
+        run: |
+          uv venv -p 3.12 && uv pip install -e '.[simulador,sinks,agentes]' azure-identity
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+          npm install --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
+      - uses: azure/login@v2
+        if: steps.q.outputs.accion != 'none'
+        with:
+          client-id: ${{ env.AZURE_CLIENT_ID }}
+          tenant-id: ${{ env.AZURE_TENANT_ID }}
+          subscription-id: ${{ env.AZURE_SUBSCRIPTION_ID }}
+
+      # ------------------------------------------------------------------ UP
+      - name: "1. La empresa: 11 meses de operación (escenario revelado si existe, determinístico)"
+        if: steps.q.outputs.accion == 'up'
+        run: python -m simulador.run seed --escenario auto --reset
+
+      - name: "2. Azure + Unity Catalog con Terraform"
+        if: contains(fromJSON('["up","capturas","diagnostico"]'), steps.q.outputs.accion)
+        run: |
+          [ -d data/sim ] || python -m simulador.run seed --escenario auto --sin-pdfs
+          bash infra/terraform/tf.sh apply
+
+      - name: "3. Cargar las fuentes: OMS (Postgres), WMS (SQL Server), SFTP, documentos, GPS (Event Hubs)"
+        if: steps.q.outputs.accion == 'up'
+        run: |
+          export OMS_PG_DSN=$(az keyvault secret show --vault-name $KEY_VAULT -n oms-pg-dsn --query value -o tsv); echo "::add-mask::$OMS_PG_DSN"
+          export WMS_SQL_PASSWORD=$(az keyvault secret show --vault-name $KEY_VAULT -n wms-sql-password --query value -o tsv); echo "::add-mask::$WMS_SQL_PASSWORD"
+          export WMS_SQL_USER=rdsadmin EVENTHUB_SEND_CONNECTION_STRING=$(az keyvault secret show --vault-name $KEY_VAULT -n eventhub-gps-send --query value -o tsv)
+          python -m simulador.sinks.postgres carga
+          python -m simulador.sinks.sqlserver carga
+          python -m simulador.sinks.storage todo
+          python -m simulador.sinks.eventhubs --dias 2
+
+      - name: "4. Databricks: Lakeflow Connect (CDC de OMS y WMS), system tables, usuario de capturas"
+        if: contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion)
+        run: python scripts/plataforma/databricks_setup.py setup
+
+      - name: "5. Bundle: pipelines Lakeflow, jobs (dbt, IA de documentos), Metric Views, dashboard, app, Lakebase"
+        if: steps.q.outputs.accion == 'up'
+        run: databricks bundle deploy -t dev --var warehouse_id=$DATABRICKS_WAREHOUSE_ID --var eventhubs_namespace=$EVENTHUBS_NAMESPACE
+
+      - name: "6. Airflow orquesta: portales (SFTP/API/mail) → landing → pipeline → dbt → IA de documentos"
+        if: steps.q.outputs.accion == 'up'
+        run: python scripts/plataforma/airflow_api.py backfill --esperar
+
+      - name: "7. Genie, Knowledge Assistant, Supervisor: desplegar y evaluar (MLflow)"
+        if: contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion)
+        run: |
+          python agentes/desplegar.py --target dev
+          python agentes/evaluacion/evaluar.py --target dev || echo "::warning::la evaluación de agentes no pasó todos los umbrales"
+          python scripts/genie_eval.py --target dev || echo "::warning::evaluación de Genie con errores"
+          python agentes/reclamos/proponer.py --target dev --mes ultimo
+
+      - name: "8. Capturas reales (Azure, Airflow, Databricks, app)"
+        if: contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion)
+        run: python scripts/plataforma/capturas.py
+
+      - name: Diagnóstico
+        if: (failure() && steps.q.outputs.accion == 'up') || steps.q.outputs.accion == 'diagnostico'
+        run: python scripts/plataforma/diagnostico.py || true
+
+      - name: Guardar evidencias en el repo
+        if: always() && contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion)
+        run: |
+          git config user.name "rutas-del-sur-bot"; git config user.email "actions@users.noreply.github.com"
+          git add docs/capturas docs/evaluacion 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Capturas y evaluaciones desde Azure (${{ github.run_id }})"
+          for i in 1 2 3; do git pull --rebase origin "${{ github.ref_name }}" && git push origin "HEAD:${{ github.ref_name }}" && break; sleep 5; done
+
+      # ------------------------------------------------------------------ DOWN
+      - name: "Down: Databricks (Lakeflow Connect, usuario de capturas, apps, Lakebase)"
+        if: steps.q.outputs.accion == 'down'
+        run: python scripts/plataforma/databricks_setup.py teardown || true
+      - name: "Down: terraform destroy y storage del estado"
+        if: steps.q.outputs.accion == 'down'
+        run: bash infra/terraform/tf.sh destroy

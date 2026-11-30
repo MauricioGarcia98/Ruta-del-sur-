@@ -1,0 +1,59 @@
+# Valores del Helm chart oficial de Apache Airflow (1.18) para Rutas del Sur. Plantilla de Terraform (computo.tf).
+# Un solo nodo chico: LocalExecutor (sin Celery/Redis), Postgres de metadatos del chart, DAGs dentro de la imagen.
+executor: LocalExecutor
+airflowVersion: "3.1.3"
+defaultAirflowRepository: ${image_repo}
+defaultAirflowTag: "${image_tag}"
+images:
+  airflow:
+    repository: ${image_repo}
+    tag: "${image_tag}"
+    pullPolicy: IfNotPresent
+
+# Identidad de carga de trabajo: los pods se autentican en Entra ID como la identidad "id-...-airflow"
+# (lee Key Vault y entra a Databricks como service principal). Ninguna clave en el cluster.
+labels:
+  azure.workload.identity/use: "true"
+serviceAccount:
+  annotations:
+    azure.workload.identity/client-id: ${client_id}
+    azure.workload.identity/tenant-id: ${tenant_id}
+
+env:
+  - name: AIRFLOW__SECRETS__BACKEND
+    value: airflow.providers.microsoft.azure.secrets.key_vault.AzureKeyVaultBackend
+  - name: AIRFLOW__SECRETS__BACKEND_KWARGS
+    value: '{"connections_prefix": "airflow-connections", "variables_prefix": "airflow-variables", "vault_url": "${key_vault}", "sep": "-"}'
+  - name: AIRFLOW_CONN_DATABRICKS_DEFAULT
+    value: '{"conn_type": "databricks", "host": "${databricks}", "extra": {"use_default_azure_credential": true, "http_path": "/sql/1.0/warehouses/${warehouse_id}"}}'
+  - name: RUTAS_WAREHOUSE_ID
+    value: "${warehouse_id}"
+  - name: AIRFLOW__CORE__LOAD_EXAMPLES
+    value: "False"
+
+createUserJob:
+  useHelmHooks: false
+  applyCustomEnv: false
+migrateDatabaseJob:
+  useHelmHooks: false
+  applyCustomEnv: false
+
+webserver:
+  defaultUser:
+    enabled: true
+    username: admin
+    role: Admin
+apiServer:
+  service:
+    type: LoadBalancer   # UI pública durante la demo (capturas); se borra con `down`
+
+triggerer:
+  persistence:
+    enabled: false
+dagProcessor:
+  enabled: true
+logs:
+  persistence:
+    enabled: false
+postgresql:
+  enabled: true

@@ -1,0 +1,6 @@
+# Estado deseado de la plataforma (GitOps). Cambiar este valor y hacer push dispara .github/workflows/plataforma.yml.
+#   up           levantar todo (Azure + Databricks + Airflow), cargar la empresa, correr todo y sacar capturas
+#   capturas     solo volver a sacar capturas (con la plataforma levantada)
+#   diagnostico  imprimir los errores reales de pipelines, jobs y DAGs
+#   down         borrar todo (Azure queda en cero)
+accion: down

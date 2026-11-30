@@ -1,0 +1,39 @@
+name: deploy
+# dev: automático al mergear a main. prod: manual con aprobación (environment "prod" con reviewers) y con la
+# evaluación de agentes y de Genie como compuerta: si el agente de reclamos empeora, no se despliega.
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["docs/**", "*.md"]
+  workflow_dispatch:
+    inputs:
+      target:
+        type: choice
+        options: [dev, prod]
+        default: prod
+
+concurrency: deploy-${{ github.event.inputs.target || 'dev' }}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: ${{ github.event.inputs.target || 'dev' }}
+    env:
+      TARGET: ${{ github.event.inputs.target || 'dev' }}
+      DATABRICKS_HOST: ${{ vars.DATABRICKS_HOST }}
+      DATABRICKS_CLIENT_ID: ${{ secrets.DATABRICKS_CLIENT_ID }}
+      DATABRICKS_CLIENT_SECRET: ${{ secrets.DATABRICKS_CLIENT_SECRET }}
+      BUNDLE_VAR_warehouse_id: ${{ vars.DATABRICKS_WAREHOUSE_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - uses: databricks/setup-cli@main
+      - run: uv venv -p 3.12 && uv pip install -e '.[agentes]'
+      - run: databricks bundle validate -t $TARGET && databricks bundle deploy -t $TARGET
+      - name: Genie, Knowledge Assistant y Supervisor como código
+        run: .venv/bin/python agentes/desplegar.py --target $TARGET
+      - name: Compuerta de calidad (prod)
+        if: env.TARGET == 'prod'
+        run: |
+          .venv/bin/python agentes/evaluacion/evaluar.py --target $TARGET --compuerta
+          .venv/bin/python scripts/genie_eval.py --target $TARGET --compuerta

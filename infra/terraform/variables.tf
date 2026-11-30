@@ -1,0 +1,55 @@
+variable "prefix" {
+  description = "Prefijo de todos los recursos"
+  type        = string
+  default     = "rutasdelsur"
+}
+
+variable "location" {
+  description = "Región de Azure (tiene que tener Databricks serverless, Agent Bricks y Lakebase)"
+  type        = string
+  default     = "eastus2"
+}
+
+variable "fuentes_image" {
+  description = "Imagen de las APIs simuladas (la construye tf.sh en la 2.ª pasada). Vacío = no crear la Container App"
+  type        = string
+  default     = ""
+}
+
+variable "airflow_image" {
+  description = "Imagen de Airflow con DAGs y proyecto dbt. Vacío = no instalar Airflow en AKS"
+  type        = string
+  default     = ""
+}
+
+variable "airflow_en_aks" {
+  description = "false = Airflow solo en docker-compose (desarrollo); true = AKS durante el up"
+  type        = bool
+  default     = true
+}
+
+variable "databricks_sku" {
+  type    = string
+  default = "premium" # Unity Catalog, ABAC, serverless y Agent Bricks requieren premium
+}
+
+variable "budget_email" {
+  type    = string
+  default = ""
+}
+
+variable "budget_usd" {
+  type    = number
+  default = 60
+}
+
+variable "entorno" {
+  description = "dev / prod (sufijo de los catálogos de Unity Catalog)"
+  type        = string
+  default     = "dev"
+}
+
+variable "notification_email" {
+  type    = string
+  default = ""
+}
