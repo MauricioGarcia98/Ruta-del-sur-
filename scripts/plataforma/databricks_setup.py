@@ -12,10 +12,15 @@ se crean acá y no en el bundle, que no debe tener secretos.
 
 from __future__ import annotations
 
+import json
 import os
+import secrets
+import string
 import subprocess
 import sys
 import time
+import urllib.error
+import urllib.request
 
 from databricks.sdk import WorkspaceClient
 
@@ -125,10 +130,77 @@ def system_tables(w: WorkspaceClient) -> None:
             print(f"system.{s}: {str(e)[:80]}")
 
 
+CAP_NICK = "capturas-rutas"
+
+
+def gh_env(clave: str, valor: str, secreto: bool = False) -> None:
+    if secreto and os.getenv("GITHUB_ACTIONS"):
+        print(f"::add-mask::{valor}")
+    if os.getenv("GITHUB_ENV"):
+        with open(os.environ["GITHUB_ENV"], "a") as f:
+            f.write(f"{clave}={valor}\n")
+
+
+def graph(method: str, path: str, body: dict | None = None) -> dict:
+    token = subprocess.check_output(["az", "account", "get-access-token", "--resource-type", "ms-graph", "--query", "accessToken",
+                                     "-o", "tsv"], text=True).strip()
+    req = urllib.request.Request(f"https://graph.microsoft.com/v1.0{path}", method=method,
+                                 data=json.dumps(body).encode() if body is not None else None,
+                                 headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        raw = r.read()
+        return json.loads(raw) if raw else {}
+
+
+def demo_user(w: WorkspaceClient) -> str:
+    """Usuario temporal de Entra ID para las capturas de la interfaz web (la UI pide login; el service principal no puede).
+    La clave nunca sale del job: va a Key Vault y a una variable enmascarada. `teardown` lo borra. (Mismo esquema que
+    AndesCrédito, que ya resolvió el segundo factor con TOTP en scripts/render/databricks_ui.js.)"""
+    upn = f"{CAP_NICK}@{os.environ['AZURE_DOMAIN']}"
+    kv = os.environ.get("KEY_VAULT")
+    password = "Aa1!" + "".join(secrets.choice(string.ascii_letters + string.digits) for _ in range(28))
+    try:
+        guardada = kv and subprocess.run(["az", "keyvault", "secret", "show", "--vault-name", kv, "-n", "capturas-pass", "--query",
+                                          "value", "-o", "tsv"], capture_output=True, text=True).stdout.strip()
+        u = graph("GET", f"/users/{upn}")
+        if guardada:
+            password = guardada
+        else:
+            graph("DELETE", f"/users/{u['id']}")
+            time.sleep(10)
+            raise urllib.error.HTTPError(upn, 404, "recrear", None, None)
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            raise
+        graph("POST", "/users", {"accountEnabled": True, "displayName": "Capturas Rutas del Sur (temporal)", "mailNickname": CAP_NICK,
+                                 "userPrincipalName": upn, "usageLocation": "AR",
+                                 "passwordProfile": {"forceChangePasswordNextSignIn": False, "password": password}})
+        if kv:
+            for n, v in [("capturas-pass", password), ("capturas-totp", "none")]:
+                subprocess.run(["az", "keyvault", "secret", "set", "--vault-name", kv, "-n", n, "--value", v, "-o", "none"], check=True)
+    from databricks.sdk.service import iam
+    users = list(w.users.list(filter=f'userName eq "{upn}"'))
+    uid = users[0].id if users else w.users.create(user_name=upn, display_name="Capturas Rutas del Sur").id
+    admins = next(iter(w.groups.list(filter='displayName eq "admins"')))
+    w.groups.patch(admins.id, operations=[iam.Patch(op=iam.PatchOp.ADD, path="members", value=[{"value": uid}])],
+                   schemas=[iam.PatchSchema.URN_IETF_PARAMS_SCIM_API_MESSAGES_2_0_PATCH_OP])
+    for cat in ESQUEMAS:
+        sql(w, f"GRANT USE CATALOG, USE SCHEMA, SELECT, EXECUTE, READ VOLUME ON CATALOG {cat} TO `{upn}`")
+    gh_env("CAP_USER", upn)
+    gh_env("CAP_PASS", password, secreto=True)
+    totp = kv and subprocess.run(["az", "keyvault", "secret", "show", "--vault-name", kv, "-n", "capturas-totp", "--query", "value",
+                                  "-o", "tsv"], capture_output=True, text=True).stdout.strip()
+    if totp and totp != "none":
+        gh_env("CAP_TOTP", totp, secreto=True)
+    return upn
+
+
 def setup(w: WorkspaceClient) -> None:
     conexiones(w)
     lakeflow_connect(w)
     system_tables(w)
+    if os.getenv("AZURE_DOMAIN"):
+        print(f"usuario de capturas: {demo_user(w)}")
 
 
 def permisos_app(w: WorkspaceClient) -> None:
@@ -152,6 +224,12 @@ def teardown(w: WorkspaceClient) -> None:
     for app in w.apps.list():
         if app.name.startswith("rutas-"):
             w.apps.delete(app.name)
+    if os.getenv("AZURE_DOMAIN"):
+        try:
+            graph("DELETE", f"/users/{CAP_NICK}@{os.environ['AZURE_DOMAIN']}")
+            print("usuario de capturas borrado")
+        except urllib.error.HTTPError:
+            pass
 
 
 if __name__ == "__main__":

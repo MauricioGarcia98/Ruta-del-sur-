@@ -1,0 +1,26 @@
+[
+ {
+  "pregunta": "¿Cuál fue el porcentaje de entregas tarde en octubre de 2026?",
+  "esperado": 6.42,
+  "ok": true,
+  "respuesta": "## Porcentaje de entregas tarde en octubre de 2026\n\nEl **6.42%** de las entregas llegaron tarde en octubre de 2026, sobre un total de 15,087 entregas.\\[[1](https://dbc-862efc79-9e80.cloud.databricks.com/genie/rooms/01f1ecd332b11a55837860be99271ac7/chats/01f1ecd93183199e8bcef66db2778e82?o=7474656081421554&gra_focus=pub_toolu_bdrk_017Vb14GJ1TuTwZbzkr93d7R)\\]**Porcentaje de entregas tarde en octubre 2026**\n\n| Mes | porcentaje_tarde | entregas |\n| --- | --- | --- |\n| 2026-10 | 0.0642274806124478 | 15087 |Esta métrica refleja las entregas que no cumplieron con la promesa comercial al cliente."
+ },
+ {
+  "pregunta": "¿Cuál fue el costo por entrega en octubre de 2026?",
+  "esperado": 7096.0,
+  "ok": true,
+  "respuesta": "## Costo por entrega en octubre de 2026\n\nEl **costo por entrega en octubre de 2026 fue de $7,096.49** \\[[1](https://dbc-862efc79-9e80.cloud.databricks.com/genie/rooms/01f1ecd332b11a55837860be99271ac7/chats/01f1ecd938fa14399f040b2d3254bede?o=7474656081421554&gra_focus=pub_toolu_bdrk_015jtVk41Zppkw9Y4rJZZvD5)\\]\n\nEste costo se calculó sobre un total de 15,087 entregas, con un monto facturado neto de $107,064,760.30.**Costo por entrega en octubre 2026**\n\n| Mes | costo_por_entrega | entregas | facturado_neto |\n| --- | --- | --- | --- |\n| 2026-10 | 7096.491038642540 | 15087 | 107064760.30 |"
+ },
+ {
+  "pregunta": "¿Cuántas entregas hubo en septiembre de 2026?",
+  "esperado": 14693.0,
+  "ok": true,
+  "respuesta": "## Entregas en septiembre de 2026\n\nEn septiembre de 2026 hubo **14,693 entregas** \\[[1](https://dbc-862efc79-9e80.cloud.databricks.com/genie/rooms/01f1ecd332b11a55837860be99271ac7/chats/01f1ecd9402811a5b4e791e24ebd8c7a?o=7474656081421554&gra_focus=pub_toolu_bdrk_01Aumo6qfTgo2pHfHX2wyYWW)\\].**Entregas en septiembre 2026**\n\n| entregas |\n| --- |\n| 14693 |"
+ },
+ {
+  "pregunta": "¿Cuánto corresponde reclamarle en total a Rápido Sur por penalidades de octubre de 2026?",
+  "esperado": 685465.0,
+  "ok": true,
+  "respuesta": "# Penalidad a Rápido Sur - Octubre 2026\n\nCorresponde reclamar **$685.464,93** a Rápido Sur por penalidades de octubre de 2026.\\[[1](https://dbc-862efc79-9e80.cloud.databricks.com/genie/rooms/01f1ecd332b11a55837860be99271ac7/chats/01f1ecd946e21e5bbe1b47f0c7f33e5d?o=7474656081421554&gra_focus=pub_toolu_bdrk_018JjyXDDoqr7xHKMx6KC78Y)\\]\n\n## Detalle de la penalidad\n\n- **Tipo de penalidad**: Monto fijo (cláusula 10.3 del Contrato RS-2024-077)\n- **Cumplimiento**: 86,54% (308 entregas tarde de 2,289 totales)\n- **Monto bruto calculado**: $685.464,93\n- **Tope contractual**: $1.678.070,73 (cláusula 10.6)"
+ }
+]
