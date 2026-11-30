@@ -1,0 +1,97 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Genie Agent — Rutas del Sur, costo y cumplimiento</title><style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#1c2230;--mute:#5d6676;--line:#e2e5ea;--ok:#1a7f4e;--bad:#b4231a;--acc:#2f5bd3;--warn:#a15c00}
+body{margin:0;font:14px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+.top{display:flex;align-items:center;gap:10px;padding:10px 18px;background:#1b3139;color:#fff}
+.top b{font-weight:600}.top .crumb{opacity:.75;font-size:13px}
+.wrap{padding:18px 22px;max-width:1380px}
+h1{font-size:19px;margin:0 0 4px}.sub{color:var(--mute);margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:14px}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#f1f3f6;font-weight:600;color:#3a4252}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}.warn{color:var(--warn);font-weight:600}
+.pill{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;border:1px solid var(--line)}
+.kpis{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}.kpi{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;min-width:150px}
+.kpi b{display:block;font-size:22px}.kpi span{color:var(--mute);font-size:12px}
+pre{background:#0f1720;color:#e6edf3;padding:12px;border-radius:6px;overflow:auto;font-size:12px;white-space:pre-wrap}
+.pie{color:var(--mute);font-size:11px;margin-top:8px}.bar{height:12px;background:var(--acc);border-radius:3px}
+</style></head>
+<body><div class="top"><b>Databricks</b><span class="crumb">Genie › Rutas del Sur — Costo y cumplimiento</span></div><div class="wrap">
+<h1>Genie Agent — Rutas del Sur, costo y cumplimiento</h1><p class="sub">Sobre las Metric Views mv_sla y mv_costo (mismas definiciones que el dashboard). Respuestas en modo agente.</p><div class="card"><b>🗨 ¿Cómo evolucionó el costo por entrega mes a mes?</b><pre>## Evolución del costo por entrega: crecimiento sostenido de 34% en 10 meses
+
+El costo por entrega creció de **$5,291 en enero** a **$7,096 en octubre de 2026**, representando un aumento del **34%** en el período\[[1](https://dbc-862efc79-9e80.cloud.databricks.com/genie/rooms/01f1ecd332b11a55837860be99271ac7/chats/01f1ecd8856b161fadc861fd99bde284?o=7474656081421554&amp;gra_focus=pub_toolu_bdrk_014vGD4YHSae3am4vZyhYufM)\].**Evolución mensual del costo por entrega**
+
+| Mes | costo_por_entrega | costo_esperado |
+| --- | --- | --- |
+| 2026-01 | 5290.807291666667 | 5277.981363932292 |
+| 2026-02 | 5395.894935329554 | 5382.742623139617 |
+| 2026-03 | 5542.436444374459 | 5525.418686717581 |
+| 2026-04 | 6203.292369269482 | 6185.678322717622 |
+| 2026-05 | 6409.423938543925 | 6400.106561264822 |
+| 2026-06 | 6523.580646335250 | 6515.936056481549 |
+| 2026-07 | 6754.121580391054 | 6748.655984667323 |
+| 2026-08 | 6805.271332589130 | 6796.746734110096 |
+| 2026-09 | 7004.020707820050 | 6955.418713673178 |
+| 2026-10 | 7096.491038642540 | 7050.861468814211 |### Tendencia observada
+
+- **Enero-marzo**: Crecimiento moderado (+4.8%), con el costo pasando de $5,291 a $5,542
+- **Abril**: Salto significativo de 11.9%, alcanzando $6,203 (el mayor incremento mensual)
+- **Mayo-octubre**: Crecimiento continuo pero más gradual, con aumentos mensuales entre 1.4% y 3.8%
+
+El costo facturado se mantuvo consistentemente por encima del costo esperado según contrato durante todo el período, con la mayor brecha en septiembre ($48.60 por entrega de sobrefacturación)\[[1](https://dbc-862efc79-9e80.cloud.databricks.com/genie/rooms/01f1ecd332b11a55837860be99271ac7/chats/01f1ecd8856b161fadc861fd99bde284?o=7474656081421554&amp;gra_focus=pub_toolu_bdrk_014vGD4YHSae3am4vZyhYufM)\].
+
+**Nota**: Noviembre 2026 está incompleto y aún no se ha facturado, por lo que no aparece en estos datos.</pre></div><div class="card"><b>🗨 ¿Qué porcentaje de entregas llegó tarde cada mes y por qué causa?</b><pre># Porcentaje de Entregas Tarde y Causas de Demora
+
+El porcentaje de entregas tarde osciló entre **4.1% y 9.9%** durante 2026, con un **pico preocupante en noviembre (9.9%)** que casi duplica el mejor mes (enero: 4.1%). \[[1](https://dbc-862efc79-9e80.cloud.databricks.com/genie/rooms/01f1ecd332b11a55837860be99271ac7/chats/01f1ecd88e8210d68c83ca320e64ac0b?o=7474656081421554&amp;gra_focus=pub_toolu_bdrk_01R1pwGZffFWHQmntBrqFpkf)\]
+
+**Nota importante:** Noviembre 2026 está incompleto y aún no se ha facturado, por lo que el dato puede no ser definitivo.
+
+## Evolución Mensual del Porcentaje Tarde**Porcentaje de entregas tarde por mes**
+
+| Mes | porcentaje_tarde | entregas |
+| --- | --- | --- |
+| 2026-01 | 0.040771484375 | 12288 |
+| 2026-02 | 0.06148121899362154 | 11288 |
+| 2026-03 | 0.062278560743248564 | 12701 |
+| 2026-04 | 0.05583077769914288 | 12717 |
+| 2026-05 | 0.07420629861022568 | 15686 |
+| 2026-06 | 0.054807482349515976 | 13739 |
+| 2026-07 | 0.0545787030524687 | 14218 |
+| 2026-08 | 0.05351287239238122 | 14333 |
+| 2026-09 | 0.04430681276798475 | 14693 |
+| 2026-10 | 0.0642274806124478 | 15087 |
+| 2026-11 | 0.09891285979834394 | 17753 |## Causas de las Demoras
+
+Las demoras se distribuyen entre cinco causas principales, con patrones que varían significativamente mes a mes:
+
+### Principales Responsables
+
+**1. Transportista** — La causa más variable y crítica
+- Representa entre **24.7% y 71.0%** de las entregas tarde según el mes \[[2](https://dbc-862efc79-9e80.cloud.databricks.com/genie/rooms/01f1ecd332b11a55837860be99271ac7/chats/01f1ecd88e8210d68c83ca320e64ac0b?o=7474656081421554&amp;gra_focus=pub_toolu_bdrk_01QJZMvhrakfanYR6HBoeuYk)\]
+- **Mayo 2026**: 686 entregas tarde (58.9% del total de demoras)
+- **Noviembre 2026**: 1,246 entregas tarde (**71.0%** del total) — el peor mes registrado
+
+**2. Reentrega o ausencia** — Problema estructural constante
+- Oscila entre **21.7% y 61.9%** de las demoras
+- **Enero 2026**: 310 entregas (61.9% de las demoras del mes)
+- **Septiembre 2026**: 392 entregas (60.2% de las demoras)
+- Causa dominante en 4 de los 11 meses
+
+**3. Cliente cambio de dirección** — Impacto menor pero persistente
+- Representa entre **2.9% y 5.1%** de las demoras
+-</pre></div><div class="card"><b>🗨 ¿Qué transportista tuvo peor cumplimiento del SLA en octubre?</b><pre>## RS (Rápido Sur) tuvo el peor cumplimiento del SLA en octubre 2026
+
+**RS** registró el mayor porcentaje de entregas fuera de SLA con **13.46%** (308 de 2,289 entregas incumplieron el SLA contractual)\[[1](https://dbc-862efc79-9e80.cloud.databricks.com/genie/rooms/01f1ecd332b11a55837860be99271ac7/chats/01f1ecd8a28719b491b43ab96cfc688a?o=7474656081421554&amp;gra_focus=pub_toolu_bdrk_01XaCsQ9AXdgDrCKr6VfNSM4)\].
+
+### Ranking completo de cumplimiento SLA - Octubre 2026**Cumplimiento SLA por transportista - Octubre 2026**
+
+| Transportista | entregas | entregas_fuera_sla | pct_fuera_sla |
+| --- | --- | --- | --- |
+| RS | 2289 | 308 | 0.1345565749235474 |
+| CL | 1003 | 128 | 0.12761714855433698 |
+| MY | 2406 | 307 | 0.12759767248545303 |
+| TN | 2666 | 332 | 0.1245311327831958 |
+| ED | 2267 | 241 | 0.10630789589766211 |
+| FC | 763 | 66 | 0.08650065530799476 |
+| EP | 1885 | 151 | 0.08010610079575597 |
+| LA | 1808 | 56 | 0.030973451327433628 |Los tres transportistas con peor desempeño fueron RS (13.46%), CL (12.76%) y MY (12.76%), mientras que LA mostró el mejor cumplimiento con solo 3.10% fuera de SLA\[[1](https://dbc-862efc79-9e80.cloud.databricks.com/genie/rooms/01f1ecd332b11a55837860be99271ac7/chats/01f1ecd8a28719b491b43ab96cfc688a?o=7474656081421554&amp;gra_focus=pub_toolu_bdrk_01XaCsQ9AXdgDrCKr6VfNSM4)\].</pre></div>
+<p class="pie">Render de datos reales obtenidos de la API del workspace (no es una captura de la interfaz) · 2026-11-30 16:11 UTC</p></div></body></html>
