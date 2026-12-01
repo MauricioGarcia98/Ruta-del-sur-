@@ -46,6 +46,7 @@ jobs:
       DATABRICKS_AUTH_TYPE: azure-cli
       RUTAS_ESCALA: "0.03"
       SIM_HASTA: "2026-11-28"
+      PERFIL: economico   # sin servidores de bases ni VMs (ver docs/decisiones-tecnicas.md, ADR-017); "completo" agrega Postgres/SQL + Lakeflow Connect
       PYTHONPATH: src:.
     steps:
       - uses: actions/checkout@v4
@@ -85,7 +86,7 @@ jobs:
 
       # ------------------------------------------------------------------ UP
       - name: "0. Regiones: qué permite la suscripción (solo lectura, no crea nada)"
-        if: success() && contains(fromJSON('["up","regiones"]'), steps.q.outputs.accion)
+        if: success() && (steps.q.outputs.accion == 'regiones')
         run: bash scripts/plataforma/regiones.sh
 
       - name: "1. La empresa: 11 meses de operación (escenario revelado si existe, determinístico)"
@@ -101,11 +102,16 @@ jobs:
       - name: "3. Cargar las fuentes: OMS (Postgres), WMS (SQL Server), SFTP, documentos, GPS (Event Hubs)"
         if: success() && (steps.q.outputs.accion == 'up')
         run: |
-          export OMS_PG_DSN=$(az keyvault secret show --vault-name $KEY_VAULT -n oms-pg-dsn --query value -o tsv); echo "::add-mask::$OMS_PG_DSN"
-          export WMS_SQL_PASSWORD=$(az keyvault secret show --vault-name $KEY_VAULT -n wms-sql-password --query value -o tsv); echo "::add-mask::$WMS_SQL_PASSWORD"
-          export WMS_SQL_USER=rdsadmin EVENTHUB_SEND_CONNECTION_STRING=$(az keyvault secret show --vault-name $KEY_VAULT -n eventhub-gps-send --query value -o tsv)
-          python -m simulador.sinks.postgres carga
-          python -m simulador.sinks.sqlserver carga
+          export EVENTHUB_SEND_CONNECTION_STRING=$(az keyvault secret show --vault-name $KEY_VAULT -n eventhub-gps-send --query value -o tsv); echo "::add-mask::$EVENTHUB_SEND_CONNECTION_STRING"
+          if [ "$PERFIL" = "completo" ]; then
+            export OMS_PG_DSN=$(az keyvault secret show --vault-name $KEY_VAULT -n oms-pg-dsn --query value -o tsv); echo "::add-mask::$OMS_PG_DSN"
+            export WMS_SQL_PASSWORD=$(az keyvault secret show --vault-name $KEY_VAULT -n wms-sql-password --query value -o tsv); echo "::add-mask::$WMS_SQL_PASSWORD"
+            export WMS_SQL_USER=rdsadmin
+          fi
+          if [ "$PERFIL" = "completo" ]; then
+            python -m simulador.sinks.postgres carga
+            python -m simulador.sinks.sqlserver carga
+          fi
           python -m simulador.sinks.storage todo
           python -m simulador.sinks.eventhubs --dias 2
 
@@ -139,8 +145,10 @@ jobs:
           python agentes/evaluacion/evaluar.py --target dev || echo "::warning::la evaluación de agentes no pasó todos los umbrales"
           python scripts/genie_eval.py --target dev || echo "::warning::evaluación de Genie con errores"
           python agentes/reclamos/proponer.py --target dev --mes ultimo
-          python scripts/plataforma/databricks_setup.py permisos-app
-          databricks bundle run rutas_reclamos -t dev --var warehouse_id=$DATABRICKS_WAREHOUSE_ID
+          ( cd app && databricks bundle deploy -t dev --var warehouse_id=$DATABRICKS_WAREHOUSE_ID \
+              && cd .. && python scripts/plataforma/databricks_setup.py permisos-app \
+              && cd app && databricks bundle run rutas_reclamos -t dev --var warehouse_id=$DATABRICKS_WAREHOUSE_ID ) \
+            || echo "::warning::la app o Lakebase no se pudieron desplegar (¿no disponible en la región?): sigue sin la app"
 
       - name: "10. Capturas reales (Azure, Airflow, Databricks, app)"
         if: success() && (contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion))

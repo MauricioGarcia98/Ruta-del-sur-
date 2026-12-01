@@ -77,7 +77,7 @@ resource "azurerm_container_app" "fuentes" {
     value = jsonencode({ RS = random_password.p["rs-api-key"].result, MY = random_password.p["my-api-key"].result })
   }
   template {
-    min_replicas = 1
+    min_replicas = 0 # escala a cero cuando nadie consulta las APIs
     max_replicas = 1
     container {
       name   = "fuentes"
@@ -189,15 +189,7 @@ resource "helm_release" "airflow" {
 # ---------------------------------------------------------------- Airflow en Container Apps (camino por defecto)
 # Primer up real: la suscripción tenía cuota de vCPU 0 para las familias de VM permitidas en eastus2 (AKS no se podía
 # crear). Container Apps usa otra cuota, cobra por uso y alcanza para Airflow standalone con LocalExecutor.
-# La base de metadatos es una base "airflow" en el mismo Postgres Flexible del OMS.
-resource "azurerm_postgresql_flexible_server_database" "airflow" {
-  count     = var.airflow_en_container_apps ? 1 : 0
-  name      = "airflow"
-  server_id = azurerm_postgresql_flexible_server.oms.id
-  charset   = "UTF8"
-  collation = "en_US.utf8"
-}
-
+# Metadatos en SQLite dentro del contenedor: Airflow existe solo durante `up` (no hace falta un servidor de base).
 resource "azurerm_role_assignment" "airflow_pull" {
   scope                = azurerm_container_registry.main.id
   role_definition_name = "AcrPull"
@@ -230,10 +222,6 @@ resource "azurerm_container_app" "airflow" {
     }
   }
   secret {
-    name  = "sql-alchemy-conn"
-    value = "postgresql+psycopg2://rdsadmin:${urlencode(random_password.p["pg-admin"].result)}@${azurerm_postgresql_flexible_server.oms.fqdn}:5432/airflow?sslmode=require"
-  }
-  secret {
     name  = "admin-pass"
     value = random_password.p["airflow-admin"].result
   }
@@ -247,16 +235,8 @@ resource "azurerm_container_app" "airflow" {
       memory  = "4Gi"
       command = ["bash", "-c", "printf '{\"admin\": \"%s\"}' \"$ADMIN_PASS\" > /opt/airflow/passwords.json && exec airflow standalone"]
       env {
-        name        = "AIRFLOW__DATABASE__SQL_ALCHEMY_CONN"
-        secret_name = "sql-alchemy-conn"
-      }
-      env {
         name        = "ADMIN_PASS"
         secret_name = "admin-pass"
-      }
-      env {
-        name  = "AIRFLOW__CORE__EXECUTOR"
-        value = "LocalExecutor"
       }
       env {
         name  = "AIRFLOW__CORE__LOAD_EXAMPLES"

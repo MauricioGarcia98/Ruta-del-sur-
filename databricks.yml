@@ -28,6 +28,10 @@ targets:
     presets:
       pipelines_development: true
       trigger_pause_status: PAUSED
+    # Airflow (service principal, miembro de data_engineers) dispara los jobs del bundle
+    permissions:
+      - group_name: data_engineers
+        level: CAN_MANAGE
     variables:
       cat_operaciones: rds_operaciones_dev
       cat_finanzas: rds_finanzas_dev

@@ -1,3 +1,23 @@
+# Bundle propio de la app de aprobación + Lakebase: se despliega aparte del bundle principal para que, si Lakebase no
+# está disponible en la región o la suscripción, no frene pipelines, dbt ni agentes.
+#   databricks bundle deploy -t dev --var warehouse_id=... && databricks bundle run rutas_reclamos -t dev
+bundle:
+  name: rutas_del_sur_app
+
+variables:
+  cat_finanzas: { description: Catálogo de finanzas }
+  warehouse_id: { description: SQL warehouse }
+
+targets:
+  dev:
+    default: true
+    variables: { cat_finanzas: rds_finanzas_dev }
+  prod:
+    mode: production
+    variables: { cat_finanzas: rds_finanzas_prod }
+  demo:
+    variables: { cat_finanzas: rds_finanzas_demo }
+
 resources:
   # Lakebase: Postgres administrado para las decisiones humanas (transaccional, lo escribe la app)
   database_instances:
@@ -17,7 +37,7 @@ resources:
     rutas_reclamos:
       name: rutas-reclamos-${bundle.target}
       description: Aprobación humana de reclamos de penalidades propuestos por el agente
-      source_code_path: ../app
+      source_code_path: .
       config:
         command: ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000"]
         env:

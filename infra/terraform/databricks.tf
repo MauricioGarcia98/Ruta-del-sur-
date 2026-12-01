@@ -149,10 +149,10 @@ resource "databricks_secret_scope" "main" {
 }
 
 resource "databricks_secret" "s" {
-  for_each     = nonsensitive(toset(["eventhub-gps-listen", "oms-pg-dsn", "wms-sql-password"]))
+  for_each     = nonsensitive(toset(local.bases ? ["eventhub-gps-listen", "oms-pg-dsn", "wms-sql-password"] : ["eventhub-gps-listen"]))
   scope        = databricks_secret_scope.main.name
   key          = each.key
-  string_value = local.kv_secrets[each.key]
+  string_value = local.kv_todos[each.key]
 }
 
 # ---------------------------------------------------------------- Airflow como service principal de Databricks

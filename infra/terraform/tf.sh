@@ -30,7 +30,8 @@ else
 fi
 export TF_VAR_prefix="$PREFIX" TF_VAR_location="$LOCATION" TF_VAR_budget_email="${BUDGET_EMAIL:-}" \
        TF_VAR_notification_email="${NOTIFICATION_EMAIL:-}" TF_VAR_airflow_en_aks="${AIRFLOW_EN_AKS:-false}" \
-       TF_VAR_location_fuentes="${LOCATION_FUENTES:-}" TF_VAR_pg_sku="${PG_SKU:-B_Standard_B1ms}"
+       TF_VAR_location_fuentes="${LOCATION_FUENTES:-}" TF_VAR_pg_sku="${PG_SKU:-B_Standard_B1ms}" \
+       TF_VAR_perfil="${PERFIL:-economico}"
 
 state_storage() {
   for rp in Microsoft.App Microsoft.ContainerRegistry Microsoft.OperationalInsights Microsoft.ManagedIdentity \
@@ -73,7 +74,7 @@ env = {"RG": o["resource_group"], "LOCATION": o["location"], "KEY_VAULT": o["key
        "ACR": o["acr"], "EVENTHUBS_NAMESPACE": o["eventhubs_namespace"], "PG_SERVER": o["pg_server"], "PG_FQDN": o["pg_fqdn"],
        "WMS_SQL_SERVER": o["sql_server"], "FUENTES_URL": o["fuentes_url"], "DATABRICKS_HOST": o["databricks_host"],
        "DATABRICKS_AZURE_RESOURCE_ID": o["databricks_resource_id"], "DATABRICKS_WAREHOUSE_ID": o["warehouse_id"], "AKS": o["aks"],
-       "AIRFLOW_URL": o["airflow_url"],
+       "AIRFLOW_URL": o["airflow_url"], "PERFIL": o["perfil"],
        "CAT_OPERACIONES": o["catalogos"]["operaciones"], "CAT_FINANZAS": o["catalogos"]["finanzas"],
        "CAT_COMERCIAL": o["catalogos"]["comercial"]}
 text = "".join(f"{k}={v}\n" for k, v in env.items())
@@ -96,7 +97,7 @@ case "$ACTION" in
     terraform apply -input=false -auto-approve
     # wal_level=logical queda "pendiente de reinicio" en Postgres Flexible
     PG=$(terraform output -raw pg_server)
-    if [ "$(az postgres flexible-server parameter show -g "rg-$PREFIX" -s "$PG" -n wal_level --query value -o tsv)" != "logical" ] || \
+    if [ -n "$PG" ] && [ "$(az postgres flexible-server parameter show -g "rg-$PREFIX" -s "$PG" -n wal_level --query value -o tsv)" != "logical" ] || \
        az postgres flexible-server show -g "rg-$PREFIX" -n "$PG" --query "state" -o tsv | grep -qi pending; then
       az postgres flexible-server restart -g "rg-$PREFIX" -n "$PG" -o none
     fi

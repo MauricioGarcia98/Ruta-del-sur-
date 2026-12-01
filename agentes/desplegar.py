@@ -151,6 +151,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--target", default="dev")
     ap.add_argument("--solo", default="genie,ka,contratos,supervisor")
+    ap.add_argument("--indice-vs", action="store_true", help="crear también el índice de Vector Search (cuesta por hora)")
     a = ap.parse_args()
     from databricks.sdk import WorkspaceClient
     w = WorkspaceClient()
@@ -166,11 +167,12 @@ def main() -> None:
         except RuntimeError as e:
             if "legacy" not in str(e):
                 raise
-            print("Knowledge Assistant no disponible (legacy en esta cuenta): se usa el índice de Vector Search por cláusula")
+            print("Knowledge Assistant no disponible (legacy en esta cuenta): el asistente de contratos es el Genie por cláusula")
             ids.pop("knowledge_assistant", None)
-            from agentes.indice_contratos import asegurar_endpoint, asegurar_indice
-            asegurar_endpoint(w)
-            ids["indice_contratos"] = asegurar_indice(w, a.target)
+            if a.indice_vs:  # búsqueda semántica opcional: el endpoint de Vector Search cobra por hora aunque nadie lo use
+                from agentes.indice_contratos import asegurar_endpoint, asegurar_indice
+                asegurar_endpoint(w)
+                ids["indice_contratos"] = asegurar_indice(w, a.target)
         guardar_ids(a.target, ids)
     if "contratos" in a.solo or "ka" in a.solo:
         ids["genie_contratos"] = genie(w, a.target, ids, "contratos")

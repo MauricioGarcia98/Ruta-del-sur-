@@ -31,6 +31,7 @@ locals {
   suffix         = substr(md5("${var.prefix}${data.azurerm_client_config.current.subscription_id}"), 0, 5)
   short          = substr(var.prefix, 0, 10)
   region_fuentes = var.location_fuentes == "" ? var.location : var.location_fuentes
+  bases          = var.perfil == "completo"
   tags           = { proyecto = "rutas-del-sur", gestionado_por = "terraform" }
 }
 
@@ -78,8 +79,6 @@ locals {
     "airflow-variables-rs-api-key"      = random_password.p["rs-api-key"].result
     "airflow-variables-my-api-key"      = random_password.p["my-api-key"].result
     "airflow-variables-databricks-host" = "https://${azurerm_databricks_workspace.main.workspace_url}"
-    "oms-pg-dsn"                        = "postgresql://rdsadmin:${random_password.p["pg-admin"].result}@${azurerm_postgresql_flexible_server.oms.fqdn}:5432/oms?sslmode=require"
-    "wms-sql-password"                  = random_password.p["sql-admin"].result
     "eventhub-gps-listen"               = azurerm_eventhub_authorization_rule.gps_listen.primary_connection_string
     "eventhub-gps-send"                 = azurerm_eventhub_authorization_rule.gps_send.primary_connection_string
     "admin-token"                       = random_password.p["admin-token"].result
@@ -92,10 +91,18 @@ resource "time_sleep" "rbac" {
   depends_on      = [azurerm_role_assignment.kv_deployer, azurerm_role_assignment.deployer_storage]
 }
 
+locals {
+  kv_secrets_bases = local.bases ? {
+    "oms-pg-dsn"       = "postgresql://rdsadmin:${random_password.p["pg-admin"].result}@${azurerm_postgresql_flexible_server.oms[0].fqdn}:5432/oms?sslmode=require"
+    "wms-sql-password" = random_password.p["sql-admin"].result
+  } : {}
+  kv_todos = merge(local.kv_secrets, local.kv_secrets_bases)
+}
+
 resource "azurerm_key_vault_secret" "main" {
-  for_each     = nonsensitive(toset(keys(local.kv_secrets)))
+  for_each     = nonsensitive(toset(keys(local.kv_todos)))
   name         = each.key
-  value        = local.kv_secrets[each.key]
+  value        = local.kv_todos[each.key]
   key_vault_id = azurerm_key_vault.main.id
   depends_on   = [time_sleep.rbac]
 }

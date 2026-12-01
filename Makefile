@@ -36,6 +36,7 @@ deploy-demo:        ## workspace sin Azure
 	databricks bundle deploy -t demo --var warehouse_id=$(DATABRICKS_WAREHOUSE_ID)
 	databricks bundle run rutas_bootstrap -t demo --var warehouse_id=$(DATABRICKS_WAREHOUSE_ID)
 	$(PY) agentes/desplegar.py --target demo
+	cd app && databricks bundle deploy -t demo --var warehouse_id=$(DATABRICKS_WAREHOUSE_ID)
 
 evidencias:
 	$(PY) scripts/render/evidencias.py --target demo

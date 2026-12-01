@@ -77,3 +77,17 @@ variable "pg_sku" {
   type        = string
   default     = "B_Standard_B1ms"
 }
+
+variable "perfil" {
+  description = <<-EOT
+    economico (por defecto): sin servidores de bases ni VMs. OMS/WMS llegan como log de CDC en archivos (AUTO CDC),
+      Airflow en Container Apps con SQLite, Databricks solo serverless. Funciona en suscripciones con restricciones.
+    completo: además Postgres Flexible + Azure SQL y Lakeflow Connect (requiere cuota de VMs y regiones habilitadas).
+  EOT
+  type        = string
+  default     = "economico"
+  validation {
+    condition     = contains(["economico", "completo"], var.perfil)
+    error_message = "perfil: economico o completo"
+  }
+}

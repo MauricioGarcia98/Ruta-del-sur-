@@ -219,19 +219,23 @@ def demo_user(w: WorkspaceClient) -> str:
 
 
 def setup(w: WorkspaceClient) -> None:
-    conexiones(w)
     ok = False
-    try:
-        ok = lakeflow_connect(w)
-    except Exception as e:  # noqa: BLE001
-        print(f"::warning::Lakeflow Connect no disponible: {str(e)[:300]}")
+    if os.getenv("PERFIL", "economico") == "completo":
+        try:
+            conexiones(w)
+            ok = lakeflow_connect(w)
+        except Exception as e:  # noqa: BLE001
+            print(f"::warning::Lakeflow Connect no disponible: {str(e)[:300]}")
     # Sin gateway (p. ej. cuota de VMs 0 en la suscripción): el mismo log de CDC llega como archivos y lo aplica AUTO CDC
     modo = "conectores" if ok else "archivos"
     print(f"modo de fuentes: {modo}")
     gh_env("MODO_FUENTES", modo)
     system_tables(w)
     if os.getenv("AZURE_DOMAIN"):
-        print(f"usuario de capturas: {demo_user(w)}")
+        try:
+            print(f"usuario de capturas: {demo_user(w)}")
+        except Exception as e:  # noqa: BLE001 - sin consentimiento de Graph: quedan las evidencias de la API
+            print(f"::warning::sin usuario de capturas ({str(e)[:200]}): solo evidencias desde la API")
 
 
 def permisos_app(w: WorkspaceClient) -> None:

@@ -4,6 +4,7 @@
 
 # ---------------------------------------------------------------- OMS: Postgres Flexible con replicación lógica
 resource "azurerm_postgresql_flexible_server" "oms" {
+  count                         = local.bases ? 1 : 0
   name                          = "psql-${local.short}-${local.suffix}"
   resource_group_name           = azurerm_resource_group.main.name
   location                      = local.region_fuentes
@@ -22,15 +23,16 @@ resource "azurerm_postgresql_flexible_server" "oms" {
 # CDC por log: Lakeflow Connect lee el WAL con un slot de replicación lógica. Cambiar wal_level requiere reiniciar
 # el servidor (tf.sh lo reinicia si quedó pendiente).
 resource "azurerm_postgresql_flexible_server_configuration" "wal" {
-  for_each  = { wal_level = "logical", max_replication_slots = "10", max_wal_senders = "10" }
+  for_each  = local.bases ? { wal_level = "logical", max_replication_slots = "10", max_wal_senders = "10" } : {}
   name      = each.key
-  server_id = azurerm_postgresql_flexible_server.oms.id
+  server_id = azurerm_postgresql_flexible_server.oms[0].id
   value     = each.value
 }
 
 resource "azurerm_postgresql_flexible_server_database" "oms" {
+  count     = local.bases ? 1 : 0
   name      = "oms"
-  server_id = azurerm_postgresql_flexible_server.oms.id
+  server_id = azurerm_postgresql_flexible_server.oms[0].id
   charset   = "UTF8"
   collation = "en_US.utf8"
 }
@@ -38,14 +40,16 @@ resource "azurerm_postgresql_flexible_server_database" "oms" {
 # Trade-off de la demo: acceso público con TLS y clave fuerte. En producción: Private Link desde el
 # serverless de Databricks (NCC) y sin reglas abiertas. Ver docs/decisiones-tecnicas.md (ADR-011).
 resource "azurerm_postgresql_flexible_server_firewall_rule" "abierto" {
+  count            = local.bases ? 1 : 0
   name             = "demo-publico"
-  server_id        = azurerm_postgresql_flexible_server.oms.id
+  server_id        = azurerm_postgresql_flexible_server.oms[0].id
   start_ip_address = "0.0.0.0"
   end_ip_address   = "255.255.255.255"
 }
 
 # ---------------------------------------------------------------- WMS: Azure SQL serverless con CDC
 resource "azurerm_mssql_server" "wms" {
+  count                        = local.bases ? 1 : 0
   name                         = "sql-${local.short}-${local.suffix}"
   resource_group_name          = azurerm_resource_group.main.name
   location                     = local.region_fuentes
@@ -57,8 +61,9 @@ resource "azurerm_mssql_server" "wms" {
 }
 
 resource "azurerm_mssql_database" "wms" {
+  count                       = local.bases ? 1 : 0
   name                        = "wms"
-  server_id                   = azurerm_mssql_server.wms.id
+  server_id                   = azurerm_mssql_server.wms[0].id
   sku_name                    = "GP_S_Gen5_1" # serverless: se pausa solo; CDC necesita vCore (Basic no lo soporta)
   min_capacity                = 0.5
   auto_pause_delay_in_minutes = 60
@@ -67,8 +72,9 @@ resource "azurerm_mssql_database" "wms" {
 }
 
 resource "azurerm_mssql_firewall_rule" "abierto" {
+  count            = local.bases ? 1 : 0
   name             = "demo-publico"
-  server_id        = azurerm_mssql_server.wms.id
+  server_id        = azurerm_mssql_server.wms[0].id
   start_ip_address = "0.0.0.0"
   end_ip_address   = "255.255.255.255"
 }
