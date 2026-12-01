@@ -64,9 +64,14 @@ async function enLogin(page) {
 }
 
 async function login(page, destino = host) {   // destino: workspace o portal de Azure (mismo login de Entra ID)
-  await page.goto(host + '/', { waitUntil: 'domcontentloaded', timeout: 120000 });
+  if (destino === host) await page.goto(host + '/', { waitUntil: 'domcontentloaded', timeout: 120000 });
+  // el portal de Azure ya redirigió al login de Microsoft: se sigue desde ahí, sin volver al workspace
   for (let i = 0; i < 80; i++) {                      // máquina de estados del login
     await page.waitForTimeout(2500);
+    const cuenta = page.locator(`[data-test-id="${process.env.CAP_USER}"], div[role=button]:has-text("${process.env.CAP_USER}"), div.table:has-text("${process.env.CAP_USER}")`);
+    if (process.env.CAP_USER && await cuenta.count() && await cuenta.first().isVisible().catch(() => false)) {
+      await cuenta.first().click().catch(() => {}); console.log('login: elijo la cuenta en el selector'); continue;
+    }
     if (await clickIf(page, 'button:has-text("Microsoft Entra ID"), a:has-text("Microsoft Entra ID")', 1500)) {
       continue;                                       // pantalla de login de Databricks
     }

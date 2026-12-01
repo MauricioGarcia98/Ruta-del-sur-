@@ -121,7 +121,8 @@ def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     subprocess.run([sys.executable, "scripts/render/evidencias.py", "--target", TARGET], cwd=ROOT, check=False)
     subprocess.run(["node", "scripts/render/screenshot.js", str(ROOT / "docs/evidencias/api"), str(recursos_azure())], cwd=ROOT, check=False)
-    airflow()
+    if not os.getenv("CAPTURAS_AIRFLOW_HECHAS"):  # el paso 7 las saca apenas termina de orquestar (SQLite efímero)
+        airflow()
     repo = f"https://github.com/{os.getenv('GITHUB_REPOSITORY', 'MauricioGarcia98/Ruta-del-sur-')}"
     publicas = [f"01-github-repo={repo}"]
     if os.getenv("GITHUB_RUN_ID"):
@@ -144,4 +145,8 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:] == ["airflow"]:
+        OUT.mkdir(parents=True, exist_ok=True)
+        airflow()
+    else:
+        main()

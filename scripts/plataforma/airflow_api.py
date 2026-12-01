@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import re
 import subprocess
 import time
 from datetime import date, timedelta
@@ -92,6 +93,24 @@ class Airflow:
         return r.json().get("dag_runs", [])
 
 
+def diagnostico(af: Airflow, dags: list[str]) -> None:
+    """Imprime el error real de las tareas que no terminan (para el log del workflow): estado y última línea de error."""
+    for dag in dags:
+        runs = af.corridas(dag)
+        if not runs:
+            continue
+        run = runs[0]["dag_run_id"]
+        r = af.req("GET", f"/dags/{dag}/dagRuns/{run}/taskInstances")
+        for ti in (r.json().get("task_instances", []) if r.status_code == 200 else []):
+            if ti["state"] in ("success", "skipped", None):
+                continue
+            intento = max(1, (ti.get("try_number") or 1) - (0 if ti["state"] == "failed" else 1))
+            lg = af.req("GET", f"/dags/{dag}/dagRuns/{run}/taskInstances/{ti['task_id']}/logs/{intento}", params={"full_content": "true"})
+            texto = lg.text if lg.status_code == 200 else f"(sin log: {lg.status_code})"
+            errores = re.findall(r'"exc_type":"([^"]+)","exc_value":"([^"]{0,300})', texto) or re.findall(r"(\w+(?:Error|Exception)): ([^\n\\]{0,300})", texto)
+            print(f"DIAGNÓSTICO {dag}.{ti['task_id']} [{ti['state']}, intento {intento}]: {errores[-1] if errores else texto[-300:]}")
+
+
 def clave() -> str:
     if os.getenv("AIRFLOW_ADMIN_PASS"):
         return os.environ["AIRFLOW_ADMIN_PASS"]
@@ -113,6 +132,7 @@ def backfill(af: Airflow, desde: str, hasta: str, esperar: bool, portales: list[
         af.disparar(d)
     if not esperar:
         return
+    inicio, diagnosticado = time.time(), False
     fin = time.time() + int(os.getenv("AIRFLOW_ESPERA_MIN", "40")) * 60  # standalone con SQLite: una tarea a la vez
     while time.time() < fin:
         estados = {d: [r["state"] for r in af.corridas(d)] for d in portales}
@@ -122,6 +142,11 @@ def backfill(af: Airflow, desde: str, hasta: str, esperar: bool, portales: list[
         print(f"portales: {ok} ok · {pend} pendientes · {fall} fallidas")
         if pend == 0 and ok + fall > 0:
             break
+        if ok == 0 and time.time() - inicio > 8 * 60 and not diagnosticado:  # 8 min sin un solo portal OK: mostrar por qué
+            diagnostico(af, portales)
+            diagnosticado = True
+            if os.getenv("AIRFLOW_CORTAR_SIN_AVANCE", "1") == "1":
+                raise SystemExit("ningún portal terminó en 8 minutos (ver DIAGNÓSTICO arriba)")
         time.sleep(30)
     while time.time() < fin:
         r = af.corridas("orquestador")

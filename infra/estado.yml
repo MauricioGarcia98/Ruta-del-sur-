@@ -18,3 +18,4 @@ accion: up
 # 2026-12-01T14:45Z: up (clave de Airflow en Key Vault; ai_forecast opcional porque es preview deshabilitada en el workspace)
 # 2026-12-01T15:40Z: up (clave de Airflow rotada, Genie sin tablas inexistentes, backfill resiliente, capturas aunque falle un paso)
 # 2026-12-01T16:30Z: up (reintentos al instalar Chromium: timeouts de los mirrors de Ubuntu del runner)
+# 2026-12-01T20:00Z: up (capturas de Airflow apenas termina; diagnóstico de tareas; login del portal de Azure sin volver al workspace)
