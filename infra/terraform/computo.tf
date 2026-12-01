@@ -229,11 +229,28 @@ resource "azurerm_container_app" "airflow" {
     min_replicas = 1
     max_replicas = 1
     container {
-      name    = "airflow"
-      image   = var.airflow_image
-      cpu     = 2
-      memory  = "4Gi"
+      name  = "airflow"
+      image = var.airflow_image
+      # 4 vCPU / 8 GiB (máximo del plan Consumption): con 2/4 el standalone se caía bajo el backfill (500 → 503) y, al
+      # reiniciar, perdía su SQLite. Además: 1 worker de API y paralelismo acotado (postmortem 10).
+      cpu     = 4
+      memory  = "8Gi"
       command = ["bash", "-c", "printf '{\"admin\": \"%s\"}' \"$ADMIN_PASS\" > /opt/airflow/passwords.json && exec airflow standalone"]
+      liveness_probe {
+        transport               = "TCP"
+        port                    = 8080
+        initial_delay           = 60
+        interval_seconds        = 30
+        failure_count_threshold = 10
+      }
+      dynamic "env" {
+        for_each = { AIRFLOW__API__WORKERS = "1", AIRFLOW__CORE__PARALLELISM = "4", AIRFLOW__CORE__MAX_ACTIVE_TASKS_PER_DAG = "2",
+        AIRFLOW__CORE__MAX_ACTIVE_RUNS_PER_DAG = "2", AIRFLOW__DAG_PROCESSOR__MIN_FILE_PROCESS_INTERVAL = "300" }
+        content {
+          name  = env.key
+          value = env.value
+        }
+      }
       env {
         name        = "ADMIN_PASS"
         secret_name = "admin-pass"

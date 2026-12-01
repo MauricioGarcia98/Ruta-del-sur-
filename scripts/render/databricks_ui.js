@@ -68,6 +68,13 @@ async function login(page, destino = host) {   // destino: workspace o portal de
   // el portal de Azure ya redirigió al login de Microsoft: se sigue desde ahí, sin volver al workspace
   for (let i = 0; i < 80; i++) {                      // máquina de estados del login
     await page.waitForTimeout(2500);
+    if (/mysignins\.microsoft\.com\/register|RegistrationCampaign/.test(page.url())
+        || /Omitir por ahora|Skip for now|Ahora no|Not now/i.test(await page.locator('body').innerText().catch(() => ''))) {
+      if (await clickRol(page, /^(Omitir por ahora|Skip for now|Ahora no|Not now|Omitir|Skip)$/i, 1500)
+          || await clickIf(page, 'a:has-text("Omitir"), a:has-text("Skip"), button:has-text("Ahora no"), button:has-text("Not now")', 1500)) {
+        console.log('login: salteo la campaña de registro de Microsoft'); continue;
+      }
+    }
     const cuenta = page.locator(`[data-test-id="${process.env.CAP_USER}"], div[role=button]:has-text("${process.env.CAP_USER}"), div.table:has-text("${process.env.CAP_USER}")`);
     if (process.env.CAP_USER && await cuenta.count() && await cuenta.first().isVisible().catch(() => false)) {
       await cuenta.first().click().catch(() => {}); console.log('login: elijo la cuenta en el selector'); continue;

@@ -13,3 +13,4 @@ Un incidente por fila: cómo se provoca, por qué pasó y qué cambió. Formato 
 | 7 | [Airflow reintenta una descarga y el archivo entra dos veces](07-reintento-doble.md) | media (estados duplicados) | [reprocesar-landing](../runbooks/reprocesar-landing.md) |
 | 8 | [Un transportista nuevo entrega antes de tener contrato cargado](08-transportista-nuevo.md) | media (costo y SLA sin contrato) | [transportista-sin-contrato](../runbooks/transportista-sin-contrato.md) |
 | 9 | [La clave del admin de Airflow quedó en el log público del repo](09-secreto-en-log-publico.md) | alta (credencial expuesta, rotada) | — (filtro por origen en el workflow) |
+| 10 | [Airflow standalone se cae bajo el backfill y pierde su historial](10-airflow-standalone-se-cae.md) | media (orquestación de Airflow sin correr en Azure) | — (recursos y límites en Terraform) |

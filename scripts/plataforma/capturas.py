@@ -37,7 +37,7 @@ def targets(w: WorkspaceClient) -> list[dict]:
     op, fin, com = (f"rds_{c}_{TARGET}" for c in ("operaciones", "finanzas", "comercial"))
     e = os.environ.get
     portal = f"https://portal.azure.com/#@{e('AZURE_DOMAIN', '')}/resource/subscriptions/{e('AZURE_SUBSCRIPTION_ID', '')}/resourceGroups/{e('RG', '')}"
-    t = [{"name": "10-portal-resource-group", "url": f"{portal}/overview", "wait": 20000}]
+    portal_t = [{"name": "10-portal-resource-group", "url": f"{portal}/overview", "wait": 20000}]
     for n, (prov, nombre, hoja) in enumerate([
             ("Microsoft.Databricks/workspaces", "dbw-rutasdelsur", "overview"),
             ("Microsoft.App/containerApps", "ca-rutasdelsu-airflow", "overview"),
@@ -48,9 +48,9 @@ def targets(w: WorkspaceClient) -> list[dict]:
             ("Microsoft.KeyVault/vaults", e("KEY_VAULT"), "secrets"),
             ("Microsoft.ContainerRegistry/registries", e("ACR"), "repositories")], start=11):
         if nombre:
-            t.append({"name": f"{n}-portal-{prov.split('/')[-1].lower()}-{hoja.lower()}", "url": f"{portal}/providers/{prov}/{nombre}/{hoja}",
+            portal_t.append({"name": f"{n}-portal-{prov.split('/')[-1].lower()}-{hoja.lower()}", "url": f"{portal}/providers/{prov}/{nombre}/{hoja}",
                       "wait": 20000})
-    t += [{"name": "30-ui-catalogo", "path": "/explore/data", "wait": 10000},
+    t = [{"name": "30-ui-catalogo", "path": "/explore/data", "wait": 10000},
           {"name": "31-ui-volumen-landing", "path": f"/explore/data/volumes/{op}/raw/landing", "wait": 10000},
           {"name": "32-ui-volumen-documentos", "path": f"/explore/data/volumes/{fin}/raw/documentos", "wait": 10000}]
     pid = next((p.pipeline_id for p in w.pipelines.list_pipelines() if (p.name or "").startswith("rutas_lakeflow")), None)
@@ -85,7 +85,7 @@ def targets(w: WorkspaceClient) -> list[dict]:
     app = next((a for a in w.apps.list() if a.name == f"rutas-reclamos-{TARGET}"), None)
     if app and app.url:
         t.append({"name": "61-ui-app-reclamos", "url": app.url, "wait": 15000})
-    return t
+    return t + portal_t  # el portal de Azure al final: su login puede pedir pasos extra y no debe comerse el tope
 
 
 def airflow() -> None:
