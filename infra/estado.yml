@@ -12,3 +12,4 @@ accion: up
 # 2026-12-01T12:42Z: diagnóstico de regiones (solo lectura) antes de reintentar up
 # 2026-12-01T12:44Z: diagnóstico de regiones 2 (parser de Postgres corregido)
 # 2026-12-01T12:49Z: down (cortar costo de los recursos que dejaron los intentos fallidos)
+# 2026-12-01T13:40Z: up (renovación del token OIDC en cada paso; el anterior falló por AADSTS700024 tras Terraform)
