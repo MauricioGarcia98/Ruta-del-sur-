@@ -2,21 +2,32 @@
 # Qué permite la suscripción en cada región candidata (solo lectura): Postgres Flexible (SKU burstable), Azure SQL
 # (si se pueden crear servidores) y cuotas de vCPU. Las suscripciones nuevas/de prueba tienen restricciones por región.
 set +e
-REGIONES="${REGIONES:-eastus2 eastus centralus southcentralus westus2 westus3 brazilsouth canadacentral}"
+REGIONES="${REGIONES:-centralus southcentralus westus3 brazilsouth eastus2}"
 for r in $REGIONES; do
   echo "################ $r"
-  pg=$(az postgres flexible-server list-skus -l "$r" -o json 2>/dev/null | python3 -c "
+  pg=$(az postgres flexible-server list-skus -l "$r" -o json 2>&1 | python3 -c "
 import sys, json
+raw = sys.stdin.read()
 try:
-    d = json.load(sys.stdin)
+    d = json.loads(raw)
 except Exception:
-    print('error'); sys.exit()
-skus = set()
-for cap in d:
-    for e in cap.get('supportedFlexibleServerEditions', []):
-        for s in e.get('supportedServerSkus', []):
-            skus.add(s['name'])
-print('B1ms=' + ('si' if 'Standard_B1ms' in skus else 'no') + ' D2s_v3=' + ('si' if 'Standard_D2s_v3' in skus else 'no') + ' D2ds_v4=' + ('si' if 'Standard_D2ds_v4' in skus else 'no'))
+    print('error: ' + raw[:200].replace(chr(10), ' ')); sys.exit()
+skus, estado = set(), set()
+def recorrer(x):
+    if isinstance(x, dict):
+        if 'name' in x and str(x.get('name', '')).startswith('Standard_'):
+            skus.add(x['name'])
+        for k in ('status', 'reason', 'restrictedRegion'):
+            if k in x and isinstance(x[k], str) and x[k]:
+                estado.add(f'{k}={x[k]}')
+        for v in x.values():
+            recorrer(v)
+    elif isinstance(x, list):
+        for v in x:
+            recorrer(v)
+recorrer(d)
+quiero = ['Standard_B1ms', 'Standard_B2s', 'Standard_D2s_v3', 'Standard_D2ds_v4', 'Standard_D2ds_v5']
+print(f'{len(skus)} skus; ' + ' '.join(f\"{q.replace('Standard_', '')}={'si' if q in skus else 'no'}\" for q in quiero) + ' | ' + ' '.join(sorted(estado))[:200])
 ")
   echo "postgres: $pg"
   sub=$(az account show --query id -o tsv)
