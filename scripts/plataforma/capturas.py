@@ -33,37 +33,58 @@ PREGUNTAS = {"genie": "¿Cómo evolucionó el costo por entrega mes a mes y por 
 
 
 def targets(w: WorkspaceClient) -> list[dict]:
-    t = [{"name": "30-ui-jobs", "path": "/jobs", "wait": 8000}]
-    for j in w.jobs.list(name="rutas_bootstrap"):
-        run = next(iter(w.jobs.list_runs(job_id=j.job_id, completed_only=True)), None)
-        if run:
-            t.append({"name": "31-ui-bootstrap", "path": f"/jobs/{j.job_id}/runs/{run.run_id}", "wait": 10000})
+    """Pantallas reales de la interfaz: portal de Azure y workspace de Azure Databricks (orden = orden del recorrido)."""
+    op, fin, com = (f"rds_{c}_{TARGET}" for c in ("operaciones", "finanzas", "comercial"))
+    e = os.environ.get
+    portal = f"https://portal.azure.com/#@{e('AZURE_DOMAIN', '')}/resource/subscriptions/{e('AZURE_SUBSCRIPTION_ID', '')}/resourceGroups/{e('RG', '')}"
+    t = [{"name": "10-portal-resource-group", "url": f"{portal}/overview", "wait": 20000}]
+    for n, (prov, nombre, hoja) in enumerate([
+            ("Microsoft.Databricks/workspaces", "dbw-rutasdelsur", "overview"),
+            ("Microsoft.App/containerApps", "ca-rutasdelsu-airflow", "overview"),
+            ("Microsoft.App/containerApps", "ca-rutasdelsu-fuentes", "overview"),
+            ("Microsoft.EventHub/namespaces", e("EVENTHUBS_NAMESPACE"), "overview"),
+            ("Microsoft.Storage/storageAccounts", e("STORAGE_ACCOUNT"), "sftp"),
+            ("Microsoft.Storage/storageAccounts", e("STORAGE_ACCOUNT"), "containersList"),
+            ("Microsoft.KeyVault/vaults", e("KEY_VAULT"), "secrets"),
+            ("Microsoft.ContainerRegistry/registries", e("ACR"), "repositories")], start=11):
+        if nombre:
+            t.append({"name": f"{n}-portal-{prov.split('/')[-1].lower()}-{hoja.lower()}", "url": f"{portal}/providers/{prov}/{nombre}/{hoja}",
+                      "wait": 20000})
+    t += [{"name": "30-ui-catalogo", "path": "/explore/data", "wait": 10000},
+          {"name": "31-ui-volumen-landing", "path": f"/explore/data/volumes/{op}/raw/landing", "wait": 10000},
+          {"name": "32-ui-volumen-documentos", "path": f"/explore/data/volumes/{fin}/raw/documentos", "wait": 10000}]
     pid = next((p.pipeline_id for p in w.pipelines.list_pipelines() if (p.name or "").startswith("rutas_lakeflow")), None)
     if pid:
-        t.append({"name": "32-ui-pipeline", "path": f"/pipelines/{pid}", "wait": 15000})
+        t.append({"name": "33-ui-pipeline-lakeflow", "path": f"/pipelines/{pid}", "wait": 15000})
+    t.append({"name": "34-ui-jobs", "path": "/jobs", "wait": 8000})
+    for n, nombre in enumerate(["rutas_bootstrap", "rutas_dbt", "rutas_ia_documentos", "rutas_calidad"], start=35):
+        for j in w.jobs.list(name=nombre):
+            run = next(iter(w.jobs.list_runs(job_id=j.job_id, completed_only=True)), None)
+            if run:
+                t.append({"name": f"{n}-ui-corrida-{nombre}", "path": f"/jobs/{j.job_id}/runs/{run.run_id}", "wait": 10000})
+    t += [{"name": "40-ui-gold-finanzas", "path": f"/explore/data/{fin}/gold", "wait": 10000},
+          {"name": "41-ui-linaje-penalidades", "path": f"/explore/data/{fin}/gold/penalidades_mensuales?activeTab=lineage", "wait": 15000},
+          {"name": "42-ui-metric-view-costo", "path": f"/explore/data/{fin}/gold/mv_costo", "wait": 12000},
+          {"name": "43-ui-metric-view-sla", "path": f"/explore/data/{op}/gold/mv_sla", "wait": 12000},
+          {"name": "44-ui-reclamos-clientes", "path": f"/explore/data/{com}/gold", "wait": 10000},
+          {"name": "45-ui-funciones-uc", "path": f"/explore/data/{fin}/gold?activeTab=functions", "wait": 10000}]
     dash = next((d for d in w.lakeview.list() if (d.display_name or "").startswith("Rutas del Sur")), None)
     if dash:
         w.lakeview.publish(dash.dashboard_id, warehouse_id=os.environ["DATABRICKS_WAREHOUSE_ID"], embed_credentials=True)
-        t.append({"name": "33-ui-dashboard", "path": f"/dashboardsv3/{dash.dashboard_id}/published", "wait": 25000})
-    t.append({"name": "34-ui-catalogo", "path": f"/explore/data/rds_finanzas_{TARGET}/gold", "wait": 10000})
-    t.append({"name": "35-ui-linaje", "path": f"/explore/data/rds_finanzas_{TARGET}/gold/penalidades_mensuales?activeTab=lineage", "wait": 15000})
+        t.append({"name": "46-ui-dashboard", "path": f"/dashboardsv3/{dash.dashboard_id}/published", "wait": 25000})
     ids = leer_ids(TARGET)
-    for n, (clave, q) in enumerate(PREGUNTAS.items(), start=40):
+    for n, (clave, q) in enumerate(PREGUNTAS.items(), start=47):
         if ids.get(clave):
             t.append({"name": f"{n}-ui-{clave}", "path": f"/genie/rooms/{ids[clave]}", "wait": 8000, "genie": q, "genieWait": 150000})
-    t.append({"name": "45-ui-mlflow", "path": "/ml/experiments", "wait": 10000})
+    t += [{"name": "55-ui-mlflow", "path": "/ml/experiments", "wait": 10000},
+          {"name": "56-ui-delta-sharing", "path": "/explore/sharing", "wait": 10000},
+          {"name": "57-ui-sql-warehouse", "path": "/sql/warehouses", "wait": 8000},
+          {"name": "58-ui-historial-consultas", "path": "/sql/history", "wait": 10000},
+          {"name": "59-ui-apps", "path": "/apps", "wait": 8000},
+          {"name": "60-ui-lakebase", "path": "/compute/database-instances", "wait": 10000}]
     app = next((a for a in w.apps.list() if a.name == f"rutas-reclamos-{TARGET}"), None)
     if app and app.url:
-        t.append({"name": "46-ui-app-reclamos", "url": app.url, "wait": 15000})
-    portal = f"https://portal.azure.com/#@{os.environ.get('AZURE_DOMAIN', '')}/resource/subscriptions/{os.environ.get('AZURE_SUBSCRIPTION_ID', '')}/resourceGroups/{os.environ.get('RG', '')}"
-    rec = {"ehns": os.environ.get("EVENTHUBS_NAMESPACE"), "st": os.environ.get("STORAGE_ACCOUNT")}
-    t.append({"name": "20-portal-resource-group", "url": f"{portal}/overview", "wait": 20000})
-    t.append({"name": "21-portal-container-apps", "url": f"{portal}/providers/Microsoft.App/containerApps/ca-rutasdelsu-airflow/overview", "wait": 20000})
-    if rec["ehns"]:
-        t.append({"name": "22-portal-event-hubs", "url": f"{portal}/providers/Microsoft.EventHub/namespaces/{rec['ehns']}/overview", "wait": 20000})
-    if rec["st"]:
-        t.append({"name": "23-portal-storage-sftp", "url": f"{portal}/providers/Microsoft.Storage/storageAccounts/{rec['st']}/sftp", "wait": 20000})
-    t.append({"name": "24-portal-databricks", "url": f"{portal}/providers/Microsoft.Databricks/workspaces/dbw-rutasdelsur/overview", "wait": 20000})
+        t.append({"name": "61-ui-app-reclamos", "url": app.url, "wait": 15000})
     return t
 
 
@@ -101,6 +122,11 @@ def main() -> None:
     subprocess.run([sys.executable, "scripts/render/evidencias.py", "--target", TARGET], cwd=ROOT, check=False)
     subprocess.run(["node", "scripts/render/screenshot.js", str(ROOT / "docs/evidencias/api"), str(recursos_azure())], cwd=ROOT, check=False)
     airflow()
+    repo = f"https://github.com/{os.getenv('GITHUB_REPOSITORY', 'MauricioGarcia98/Ruta-del-sur-')}"
+    publicas = [f"01-github-repo={repo}"]
+    if os.getenv("GITHUB_RUN_ID"):
+        publicas.append(f"02-github-actions-up={repo}/actions/runs/{os.environ['GITHUB_RUN_ID']}")
+    subprocess.run(["node", "scripts/render/web_publico.js", str(OUT), *publicas], cwd=ROOT, check=False)
     if os.getenv("CAP_USER") and os.getenv("CAP_PASS"):
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
             json.dump(targets(w), f, ensure_ascii=False)
