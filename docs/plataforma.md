@@ -39,6 +39,16 @@ Y crear el environment **`azure`** (Settings → Environments).
 - **Grupos de cuenta** (opcional): las políticas ABAC usan grupos de Unity Catalog (`pii_readers`, etc.). Terraform los
   crea en el workspace; para que UC los reconozca deben existir a nivel cuenta (account console → User management).
 
+## Perfiles
+
+| Perfil | Qué crea | Para quién |
+|---|---|---|
+| `economico` (por defecto) | Storage con SFTP, Key Vault, Event Hubs, Container Apps (APIs + Airflow), ACR, Azure Databricks serverless, app + Lakebase | cualquier suscripción, incluidas las de prueba (sin cuota de VMs) |
+| `completo` | lo anterior + Postgres Flexible + Azure SQL + Lakeflow Connect (gateway con VM) | suscripciones con cuota de VMs y Azure SQL habilitado en la región |
+
+Se elige con `PERFIL` en `.github/workflows/plataforma.yml`. La acción `regiones` (solo lectura) muestra qué permite la
+suscripción en cada región.
+
 ## `up` paso a paso (≈ 60 min)
 
 1. Seed determinístico (escenario revelado, fecha de corte fija).
@@ -56,7 +66,7 @@ Y crear el environment **`azure`** (Settings → Environments).
 
 | Recurso | Aproximado |
 |---|---|
-| Azure mientras está prendido (Postgres B1ms, SQL serverless, Event Hubs Standard, AKS 1 nodo, Container Apps) | USD 6–10/día |
+| Azure mientras está prendido, perfil económico (SFTP USD 0,30/h, Event Hubs, Container Apps, ACR) | ≈ USD 10/día |
 | Databricks serverless (pipeline, jobs, warehouse, AI Functions, Genie) | por uso: `system.billing` por tag |
 | Un ciclo `up` → capturas → `down` | ≈ USD 5–10 |
 

@@ -139,6 +139,22 @@ copiar datos.
 de reentregas se extrae página por página (en una sola llamada la lista se cortaba: 96 % → 99,3 % de líneas). Dedupe
 semántico por CUIT + número, quedándose con la copia de mejor confianza (incidente 3).
 
+## ADR-017 — Perfil económico por defecto (aprendido en el primer `up` real) {#adr-017}
+
+**Contexto.** La suscripción de Azure del proyecto mostró, en 5 intentos y 2 diagnósticos de solo lectura: cuota de vCPU
+0 para la serie B v2 y tamaños D restringidos (AKS imposible), Azure SQL con alta bloqueada en `eastus2` (y en 4 de 8
+regiones), y Postgres Flexible sin el SKU barato. Storage, Key Vault, Event Hubs, Container Apps, ACR y Azure Databricks
+se crearon sin problemas.
+**Decisión.** Dos perfiles en Terraform (`perfil`):
+- **economico** (por defecto): nada que necesite VMs o servidores de bases. OMS y WMS llegan como el mismo log de CDC en
+  archivos y los aplica AUTO CDC (validado 100 % contra la verdad); Airflow en Container Apps con metadatos SQLite (vive
+  solo durante `up`); Databricks solo serverless; sin endpoint de Vector Search; APIs que escalan a cero; app + Lakebase en
+  un bundle aparte que no bloquea si no están disponibles.
+- **completo**: agrega Postgres Flexible + Azure SQL (región configurable) y Lakeflow Connect con gateway.
+**Trade-off.** El perfil económico no demuestra CDC por log contra bases reales en Azure (sí la semántica completa de CDC:
+INSERT/UPDATE/DELETE, SCD 2). Ganancia: funciona en suscripciones de prueba y un ciclo cuesta ≈ USD 5–7.
+**Cuándo lo cambiaría.** Con cuota de VMs y regiones habilitadas, `PERFIL=completo`.
+
 ---
 
 ## Análisis 10x (150.000 entregas/día)
