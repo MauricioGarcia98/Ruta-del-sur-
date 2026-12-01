@@ -134,7 +134,7 @@ jobs:
 
       - name: "7. Airflow (Container Apps) orquesta los últimos días: portales (SFTP/API/mail) → landing → pipeline → IA → dbt (Cosmos) → calidad"
         if: success() && (steps.q.outputs.accion == 'up')
-        run: python scripts/plataforma/airflow_api.py backfill --esperar --dias 7 || echo "::warning::Airflow con fallas (sigue el bootstrap)"
+        run: python scripts/plataforma/airflow_api.py backfill --esperar --dias 2 || echo "::warning::Airflow con fallas (sigue el bootstrap)"
 
       - name: "8. Bootstrap: pipeline, IA de documentos, dbt, funciones de UC, Metric Views, gobierno, calidad"
         if: success() && (steps.q.outputs.accion == 'up')

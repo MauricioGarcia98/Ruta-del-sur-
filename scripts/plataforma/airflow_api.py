@@ -113,7 +113,7 @@ def backfill(af: Airflow, desde: str, hasta: str, esperar: bool, portales: list[
         af.disparar(d)
     if not esperar:
         return
-    fin = time.time() + 2 * 3600
+    fin = time.time() + int(os.getenv("AIRFLOW_ESPERA_MIN", "40")) * 60  # standalone con SQLite: una tarea a la vez
     while time.time() < fin:
         estados = {d: [r["state"] for r in af.corridas(d)] for d in portales}
         pend = sum(s in ("queued", "running") for v in estados.values() for s in v)
