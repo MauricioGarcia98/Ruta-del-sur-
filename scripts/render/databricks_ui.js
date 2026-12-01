@@ -182,10 +182,12 @@ async function login(page, destino = host) {   // destino: workspace o portal de
   }
   console.log('login ok');
   let ok = 0;
+  const limite = Date.now() + Number(process.env.CAPTURAS_MIN || 30) * 60000;   // tope total: nunca bloquear el workflow
   for (const t of targets) {
+    if (Date.now() > limite) { console.log('tope de tiempo alcanzado: sigo sin', t.name); continue; }
     try {
-      await page.goto(t.url || (host + t.path), { waitUntil: 'domcontentloaded', timeout: 120000 });
-      await page.waitForLoadState('networkidle', { timeout: 60000 }).catch(() => {});
+      await page.goto(t.url || (host + t.path), { waitUntil: 'domcontentloaded', timeout: 60000 });
+      await page.waitForLoadState('networkidle', { timeout: 20000 }).catch(() => {});
       await page.waitForTimeout(t.wait || 8000);
       if (t.url && !t.url.startsWith(host) && await enLogin(page)) {   // portal de Azure: el mismo usuario entra por SSO
         await login(page, new URL(t.url).origin);
