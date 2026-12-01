@@ -29,7 +29,7 @@ else
   export ARM_USE_CLI=true
 fi
 export TF_VAR_prefix="$PREFIX" TF_VAR_location="$LOCATION" TF_VAR_budget_email="${BUDGET_EMAIL:-}" \
-       TF_VAR_notification_email="${NOTIFICATION_EMAIL:-}" TF_VAR_airflow_en_aks="${AIRFLOW_EN_AKS:-true}"
+       TF_VAR_notification_email="${NOTIFICATION_EMAIL:-}" TF_VAR_airflow_en_aks="${AIRFLOW_EN_AKS:-false}"
 
 state_storage() {
   for rp in Microsoft.App Microsoft.ContainerRegistry Microsoft.OperationalInsights Microsoft.ManagedIdentity \
@@ -59,10 +59,8 @@ imagenes() {
   [ -d "$ROOT/data/sim/portales" ] || { echo "Falta el seed: python -m simulador.run seed"; exit 1; }
   docker build -q -f "$ROOT/fuentes/Dockerfile" -t "$server/rutas-fuentes:$tag" "$ROOT" && docker push -q "$server/rutas-fuentes:$tag"
   export TF_VAR_fuentes_image="$server/rutas-fuentes:$tag"
-  if [ "${AIRFLOW_EN_AKS:-true}" = "true" ]; then
-    docker build -q -f "$ROOT/airflow/Dockerfile" -t "$server/rutas-airflow:$tag" "$ROOT" && docker push -q "$server/rutas-airflow:$tag"
-    export TF_VAR_airflow_image="$server/rutas-airflow:$tag"
-  fi
+  docker build -q -f "$ROOT/airflow/Dockerfile" -t "$server/rutas-airflow:$tag" "$ROOT" && docker push -q "$server/rutas-airflow:$tag"
+  export TF_VAR_airflow_image="$server/rutas-airflow:$tag"
 }
 
 export_outputs() {
@@ -74,6 +72,7 @@ env = {"RG": o["resource_group"], "LOCATION": o["location"], "KEY_VAULT": o["key
        "ACR": o["acr"], "EVENTHUBS_NAMESPACE": o["eventhubs_namespace"], "PG_SERVER": o["pg_server"], "PG_FQDN": o["pg_fqdn"],
        "WMS_SQL_SERVER": o["sql_server"], "FUENTES_URL": o["fuentes_url"], "DATABRICKS_HOST": o["databricks_host"],
        "DATABRICKS_AZURE_RESOURCE_ID": o["databricks_resource_id"], "DATABRICKS_WAREHOUSE_ID": o["warehouse_id"], "AKS": o["aks"],
+       "AIRFLOW_URL": o["airflow_url"],
        "CAT_OPERACIONES": o["catalogos"]["operaciones"], "CAT_FINANZAS": o["catalogos"]["finanzas"],
        "CAT_COMERCIAL": o["catalogos"]["comercial"]}
 text = "".join(f"{k}={v}\n" for k, v in env.items())
@@ -90,7 +89,7 @@ case "$ACTION" in
     state_storage; init
     # 1.ª pasada: lo que hace falta para construir imágenes y para configurar el provider de Databricks
     terraform apply -input=false -auto-approve -target=azurerm_container_registry.main \
-      -target=azurerm_databricks_workspace.main -target=azurerm_kubernetes_cluster.airflow
+      -target=azurerm_databricks_workspace.main
     imagenes
     # 2.ª pasada: todo lo demás
     terraform apply -input=false -auto-approve

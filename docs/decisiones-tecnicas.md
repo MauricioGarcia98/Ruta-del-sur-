@@ -27,6 +27,15 @@ durante `up`, LocalExecutor en un nodo, imagen propia con DAGs y dbt adentro.
 **Cuándo lo cambiaría.** Si las fuentes externas pasaran a ser conectores administrados (Lakeflow Connect para SaaS) o
 eventos, Lakeflow Jobs alcanza (como en AndesCrédito) y Airflow sobra.
 
+### Actualización del primer `up` real: Airflow en Container Apps
+
+La suscripción de Azure respondió `ErrCode_InsufficientVCPUQuota: remaining 0 for family standardBsv2Family` (y la serie D
+no estaba permitida): AKS no se podía crear. Airflow pasó a **Azure Container Apps** (`airflow standalone`, LocalExecutor,
+metadatos en una base del mismo Postgres Flexible, identidad administrada para Key Vault y Databricks), que usa otra cuota y
+cobra por uso. AKS + Helm queda como opción (`airflow_en_aks = true`) para suscripciones con cuota. El workflow opera Airflow
+por su API REST (`scripts/plataforma/airflow_api.py`), probada contra la imagen real antes de subirla.
+Por la misma cuota, si el gateway de Lakeflow Connect (cómputo clásico) no arranca, el setup pasa a `modo_fuentes=archivos`.
+
 ## ADR-003 — Airflow normaliza formato, no contenido {#adr-003}
 
 **Decisión.** Airflow convierte Excel con celdas combinadas, CSV en Latin-1 y JSON paginado a un JSONL común, guarda el

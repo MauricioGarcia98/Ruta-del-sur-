@@ -23,7 +23,13 @@ variable "airflow_image" {
 }
 
 variable "airflow_en_aks" {
-  description = "false = Airflow solo en docker-compose (desarrollo); true = AKS durante el up"
+  description = "true = Airflow en AKS con el Helm chart oficial (requiere cuota de vCPU de VMs en la región)"
+  type        = bool
+  default     = false
+}
+
+variable "airflow_en_container_apps" {
+  description = "true = Airflow standalone en Azure Container Apps (no consume cuota de VMs: es el camino por defecto)"
   type        = bool
   default     = true
 }

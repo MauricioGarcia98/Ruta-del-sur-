@@ -13,3 +13,4 @@ output "databricks_resource_id" { value = azurerm_databricks_workspace.main.id }
 output "warehouse_id" { value = databricks_sql_endpoint.main.id }
 output "aks" { value = try(azurerm_kubernetes_cluster.airflow[0].name, "") }
 output "catalogos" { value = { for k, c in databricks_catalog.dominio : k => c.name } }
+output "airflow_url" { value = local.airflow_url }

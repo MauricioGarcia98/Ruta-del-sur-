@@ -185,3 +185,123 @@ resource "helm_release" "airflow" {
   })]
   depends_on = [azurerm_role_assignment.aks_pull, azurerm_federated_identity_credential.airflow]
 }
+
+# ---------------------------------------------------------------- Airflow en Container Apps (camino por defecto)
+# Primer up real: la suscripción tenía cuota de vCPU 0 para las familias de VM permitidas en eastus2 (AKS no se podía
+# crear). Container Apps usa otra cuota, cobra por uso y alcanza para Airflow standalone con LocalExecutor.
+# La base de metadatos es una base "airflow" en el mismo Postgres Flexible del OMS.
+resource "azurerm_postgresql_flexible_server_database" "airflow" {
+  count     = var.airflow_en_container_apps ? 1 : 0
+  name      = "airflow"
+  server_id = azurerm_postgresql_flexible_server.oms.id
+  charset   = "UTF8"
+  collation = "en_US.utf8"
+}
+
+resource "azurerm_role_assignment" "airflow_pull" {
+  scope                = azurerm_container_registry.main.id
+  role_definition_name = "AcrPull"
+  principal_id         = azurerm_user_assigned_identity.airflow.principal_id
+}
+
+resource "azurerm_container_app" "airflow" {
+  count                        = var.airflow_en_container_apps && var.airflow_image != "" ? 1 : 0
+  name                         = "ca-${local.short}-airflow"
+  container_app_environment_id = azurerm_container_app_environment.main.id
+  resource_group_name          = azurerm_resource_group.main.name
+  revision_mode                = "Single"
+  tags                         = local.tags
+  depends_on                   = [azurerm_role_assignment.airflow_pull, azurerm_role_assignment.airflow_kv]
+
+  identity {
+    type         = "UserAssigned"
+    identity_ids = [azurerm_user_assigned_identity.airflow.id]
+  }
+  registry {
+    server   = azurerm_container_registry.main.login_server
+    identity = azurerm_user_assigned_identity.airflow.id
+  }
+  ingress {
+    external_enabled = true # UI y API REST durante la demo (con usuario y clave de Key Vault); se borra con `down`
+    target_port      = 8080
+    traffic_weight {
+      latest_revision = true
+      percentage      = 100
+    }
+  }
+  secret {
+    name  = "sql-alchemy-conn"
+    value = "postgresql+psycopg2://rdsadmin:${urlencode(random_password.p["pg-admin"].result)}@${azurerm_postgresql_flexible_server.oms.fqdn}:5432/airflow?sslmode=require"
+  }
+  secret {
+    name  = "admin-pass"
+    value = random_password.p["airflow-admin"].result
+  }
+  template {
+    min_replicas = 1
+    max_replicas = 1
+    container {
+      name    = "airflow"
+      image   = var.airflow_image
+      cpu     = 2
+      memory  = "4Gi"
+      command = ["bash", "-c", "printf '{\"admin\": \"%s\"}' \"$ADMIN_PASS\" > /opt/airflow/passwords.json && exec airflow standalone"]
+      env {
+        name        = "AIRFLOW__DATABASE__SQL_ALCHEMY_CONN"
+        secret_name = "sql-alchemy-conn"
+      }
+      env {
+        name        = "ADMIN_PASS"
+        secret_name = "admin-pass"
+      }
+      env {
+        name  = "AIRFLOW__CORE__EXECUTOR"
+        value = "LocalExecutor"
+      }
+      env {
+        name  = "AIRFLOW__CORE__LOAD_EXAMPLES"
+        value = "False"
+      }
+      env {
+        name  = "AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_USERS"
+        value = "admin:admin"
+      }
+      env {
+        name  = "AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_PASSWORDS_FILE"
+        value = "/opt/airflow/passwords.json"
+      }
+      env {
+        name  = "AZURE_CLIENT_ID" # DefaultAzureCredential → identidad administrada de la app (Key Vault y Databricks)
+        value = azurerm_user_assigned_identity.airflow.client_id
+      }
+      env {
+        name  = "AIRFLOW__SECRETS__BACKEND"
+        value = "airflow.providers.microsoft.azure.secrets.key_vault.AzureKeyVaultBackend"
+      }
+      env {
+        name  = "AIRFLOW__SECRETS__BACKEND_KWARGS"
+        value = jsonencode({ connections_prefix = "airflow-connections", variables_prefix = "airflow-variables", vault_url = azurerm_key_vault.main.vault_uri, sep = "-" })
+      }
+      env {
+        name  = "AIRFLOW_CONN_DATABRICKS_DEFAULT"
+        value = jsonencode({ conn_type = "databricks", host = "https://${azurerm_databricks_workspace.main.workspace_url}", extra = { use_default_azure_credential = true, http_path = "/sql/1.0/warehouses/${databricks_sql_endpoint.main.id}" } })
+      }
+      env {
+        name  = "RUTAS_WAREHOUSE_ID"
+        value = databricks_sql_endpoint.main.id
+      }
+      env {
+        name  = "RUTAS_CAT_OPERACIONES"
+        value = databricks_catalog.dominio["operaciones"].name
+      }
+      env {
+        name  = "DATABRICKS_HOST"
+        value = "https://${azurerm_databricks_workspace.main.workspace_url}"
+      }
+    }
+  }
+}
+
+locals {
+  airflow_url = var.airflow_en_container_apps && var.airflow_image != "" ? "https://${azurerm_container_app.airflow[0].ingress[0].fqdn}" : ""
+}

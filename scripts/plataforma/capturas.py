@@ -57,14 +57,15 @@ def targets(w: WorkspaceClient) -> list[dict]:
 
 
 def airflow() -> None:
-    """Capturas de la UI de Airflow (LoadBalancer). Usuario admin del chart (solo existe durante `up`)."""
-    ip = subprocess.run(["kubectl", "-n", "airflow", "get", "svc", "airflow-api-server", "-o",
-                         "jsonpath={.status.loadBalancer.ingress[0].ip}"], capture_output=True, text=True).stdout.strip()
-    if not ip:
-        print("::warning::Airflow sin IP pública: sin capturas de Airflow")
+    """Capturas de la UI de Airflow 3 (Container Apps; usuario admin con la clave de Key Vault, solo durante `up`)."""
+    url = os.getenv("AIRFLOW_URL")
+    if not url:
+        print("::warning::sin AIRFLOW_URL: sin capturas de Airflow")
         return
-    js = ROOT / "scripts/render/airflow_ui.js"
-    subprocess.run(["node", str(js), f"http://{ip}:8080", str(OUT)], check=False)
+    sys.path.insert(0, str(ROOT / "scripts/plataforma"))
+    from airflow_api import clave
+    subprocess.run(["node", str(ROOT / "scripts/render/airflow_ui.js"), url, str(OUT)], check=False,
+                   env={**os.environ, "AIRFLOW_PASS": clave()})
 
 
 def recursos_azure() -> Path:

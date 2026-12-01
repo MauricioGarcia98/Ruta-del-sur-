@@ -41,7 +41,7 @@ resource "azurerm_resource_group" "main" {
 
 # ---------------------------------------------------------------- secretos generados (quedan en Key Vault)
 resource "random_password" "p" {
-  for_each = toset(["pg-admin", "sql-admin", "admin-token", "la-client-secret", "rs-api-key", "my-api-key"])
+  for_each = toset(["pg-admin", "sql-admin", "admin-token", "la-client-secret", "rs-api-key", "my-api-key", "airflow-admin"])
   length   = 28
   special  = false
 }

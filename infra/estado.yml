@@ -7,3 +7,4 @@ accion: up
 # última orden: 2026-12-01T12:01Z (up confirmado por el usuario: levantar todo y sacar capturas)
 # reintento: 2026-12-01T12:03Z (arreglo del shell de los pasos)
 # reintento: 2026-12-01T12:12Z (AKS con B4s_v2; los pasos se frenan ante una falla)
+# reintento: 2026-12-01T12:21Z (Airflow en Container Apps por cuota de VMs 0; fallback de Lakeflow Connect)

@@ -43,7 +43,7 @@ Y crear el environment **`azure`** (Settings → Environments).
 
 1. Seed determinístico (escenario revelado, fecha de corte fija).
 2. Terraform: resource group, Postgres Flexible (WAL lógico), Azure SQL serverless (CDC), Event Hubs, ADLS con SFTP,
-   Key Vault, Container Apps (APIs simuladas), AKS + Airflow (Helm), Databricks premium, Unity Catalog (storage
+   Key Vault, Container Apps (APIs simuladas y Airflow 3 standalone), Databricks premium, Unity Catalog (storage
    credential, external locations, 3 catálogos, esquemas, volúmenes, grupos, warehouse, secretos).
 3. Carga de fuentes: OMS a Postgres, WMS a SQL Server, portales por SFTP, PDF al contenedor de documentos, GPS a Event Hubs.
 4. Lakeflow Connect: conexiones de UC + gateway + ingesta para OMS y WMS.

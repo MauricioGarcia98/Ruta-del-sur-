@@ -1,72 +1,134 @@
-"""Opera Airflow en AKS desde el workflow `up` (con kubectl exec: no expone la API ni guarda claves).
+"""Opera Airflow 3 (Container Apps) desde el workflow `up` con su API REST.
 
-    python scripts/plataforma/airflow_api.py backfill --esperar
-      → despausa los DAGs, crea un backfill de los 8 portales para los ÚLTIMOS días (el histórico ya lo cargó
-        scripts/upload_landing.py con el mismo código de normalización: 330 días × 8 DAGs en un nodo serían horas),
-        espera que terminen y que el orquestador (disparado por Assets) termine en verde.
+    python scripts/plataforma/airflow_api.py backfill --esperar --dias 7
+      → espera que Airflow responda, despausa los DAGs, crea un backfill de los 8 portales para los ÚLTIMOS días (el
+        histórico lo carga scripts/upload_landing.py con el mismo código de normalización), dispara reclamos y datos
+        públicos, y espera que terminen los portales y el orquestador (disparado por Assets).
+
+Autenticación: usuario `admin` del simple auth manager; la clave está en Key Vault (airflow-admin-pass) o en
+AIRFLOW_ADMIN_PASS. URL: AIRFLOW_URL (salida de Terraform).
 """
 
 from __future__ import annotations
 
 import argparse
-import json
 import os
 import subprocess
 import time
+from datetime import date, timedelta
 
-NS = "airflow"
+import httpx
+
 DAGS_PORTALES = [f"portal_{t}" for t in ["TN", "CL", "EP", "LA", "RS", "MY", "FC", "ED"]]
+OTROS = ["reclamos_mensajeria", "datos_publicos", "orquestador"]
 
 
-def airflow(*args: str) -> str:
-    pod = subprocess.check_output(["kubectl", "-n", NS, "get", "pods", "-l", "component=scheduler", "-o",
-                                   "jsonpath={.items[0].metadata.name}"], text=True).strip()
-    return subprocess.check_output(["kubectl", "-n", NS, "exec", pod, "-c", "scheduler", "--", "airflow", *args], text=True)
+class Airflow:
+    def __init__(self, base: str, password: str):
+        self.base = base.rstrip("/")
+        self.c = httpx.Client(timeout=60)
+        self.password = password
+        self.token = ""
+
+    def login(self) -> None:
+        r = self.c.post(f"{self.base}/auth/token", json={"username": "admin", "password": self.password})
+        r.raise_for_status()
+        self.token = r.json()["access_token"]
+
+    def req(self, method: str, path: str, **kw) -> httpx.Response:
+        for intento in range(2):
+            r = self.c.request(method, f"{self.base}/api/v2{path}", headers={"Authorization": f"Bearer {self.token}"}, **kw)
+            if r.status_code == 401 and intento == 0:
+                self.login()
+                continue
+            return r
+        return r
+
+    def esperar_listo(self, dags: list[str], minutos: int = 20) -> None:
+        fin = time.time() + minutos * 60
+        while time.time() < fin:
+            try:
+                if self.c.get(f"{self.base}/api/v2/monitor/health").status_code == 200:
+                    self.login()
+                    faltan = [d for d in dags if self.req("GET", f"/dags/{d}").status_code != 200]
+                    if not faltan:
+                        return
+                    print(f"esperando que se parseen: {faltan}")
+            except httpx.HTTPError as e:
+                print(f"Airflow todavía no responde ({type(e).__name__})")
+            time.sleep(20)
+        raise SystemExit("Airflow no quedó listo a tiempo")
+
+    def despausar(self, dag: str) -> None:
+        self.req("PATCH", f"/dags/{dag}", json={"is_paused": False}).raise_for_status()
+
+    def backfill(self, dag: str, desde: str, hasta: str) -> None:
+        r = self.req("POST", "/backfills", json={"dag_id": dag, "from_date": f"{desde}T00:00:00Z", "to_date": f"{hasta}T23:59:59Z",
+                                                 "run_backwards": False, "dag_run_conf": {}, "reprocess_behavior": "none",
+                                                 "max_active_runs": 3})
+        if r.status_code >= 400:
+            raise SystemExit(f"backfill {dag}: {r.status_code} {r.text[:300]}")
+
+    def disparar(self, dag: str) -> None:
+        r = self.req("POST", f"/dags/{dag}/dagRuns", json={"logical_date": None})
+        if r.status_code >= 400:
+            raise SystemExit(f"trigger {dag}: {r.status_code} {r.text[:300]}")
+
+    def corridas(self, dag: str) -> list[dict]:
+        r = self.req("GET", f"/dags/{dag}/dagRuns", params={"order_by": "-run_after", "limit": 100})
+        r.raise_for_status()
+        return r.json().get("dag_runs", [])
 
 
-def credenciales() -> None:
-    subprocess.run(["az", "aks", "get-credentials", "-g", os.environ["RG"], "-n", os.environ["AKS"], "--overwrite-existing"], check=True)
+def clave() -> str:
+    if os.getenv("AIRFLOW_ADMIN_PASS"):
+        return os.environ["AIRFLOW_ADMIN_PASS"]
+    v = subprocess.check_output(["az", "keyvault", "secret", "show", "--vault-name", os.environ["KEY_VAULT"], "-n", "airflow-admin-pass",
+                                 "--query", "value", "-o", "tsv"], text=True).strip()
+    if os.getenv("GITHUB_ACTIONS"):
+        print(f"::add-mask::{v}")
+    return v
 
 
-def corridas(dag: str) -> list[dict]:
-    return json.loads(airflow("dags", "list-runs", dag, "-o", "json") or "[]")
-
-
-def backfill(esperar: bool, desde: str, hasta: str) -> None:
-    for d in DAGS_PORTALES + ["reclamos_mensajeria", "datos_publicos", "orquestador"]:
-        airflow("dags", "unpause", d)
-    for d in DAGS_PORTALES:
-        airflow("backfill", "create", "--dag-id", d, "--from-date", desde, "--to-date", hasta, "--max-active-runs", "3")
+def backfill(af: Airflow, desde: str, hasta: str, esperar: bool, portales: list[str]) -> None:
+    af.esperar_listo(portales + OTROS)
+    for d in portales + OTROS:
+        af.despausar(d)
+    for d in portales:
+        af.backfill(d, desde, hasta)
         print(f"backfill creado: {d} {desde} → {hasta}")
-    airflow("dags", "trigger", "reclamos_mensajeria")
-    airflow("dags", "trigger", "datos_publicos")
+    for d in ["reclamos_mensajeria", "datos_publicos"]:
+        af.disparar(d)
     if not esperar:
         return
-    for _ in range(240):  # hasta 2 h
-        pendientes = {d: sum(r["state"] in ("queued", "running") for r in corridas(d)) for d in DAGS_PORTALES}
-        fallidas = {d: sum(r["state"] == "failed" for r in corridas(d)) for d in DAGS_PORTALES}
-        print(f"pendientes {sum(pendientes.values())} · fallidas {sum(fallidas.values())}")
-        if not any(pendientes.values()):
+    fin = time.time() + 2 * 3600
+    while time.time() < fin:
+        estados = {d: [r["state"] for r in af.corridas(d)] for d in portales}
+        pend = sum(s in ("queued", "running") for v in estados.values() for s in v)
+        fall = sum(s == "failed" for v in estados.values() for s in v)
+        ok = sum(s == "success" for v in estados.values() for s in v)
+        print(f"portales: {ok} ok · {pend} pendientes · {fall} fallidas")
+        if pend == 0 and ok + fall > 0:
             break
         time.sleep(30)
-    for _ in range(120):
-        r = corridas("orquestador")
+    while time.time() < fin:
+        r = af.corridas("orquestador")
         if r and r[0]["state"] in ("success", "failed"):
             print(f"orquestador: {r[0]['state']}")
             if r[0]["state"] == "failed":
-                raise SystemExit("el orquestador falló (ver diagnóstico)")
+                raise SystemExit("el orquestador falló (ver la UI de Airflow / diagnóstico)")
             return
         time.sleep(30)
+    raise SystemExit("timeout esperando a Airflow")
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("accion", choices=["backfill"])
     ap.add_argument("--esperar", action="store_true")
-    ap.add_argument("--dias", type=int, default=7, help="días hacia atrás desde la fecha de corte")
+    ap.add_argument("--dias", type=int, default=7)
     ap.add_argument("--hasta", default=os.getenv("SIM_HASTA", "2026-11-28"))
+    ap.add_argument("--portales", default=",".join(DAGS_PORTALES))
     a = ap.parse_args()
-    from datetime import date, timedelta
     desde = (date.fromisoformat(a.hasta) - timedelta(days=a.dias)).isoformat()
-    credenciales()
-    backfill(a.esperar, desde, a.hasta)
+    backfill(Airflow(os.environ["AIRFLOW_URL"], clave()), desde, a.hasta, a.esperar, a.portales.split(","))

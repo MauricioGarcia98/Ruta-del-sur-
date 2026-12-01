@@ -84,6 +84,11 @@ jobs:
           subscription-id: ${{ env.AZURE_SUBSCRIPTION_ID }}
 
       # ------------------------------------------------------------------ UP
+      - name: "0. Cuotas de la suscripción (diagnóstico: VMs, Container Apps)"
+        if: success() && (steps.q.outputs.accion == 'up')
+        run: |
+          az vm list-usage -l eastus2 -o table --query "[?limit > \`0\` && contains(name.value, 'Family') || name.value=='cores'].{familia:name.value, uso:currentValue, limite:limit}" || true
+
       - name: "1. La empresa: 11 meses de operación (escenario revelado si existe, determinístico)"
         if: success() && (steps.q.outputs.accion == 'up')
         run: python -m simulador.run seed --escenario auto --reset
@@ -111,19 +116,22 @@ jobs:
 
       - name: "5. Bundle: pipelines Lakeflow, jobs (dbt, IA de documentos), Metric Views, dashboard, app, Lakebase"
         if: success() && (steps.q.outputs.accion == 'up')
-        run: databricks bundle deploy -t dev --var warehouse_id=$DATABRICKS_WAREHOUSE_ID --var eventhubs_namespace=$EVENTHUBS_NAMESPACE
+        run: databricks bundle deploy -t dev --var warehouse_id=$DATABRICKS_WAREHOUSE_ID --var eventhubs_namespace=$EVENTHUBS_NAMESPACE --var modo_fuentes=${MODO_FUENTES:-conectores}
 
       - name: "6. Histórico masivo a la landing (mismo código que Airflow): GPS, maestros, portales, datos públicos"
         if: success() && (steps.q.outputs.accion == 'up')
-        run: python scripts/upload_landing.py --cat-operaciones $CAT_OPERACIONES --cat-finanzas $CAT_FINANZAS --solo sistemas/gps,sistemas/maestros,portales_norm,publicos
+        run: |
+          SOLO=sistemas/gps,sistemas/maestros,portales_norm,publicos
+          [ "${MODO_FUENTES:-conectores}" = "archivos" ] && SOLO=$SOLO,sistemas/oms,sistemas/wms
+          python scripts/upload_landing.py --cat-operaciones $CAT_OPERACIONES --cat-finanzas $CAT_FINANZAS --solo $SOLO
 
-      - name: "7. Airflow orquesta los últimos días: portales (SFTP/API/mail) → landing → pipeline → IA → dbt (Cosmos) → calidad"
+      - name: "7. Airflow (Container Apps) orquesta los últimos días: portales (SFTP/API/mail) → landing → pipeline → IA → dbt (Cosmos) → calidad"
         if: success() && (steps.q.outputs.accion == 'up')
         run: python scripts/plataforma/airflow_api.py backfill --esperar --dias 7 || echo "::warning::Airflow con fallas (sigue el bootstrap)"
 
       - name: "8. Bootstrap: pipeline, IA de documentos, dbt, funciones de UC, Metric Views, gobierno, calidad"
         if: success() && (steps.q.outputs.accion == 'up')
-        run: databricks bundle run rutas_bootstrap -t dev --var warehouse_id=$DATABRICKS_WAREHOUSE_ID --var eventhubs_namespace=$EVENTHUBS_NAMESPACE
+        run: databricks bundle run rutas_bootstrap -t dev --var warehouse_id=$DATABRICKS_WAREHOUSE_ID --var eventhubs_namespace=$EVENTHUBS_NAMESPACE --var modo_fuentes=${MODO_FUENTES:-conectores}
 
       - name: "9. Agentes (Genie de operaciones, contratos y reclamos): desplegar, evaluar (MLflow), proponer reclamos y app"
         if: success() && (contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion))

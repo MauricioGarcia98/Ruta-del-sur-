@@ -93,7 +93,7 @@ def conexiones(w: WorkspaceClient) -> None:
         print(f"conexión {nombre} ({tipo.value})")
 
 
-def lakeflow_connect(w: WorkspaceClient) -> None:
+def lakeflow_connect(w: WorkspaceClient) -> bool:
     from databricks.sdk.service import pipelines as P
     existentes = {p.name: p.pipeline_id for p in w.pipelines.list_pipelines()}
     fuentes = [  # (conexión, base, esquema, tabla origen, tabla destino)
@@ -116,8 +116,31 @@ def lakeflow_connect(w: WorkspaceClient) -> None:
                     destination_schema="bronze", destination_table=destino,
                     table_configuration=P.TableSpecificConfig(scd_type=P.TableSpecificConfigScdType.SCD_TYPE_2)))]))
             existentes[ing_name] = ing.pipeline_id
-        w.pipelines.start_update(existentes[ing_name])
         print(f"Lakeflow Connect {db}: gateway {existentes[gw_name]} · ingesta {existentes[ing_name]}")
+        if not esperar_gateway(w, existentes[gw_name]):
+            return False
+        w.pipelines.start_update(existentes[ing_name])
+    return True
+
+
+def esperar_gateway(w: WorkspaceClient, pid: str, minutos: int = 25) -> bool:
+    """El gateway usa cómputo clásico (consume cuota de VMs de la suscripción). Si no arranca, se informa la causa."""
+    fin = time.time() + minutos * 60
+    while time.time() < fin:
+        p = w.pipelines.get(pid)
+        ult = (p.latest_updates or [None])[0]
+        estado = ult.state.value if ult and ult.state else ""
+        if estado == "RUNNING":
+            return True
+        if estado in ("FAILED", "CANCELED"):
+            for e in w.pipelines.list_pipeline_events(pid, max_results=50):
+                if e.level and e.level.value == "ERROR":
+                    print(f"::warning::gateway sin cómputo: {e.message[:300]}")
+                    break
+            return False
+        time.sleep(30)
+    print("::warning::el gateway no llegó a RUNNING a tiempo")
+    return False
 
 
 def system_tables(w: WorkspaceClient) -> None:
@@ -197,7 +220,15 @@ def demo_user(w: WorkspaceClient) -> str:
 
 def setup(w: WorkspaceClient) -> None:
     conexiones(w)
-    lakeflow_connect(w)
+    ok = False
+    try:
+        ok = lakeflow_connect(w)
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning::Lakeflow Connect no disponible: {str(e)[:300]}")
+    # Sin gateway (p. ej. cuota de VMs 0 en la suscripción): el mismo log de CDC llega como archivos y lo aplica AUTO CDC
+    modo = "conectores" if ok else "archivos"
+    print(f"modo de fuentes: {modo}")
+    gh_env("MODO_FUENTES", modo)
     system_tables(w)
     if os.getenv("AZURE_DOMAIN"):
         print(f"usuario de capturas: {demo_user(w)}")
