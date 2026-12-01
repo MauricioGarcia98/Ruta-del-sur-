@@ -5,3 +5,4 @@
 #   down         borrar todo (Azure queda en cero)
 accion: up
 # última orden: 2026-12-01T12:01Z (up confirmado por el usuario: levantar todo y sacar capturas)
+# reintento: 2026-12-01T12:03Z (arreglo del shell de los pasos)

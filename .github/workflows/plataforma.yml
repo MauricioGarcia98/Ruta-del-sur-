@@ -27,7 +27,7 @@ concurrency: plataforma
 # para poder diagnosticar una corrida sin acceso a los logs de Actions.
 defaults:
   run:
-    shell: bash -c 'set -o pipefail; mkdir -p "$GITHUB_WORKSPACE/estado"; echo "=== $GITHUB_ACTION" >> "$GITHUB_WORKSPACE/estado/plataforma.log"; bash --noprofile --norc -eo pipefail "$1" 2>&1 | tee -a "$GITHUB_WORKSPACE/estado/plataforma.log"' _ {0}
+    shell: bash scripts/plataforma/paso.sh {0}
 
 jobs:
   plataforma:
