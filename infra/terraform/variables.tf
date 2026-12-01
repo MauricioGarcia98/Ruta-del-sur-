@@ -65,3 +65,15 @@ variable "aks_vm_size" {
   type        = string
   default     = "Standard_B4s_v2" # la suscripción solo permite B-series v2 en eastus2 (error real del primer up)
 }
+
+variable "location_fuentes" {
+  description = "Región de las bases simuladas (Postgres, Azure SQL). Las suscripciones de prueba restringen regiones: ver la acción `regiones`"
+  type        = string
+  default     = ""
+}
+
+variable "pg_sku" {
+  description = "SKU de Postgres Flexible (B_Standard_B1ms es el más barato; si la región no lo ofrece, GP_Standard_D2ds_v4)"
+  type        = string
+  default     = "B_Standard_B1ms"
+}

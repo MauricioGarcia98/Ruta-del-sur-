@@ -12,7 +12,7 @@ on:
     inputs:
       accion:
         type: choice
-        options: [up, capturas, diagnostico, down]
+        options: [up, capturas, diagnostico, regiones, down]
         default: up
   push:
     paths: [infra/estado.yml]
@@ -84,10 +84,9 @@ jobs:
           subscription-id: ${{ env.AZURE_SUBSCRIPTION_ID }}
 
       # ------------------------------------------------------------------ UP
-      - name: "0. Cuotas de la suscripción (diagnóstico: VMs, Container Apps)"
-        if: success() && (steps.q.outputs.accion == 'up')
-        run: |
-          az vm list-usage -l eastus2 -o table --query "[?limit > \`0\` && contains(name.value, 'Family') || name.value=='cores'].{familia:name.value, uso:currentValue, limite:limit}" || true
+      - name: "0. Regiones: qué permite la suscripción (solo lectura, no crea nada)"
+        if: success() && contains(fromJSON('["up","regiones"]'), steps.q.outputs.accion)
+        run: bash scripts/plataforma/regiones.sh
 
       - name: "1. La empresa: 11 meses de operación (escenario revelado si existe, determinístico)"
         if: success() && (steps.q.outputs.accion == 'up')

@@ -29,7 +29,8 @@ else
   export ARM_USE_CLI=true
 fi
 export TF_VAR_prefix="$PREFIX" TF_VAR_location="$LOCATION" TF_VAR_budget_email="${BUDGET_EMAIL:-}" \
-       TF_VAR_notification_email="${NOTIFICATION_EMAIL:-}" TF_VAR_airflow_en_aks="${AIRFLOW_EN_AKS:-false}"
+       TF_VAR_notification_email="${NOTIFICATION_EMAIL:-}" TF_VAR_airflow_en_aks="${AIRFLOW_EN_AKS:-false}" \
+       TF_VAR_location_fuentes="${LOCATION_FUENTES:-}" TF_VAR_pg_sku="${PG_SKU:-B_Standard_B1ms}"
 
 state_storage() {
   for rp in Microsoft.App Microsoft.ContainerRegistry Microsoft.OperationalInsights Microsoft.ManagedIdentity \

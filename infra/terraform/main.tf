@@ -28,9 +28,10 @@ provider "azurerm" {
 data "azurerm_client_config" "current" {}
 
 locals {
-  suffix = substr(md5("${var.prefix}${data.azurerm_client_config.current.subscription_id}"), 0, 5)
-  short  = substr(var.prefix, 0, 10)
-  tags   = { proyecto = "rutas-del-sur", gestionado_por = "terraform" }
+  suffix         = substr(md5("${var.prefix}${data.azurerm_client_config.current.subscription_id}"), 0, 5)
+  short          = substr(var.prefix, 0, 10)
+  region_fuentes = var.location_fuentes == "" ? var.location : var.location_fuentes
+  tags           = { proyecto = "rutas-del-sur", gestionado_por = "terraform" }
 }
 
 resource "azurerm_resource_group" "main" {

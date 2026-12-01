@@ -6,11 +6,11 @@
 resource "azurerm_postgresql_flexible_server" "oms" {
   name                          = "psql-${local.short}-${local.suffix}"
   resource_group_name           = azurerm_resource_group.main.name
-  location                      = azurerm_resource_group.main.location
+  location                      = local.region_fuentes
   version                       = "16"
   administrator_login           = "rdsadmin"
   administrator_password        = random_password.p["pg-admin"].result
-  sku_name                      = "B_Standard_B1ms" # el más chico: alcanza para el OMS simulado
+  sku_name                      = var.pg_sku # el más chico disponible en la región
   storage_mb                    = 32768
   public_network_access_enabled = true
   tags                          = local.tags
@@ -48,7 +48,7 @@ resource "azurerm_postgresql_flexible_server_firewall_rule" "abierto" {
 resource "azurerm_mssql_server" "wms" {
   name                         = "sql-${local.short}-${local.suffix}"
   resource_group_name          = azurerm_resource_group.main.name
-  location                     = azurerm_resource_group.main.location
+  location                     = local.region_fuentes
   version                      = "12.0"
   administrator_login          = "rdsadmin"
   administrator_login_password = random_password.p["sql-admin"].result

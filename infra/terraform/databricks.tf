@@ -78,11 +78,12 @@ resource "databricks_external_location" "documentos" {
 }
 
 resource "databricks_catalog" "dominio" {
-  for_each      = local.dominios
-  name          = "rds_${each.key}_${var.entorno}"
-  storage_root  = "${local.lake_url}/${each.key}_${var.entorno}"
-  comment       = each.value.descripcion
-  owner         = databricks_group.g[each.value.dueno].display_name
+  for_each     = local.dominios
+  name         = "rds_${each.key}_${var.entorno}"
+  storage_root = "${local.lake_url}/${each.key}_${var.entorno}"
+  comment      = each.value.descripcion
+  # Dueño: la identidad que despliega. Los grupos creados en el workspace son "locales" y Unity Catalog no los acepta
+  # como principales (error real del primer up): los dueños por dominio requieren grupos de CUENTA (ver docs/plataforma.md).
   force_destroy = true
   properties    = { dominio = each.key, entorno = var.entorno }
   depends_on    = [databricks_external_location.lake]
@@ -129,23 +130,15 @@ resource "databricks_volume" "documentos" {
   comment          = "Contratos, adendas y facturas en PDF (\"SharePoint\" simulado)"
 }
 
-# Permisos por dominio (lo fino — ABAC por tags, row filters — está en src/sql/gobierno/)
+# Permisos: Airflow (service principal, que Unity Catalog sí reconoce) escribe la landing y lee lo que orquesta.
+# Los permisos a grupos por dominio quedan en src/sql/gobierno (sentencias @opcional: requieren grupos de cuenta).
 resource "databricks_grants" "catalogo" {
   for_each = local.dominios
   catalog  = databricks_catalog.dominio[each.key].name
   grant {
-    principal  = "data_engineers"
-    privileges = ["ALL_PRIVILEGES"]
+    principal  = databricks_service_principal.airflow.application_id
+    privileges = each.key == "operaciones" ? ["ALL_PRIVILEGES"] : ["USE_CATALOG", "USE_SCHEMA", "SELECT", "READ_VOLUME"]
   }
-  grant {
-    principal  = each.value.dueno
-    privileges = ["USE_CATALOG", "USE_SCHEMA", "SELECT", "MODIFY", "CREATE_TABLE", "CREATE_FUNCTION", "EXECUTE"]
-  }
-  grant {
-    principal  = "directorio"
-    privileges = ["USE_CATALOG", "USE_SCHEMA", "SELECT"]
-  }
-  depends_on = [databricks_group.g]
 }
 
 # ---------------------------------------------------------------- secretos (copia de Key Vault)
