@@ -6,37 +6,37 @@ Downloading cpython-3.12.16-linux-x86_64-gnu (download) (33.1MiB)
 Using CPython 3.12.16
 Creating virtual environment at: .venv
 Activate with: .venv/bin/activate
-Resolved 125 packages in 1.09s
+Resolved 125 packages in 972ms
    Building rutas-del-sur @ file:///home/runner/work/Ruta-del-sur-/Ruta-del-sur-
-Downloading pymssql (3.1MiB)
-Downloading psycopg-binary (3.7MiB)
-Downloading sqlalchemy (4.5MiB)
-Downloading cryptography (4.5MiB)
-Downloading reportlab (1.9MiB)
-Downloading numpy (15.0MiB)
-Downloading scipy (33.7MiB)
-Downloading databricks-sdk (1.3MiB)
 Downloading fonttools (6.4MiB)
-Downloading scikit-learn (8.7MiB)
-Downloading pyarrow (52.5MiB)
-Downloading pillow (6.8MiB)
-Downloading tik***
-Downloading aiohttp (1.8MiB)
-Downloading pandas (11.5MiB)
+Downloading numpy (15.0MiB)
 Downloading mlflow-skinny (4.2MiB)
-Downloading pynacl (1.3MiB)
-Downloading kiwisolver (1.4MiB)
+Downloading pillow (6.8MiB)
 Downloading matplotlib (9.4MiB)
-Downloading mlflow-tracing (2.0MiB)
-Downloading mlflow (12.0MiB)
+Downloading pyarrow (52.5MiB)
 Downloading pydantic-core (2.2MiB)
+Downloading kiwisolver (1.4MiB)
+Downloading databricks-sdk (1.3MiB)
+Downloading psycopg-binary (3.7MiB)
+Downloading pynacl (1.3MiB)
+Downloading reportlab (1.9MiB)
+Downloading mlflow-tracing (2.0MiB)
 Downloading botocore (16.5MiB)
+Downloading tik***
+Downloading pandas (11.5MiB)
+Downloading scikit-learn (8.7MiB)
+Downloading aiohttp (1.8MiB)
+Downloading scipy (33.7MiB)
+Downloading cryptography (4.5MiB)
+Downloading sqlalchemy (4.5MiB)
+Downloading mlflow (12.0MiB)
+Downloading pymssql (3.1MiB)
  Downloaded tik*** pynacl
- Downloaded kiwisolver
  Downloaded databricks-sdk
+ Downloaded kiwisolver
  Downloaded aiohttp
- Downloaded mlflow-tracing
  Downloaded reportlab
+ Downloaded mlflow-tracing
  Downloaded pydantic-core
  Downloaded pymssql
  Downloaded psycopg-binary
@@ -45,17 +45,17 @@ Downloading botocore (16.5MiB)
  Downloaded cryptography
  Downloaded fonttools
  Downloaded pillow
- Downloaded matplotlib
  Downloaded scikit-learn
+ Downloaded matplotlib
  Downloaded mlflow
- Downloaded numpy
  Downloaded pandas
+ Downloaded numpy
  Downloaded botocore
  Downloaded scipy
- Downloaded pyarrow
       Built rutas-del-sur @ file:///home/runner/work/Ruta-del-sur-/Ruta-del-sur-
-Prepared 125 packages in 1.87s
-Installed 125 packages in 778ms
+ Downloaded pyarrow
+Prepared 125 packages in 1.08s
+Installed 125 packages in 573ms
  + aiohappyeyeballs==2.7.1
  + aiohttp==3.14.5
  + aiosignal==1.4.0
@@ -187,12 +187,12 @@ Installing dependencies...
 Switching to root user to install dependencies...
 Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
 Get:6 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease [3964 B]
+Get:7 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [192 kB]
+Get:8 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [178 kB]
 Hit:2 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
 Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
 Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
 Get:5 http://azure.archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
-Get:7 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [192 kB]
-Get:8 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [178 kB]
 Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [932 kB]
 Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [207 kB]
 Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [404 kB]
@@ -205,7 +205,7 @@ Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3
 Get:18 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [75.0 kB]
 Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted amd64v3 Packages [618 kB]
 Get:20 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [128 kB]
-Fetched 5216 kB in 1s (5261 kB/s)
+Fetched 5216 kB in 1s (3632 kB/s)
 Reading package lists...
 Reading package lists...
 Building dependency tree...
@@ -274,704 +274,84 @@ Need to get 22.3 MB of archives.
 After this operation, 80.2 MB of additional disk space will be used.
 Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
 Get:2 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-ipafont-gothic all 00303-23ubuntu1 [3703 kB]
+Ign:2 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-ipafont-gothic all 00303-23ubuntu1
 Get:3 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 fonts-freefont-ttf all 20211204+svn4273-4build1 [5656 kB]
+Ign:3 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 fonts-freefont-ttf all 20211204+svn4273-4build1
 Get:4 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-tlwg-loma-otf all 1:0.7.3-1build1 [106 kB]
 Get:5 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-unifont all 1:16.0.04-1build1 [3169 kB]
-Get:6 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-wqy-zenhei all 0.9.45-8build1 [7863 kB]
+Ign:5 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-unifont all 1:16.0.04-1build1
+Ign:6 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-wqy-zenhei all 0.9.45-8build1
 Get:7 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libasound2t64 amd64 1.2.15.3-1ubuntu1.2 [418 kB]
 Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libasound2-data all 1.2.15.3-1ubuntu1.2 [19.7 kB]
 Get:9 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-encodings all 1:1.0.5-0ubuntu3 [576 kB]
 Get:10 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-utils amd64 1:7.7+7build1 [97.3 kB]
 Get:11 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-cyrillic all 1:1.0.5+nmu1build1 [384 kB]
 Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-scalable all 1:1.0.3-1.3build1 [304 kB]
-Fetched 22.3 MB in 6s (3948 kB/s)
-Selecting previously unselected package fonts-ipafont-gothic.
-(Reading database ... 
-(Reading database ... 5%
-(Reading database ... 10%
-(Reading database ... 15%
-(Reading database ... 20%
-(Reading database ... 25%
-(Reading database ... 30%
-(Reading database ... 35%
-(Reading database ... 40%
-(Reading database ... 45%
-(Reading database ... 50%
-(Reading database ... 55%
-(Reading database ... 60%
-(Reading database ... 65%
-(Reading database ... 70%
-(Reading database ... 75%
-(Reading database ... 80%
-(Reading database ... 85%
-(Reading database ... 90%
-(Reading database ... 95%
-(Reading database ... 100%
-(Reading database ... 214389 files and directories currently installed.)
-Preparing to unpack .../00-fonts-ipafont-gothic_00303-23ubuntu1_all.deb ...
-Unpacking fonts-ipafont-gothic (00303-23ubuntu1) ...
-Selecting previously unselected package fonts-freefont-ttf.
-Preparing to unpack .../01-fonts-freefont-ttf_20211204+svn4273-4build1_all.deb ...
-Unpacking fonts-freefont-ttf (20211204+svn4273-4build1) ...
-Selecting previously unselected package fonts-tlwg-loma-otf.
-Preparing to unpack .../02-fonts-tlwg-loma-otf_1%3a0.7.3-1build1_all.deb ...
-Unpacking fonts-tlwg-loma-otf (1:0.7.3-1build1) ...
-Selecting previously unselected package fonts-unifont.
-Preparing to unpack .../03-fonts-unifont_1%3a16.0.04-1build1_all.deb ...
-Unpacking fonts-unifont (1:16.0.04-1build1) ...
-Selecting previously unselected package fonts-wqy-zenhei.
-Preparing to unpack .../04-fonts-wqy-zenhei_0.9.45-8build1_all.deb ...
-Unpacking fonts-wqy-zenhei (0.9.45-8build1) ...
-Preparing to unpack .../05-libasound2t64_1.2.15.3-1ubuntu1.2_amd64v3.deb ...
-Unpacking libasound2t64:amd64 (1.2.15.3-1ubuntu1.2) over (1.2.15.3-1ubuntu1.1) ...
-Preparing to unpack .../06-libasound2-data_1.2.15.3-1ubuntu1.2_all.deb ...
-Unpacking libasound2-data (1.2.15.3-1ubuntu1.2) over (1.2.15.3-1ubuntu1.1) ...
-Selecting previously unselected package xfonts-encodings.
-Preparing to unpack .../07-xfonts-encodings_1%3a1.0.5-0ubuntu3_all.deb ...
-Unpacking xfonts-encodings (1:1.0.5-0ubuntu3) ...
-Selecting previously unselected package xfonts-utils.
-Preparing to unpack .../08-xfonts-utils_1%3a7.7+7build1_amd64v3.deb ...
-Unpacking xfonts-utils (1:7.7+7build1) ...
-Selecting previously unselected package xfonts-cyrillic.
-Preparing to unpack .../09-xfonts-cyrillic_1%3a1.0.5+nmu1build1_all.deb ...
-Unpacking xfonts-cyrillic (1:1.0.5+nmu1build1) ...
-Selecting previously unselected package xfonts-scalable.
-Preparing to unpack .../10-xfonts-scalable_1%3a1.0.3-1.3build1_all.deb ...
-Unpacking xfonts-scalable (1:1.0.3-1.3build1) ...
-Setting up fonts-wqy-zenhei (0.9.45-8build1) ...
-Setting up fonts-freefont-ttf (20211204+svn4273-4build1) ...
-Setting up libasound2-data (1.2.15.3-1ubuntu1.2) ...
-Setting up libasound2t64:amd64 (1.2.15.3-1ubuntu1.2) ...
-Setting up fonts-tlwg-loma-otf (1:0.7.3-1build1) ...
-Setting up xfonts-encodings (1:1.0.5-0ubuntu3) ...
-Setting up fonts-ipafont-gothic (00303-23ubuntu1) ...
-update-alternatives: using /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf to provide /usr/share/fonts/truetype/fonts-japanese-gothic.ttf (fonts-japanese-gothic.ttf) in auto mode
-Setting up fonts-unifont (1:16.0.04-1build1) ...
-Setting up xfonts-utils (1:7.7+7build1) ...
-Setting up xfonts-cyrillic (1:1.0.5+nmu1build1) ...
-Setting up xfonts-scalable (1:1.0.3-1.3build1) ...
-Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
-Processing triggers for man-db (2.13.1-1build1) ...
-Not building database; man-db/auto-update is not 'true'.
-Processing triggers for fontconfig (2.17.1-3ubuntu1) ...
-
-Running kernel seems to be up-to-date.
-
-Restarting services...
-
-Service restarts being deferred:
- systemctl restart hosted-compute-agent.service
-
-No containers need to be restarted.
-
-No user sessions are running outdated binaries.
-
-No VM guests are running outdated hypervisor (qemu) binaries on this host.
-Downloading Chromium 131.0.6778.33 (playwright build v1148) from https://playwright.azureedge.net/builds/chromium/1148/chromium-linux.zip
-|                                                                                |   0% of 161.3 MiB
-|■■■■■■■■                                                                        |  10% of 161.3 MiB
-|■■■■■■■■■■■■■■■■                                                                |  20% of 161.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 161.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 161.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 161.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 161.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 161.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 161.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 161.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 161.3 MiB
-Chromium 131.0.6778.33 (playwright build v1148) downloaded to /home/runner/.cache/ms-playwright/chromium-1148
-Downloading FFMPEG playwright build v1010 from https://playwright.azureedge.net/builds/ffmpeg/1010/ffmpeg-linux.zip
-|                                                                                |   0% of 2.3 MiB
-|■■■■■■■■                                                                        |  10% of 2.3 MiB
-|■■■■■■■■■■■■■■■■                                                                |  20% of 2.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 2.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 2.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 2.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 2.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 2.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.3 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.3 MiB
-FFMPEG playwright build v1010 downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1010
-Downloading Chromium Headless Shell 131.0.6778.33 (playwright build v1148) from https://playwright.azureedge.net/builds/chromium/1148/chromium-headless-shell-linux.zip
-|                                                                                |   0% of 100.9 MiB
-|■■■■■■■■                                                                        |  10% of 100.9 MiB
-|■■■■■■■■■■■■■■■■                                                                |  20% of 100.9 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 100.9 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 100.9 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 100.9 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 100.9 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 100.9 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 100.9 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 100.9 MiB
-|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 100.9 MiB
-Chromium Headless Shell 131.0.6778.33 (playwright build v1148) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1148
-=== __run_3
-simulación: 157,970 órdenes · 154,503 entregas · 869,628 eventos GPS · 80 facturas · 1,777 reclamos (10s) — escenario ciego
-→ /home/runner/work/Ruta-del-sur-/Ruta-del-sur-/data/sim (44s)
-=== __run_4
-==> Storage del estado (rg-rutasdelsur-tfstate / strutasdelsutfa1f1e)
-[0m[1mInitializing the backend...[0m
-[0m[32m
-Successfully configured the backend "azurerm"! Terraform will automatically
-use this backend unless the backend configuration changes.[0m
-[0m[1mInitializing provider plugins...[0m
-- Reusing previous version of hashicorp/helm from the dependency lock file
-- Reusing previous version of hashicorp/time from the dependency lock file
-- Reusing previous version of hashicorp/azurerm from the dependency lock file
-- Reusing previous version of hashicorp/random from the dependency lock file
-- Reusing previous version of databricks/databricks from the dependency lock file
-- Installing databricks/databricks v1.145.0...
-- Installed databricks/databricks v1.145.0 (self-signed, key ID [0m[1m92A95A66446BCE3F[0m[0m)
-- Installing hashicorp/helm v2.17.0...
-- Installed hashicorp/helm v2.17.0 (signed by HashiCorp)
-- Installing hashicorp/time v0.14.2...
-- Installed hashicorp/time v0.14.2 (signed by HashiCorp)
-- Installing hashicorp/azurerm v4.81.0...
-- Installed hashicorp/azurerm v4.81.0 (signed by HashiCorp)
-- Installing hashicorp/random v3.9.1...
-- Installed hashicorp/random v3.9.1 (signed by HashiCorp)
-Partner and community providers are signed by their developers.
-If you'd like to know more about provider signing, you can read about it here:
-https://www.terraform.io/docs/cli/plugins/signing.html
-
-[0m[1m[32mTerraform has been successfully initialized![0m[32m[0m
-[0m[32m
-You may now begin working with Terraform. Try running "terraform plan" to see
-any changes that are required for your infrastructure. All Terraform commands
-should now work.
-
-If you ever set or change modules or backend configuration for Terraform,
-rerun this command to reinitialize your working directory. If you forget, other
-commands will detect it and remind you to do so if necessary.[0m
-[0m[1mdata.azurerm_client_config.current: Reading...[0m[0m
-[0m[1mazurerm_resource_group.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur][0m
-[0m[1mdata.azurerm_client_config.current: Read complete after 0s [id=Y2xpZW50Q29uZmlncy9jbGllbnRJZD00NmIwYmQzNS1hOTUwLTRjZGEtYjgwNC05NWNmZmI4NjUxOGU7b2JqZWN0SWQ9MjQ2NmEyYTAtMTdkZS00MWUyLWJhNTktZTUwMjljZDljYjk0O3N1YnNjcmlwdGlvbklkPWE4MWRmMTMzLWM1NzctNDUzYy1iMDM3LWM3NTAzYTE2MWYwNjt0ZW5hbnRJZD1jNjUxNDdhOC1mNTQwLTQxNTItYmFkYi02ZWU2NThlNmY4OTc=][0m
-[0m[1mazurerm_container_registry.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e][0m
-[0m[1mazurerm_databricks_workspace.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/workspaces/dbw-rutasdelsur][0m
-
-[0m[1m[32mNo changes.[0m[1m Your infrastructure matches the configuration.[0m
-
-[0mTerraform has compared your real infrastructure against your configuration
-and found no differences, so no changes are needed.
-[33m╷[0m[0m
-[33m│[0m [0m[1m[33mWarning: [0m[0m[1mResource targeting is in effect[0m
-[33m│[0m [0m
-[33m│[0m [0m[0mYou are creating a plan with the -target option, which means that the
-[33m│[0m [0mresult of this plan may not represent all of the changes requested by the
-[33m│[0m [0mcurrent configuration.
-[33m│[0m [0m
-[33m│[0m [0mThe -target option is not for routine use, and is provided only for
-[33m│[0m [0mexceptional situations such as recovering from errors or mistakes, or when
-[33m│[0m [0mTerraform specifically suggests to use it as part of an error message.
-[33m╵[0m[0m
-[33m╷[0m[0m
-[33m│[0m [0m[1m[33mWarning: [0m[0m[1mApplied changes may be incomplete[0m
-[33m│[0m [0m
-[33m│[0m [0m[0mThe plan was created with the -target option in effect, so some changes
-[33m│[0m [0mrequested in the configuration may have been ignored and the output values
-[33m│[0m [0mmay not be fully updated. Run the following command to verify that no other
-[33m│[0m [0mchanges are pending:
-[33m│[0m [0m    terraform plan
-[33m│[0m [0m
-[33m│[0m [0mNote that the -target option is not suitable for routine use, and is
-[33m│[0m [0mprovided only for exceptional situations such as recovering from errors or
-[33m│[0m [0mmistakes, or when Terraform specifically suggests to use it as part of an
-[33m│[0m [0merror message.
-[33m╵[0m[0m
-[0m[1m[32m
-Apply complete! Resources: 0 added, 0 changed, 0 destroyed.
-[0m[0m[1m[32m
-Outputs:
-
-[0macr = "acrrutasdelsua1f1e"
-airflow_url = "https://ca-rutasdelsu-airflow.ambitioussea-7adf3cb8.eastus2.azurecontainerapps.io"
-aks = ""
-catalogos = {
-  "comercial" = "rds_comercial_dev"
-  "finanzas" = "rds_finanzas_dev"
-  "operaciones" = "rds_operaciones_dev"
-}
-databricks_host = "https://adb-7405614218456154.14.azuredatabricks.net"
-databricks_resource_id = "/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/workspaces/dbw-rutasdelsur"
-eventhubs_namespace = "ehns-rutasdelsu-a1f1e"
-fuentes_url = "https://ca-rutasdelsu-fuentes.ambitioussea-7adf3cb8.eastus2.azurecontainerapps.io"
-key_vault = "kv-rutasdelsu-a1f1e"
-location = "eastus2"
-perfil = "economico"
-pg_fqdn = ""
-pg_server = ""
-resource_group = "rg-rutasdelsur"
-sql_server = ""
-storage_account = "strutasdelsua1f1e"
-warehouse_id = "dda6778a8a3fe1fb"
-Login Succeeded
-sha256:a68806a664ed7618a37c17f358c148deeb0e3f25af75f4d04ece51a37be3becf
-acrrutasdelsua1f1e.azurecr.io/rutas-fuentes:1ae9a53
-sha256:0d821638495a6b3e2c5118efa443029116399f0b37a1ee99ca307f199f4e08d1
-acrrutasdelsua1f1e.azurecr.io/rutas-airflow:1ae9a53
-[0m[1mrandom_password.p["rs-api-key"]: Refreshing state... [id=none][0m
-[0m[1mrandom_password.p["pg-admin"]: Refreshing state... [id=none][0m
-[0m[1mrandom_password.p["admin-*** Refreshing state... [id=none][0m
-[0m[1mrandom_password.p["sql-admin"]: Refreshing state... [id=none][0m
-[0m[1mrandom_password.p["my-api-key"]: Refreshing state... [id=none][0m
-[0m[1mrandom_password.p["la-client-*** Refreshing state... [id=none][0m
-[0m[1mrandom_password.p["airflow-admin"]: Refreshing state... [id=none][0m
-[0m[1mdata.azurerm_client_config.current: Reading...[0m[0m
-[0m[1mazurerm_resource_group.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur][0m
-[0m[1mdata.azurerm_client_config.current: Read complete after 0s [id=Y2xpZW50Q29uZmlncy9jbGllbnRJZD00NmIwYmQzNS1hOTUwLTRjZGEtYjgwNC05NWNmZmI4NjUxOGU7b2JqZWN0SWQ9MjQ2NmEyYTAtMTdkZS00MWUyLWJhNTktZTUwMjljZDljYjk0O3N1YnNjcmlwdGlvbklkPWE4MWRmMTMzLWM1NzctNDUzYy1iMDM3LWM3NTAzYTE2MWYwNjt0ZW5hbnRJZD1jNjUxNDdhOC1mNTQwLTQxNTItYmFkYi02ZWU2NThlNmY4OTc=][0m
-[0m[1mazurerm_databricks_access_connector.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/accessConnectors/ac-rutasdelsu][0m
-[0m[1mazurerm_log_analytics_workspace.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.OperationalInsights/workspaces/log-rutasdelsu][0m
-[0m[1mazurerm_user_assigned_identity.fuentes: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-rutasdelsu-fuentes][0m
-[0m[1mazurerm_databricks_workspace.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/workspaces/dbw-rutasdelsur][0m
-[0m[1mazurerm_eventhub_namespace.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e][0m
-[0m[1mazurerm_container_registry.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e][0m
-[0m[1mazurerm_user_assigned_identity.airflow: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-rutasdelsu-airflow][0m
-[0m[1mazurerm_key_vault.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.KeyVault/vaults/kv-rutasdelsu-a1f1e][0m
-[0m[1mazurerm_storage_account.lake: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e][0m
-[0m[1mazurerm_role_assignment.airflow_kv: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.KeyVault/vaults/kv-rutasdelsu-a1f1e/providers/Microsoft.Authorization/roleAssignments/90993b78-fd67-adee-62f5-62b19e746bcc][0m
-[0m[1mazurerm_role_assignment.kv_deployer: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.KeyVault/vaults/kv-rutasdelsu-a1f1e/providers/Microsoft.Authorization/roleAssignments/ec75ff45-4889-c086-82f6-9d9dbe027650][0m
-[0m[1mazurerm_role_assignment.airflow_pull: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/00c56130-e88d-38cb-22f0-e61868e8b249][0m
-[0m[1mazurerm_role_assignment.fuentes_pull: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/4e36fbba-9855-9177-dfee-b1a6d31d98d7][0m
-[0m[1mazurerm_container_app_environment.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/managedEnvironments/cae-rutasdelsu][0m
-[0m[1mdatabricks_group.g["pii_readers"]: Refreshing state... [id=2126959048875429][0m
-[0m[1mdatabricks_service_principal.airflow: Refreshing state... [id=144140485151594][0m
-[0m[1mdatabricks_secret_scope.main: Refreshing state... [id=rutas-del-sur][0m
-[0m[1mdatabricks_group.g["compras_aprobadores"]: Refreshing state... [id=2123518083788236][0m
-[0m[1mdatabricks_group.g["directorio"]: Refreshing state... [id=2123254887584906][0m
-[0m[1mdatabricks_group.g["data_engineers"]: Refreshing state... [id=2122630426365317][0m
-[0m[1mdatabricks_group.g["finanzas_analistas"]: Refreshing state... [id=2125071789120456][0m
-[0m[1mdatabricks_group.g["operaciones_analistas"]: Refreshing state... [id=2127757492316095][0m
-[0m[1mdatabricks_group.g["comercial_analistas"]: Refreshing state... [id=2121421246228163][0m
-[0m[1mdatabricks_sql_endpoint.main: Refreshing state... [id=dda6778a8a3fe1fb][0m
-[0m[1mazurerm_eventhub.gps: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e/eventhubs/gps][0m
-[0m[1mazurerm_container_app.fuentes[0]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-fuentes][0m
-[0m[1mazurerm_role_assignment.connector_storage: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/139e3ac2-8df9-ebb2-7034-dc353fa5bb30][0m
-[0m[1mazurerm_role_assignment.deployer_storage: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/f788bf96-fdbb-b4a8-b5f1-eebefb552c43][0m
-[0m[1mazurerm_storage_container.c["sftp"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/blobServices/default/containers/sftp][0m
-[0m[1mazurerm_storage_container.c["documentos"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/blobServices/default/containers/documentos][0m
-[0m[1mazurerm_storage_container.c["lakehouse"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/blobServices/default/containers/lakehouse][0m
-[0m[1mdatabricks_permissions.warehouse: Refreshing state... [id=/sql/warehouses/dda6778a8a3fe1fb][0m
-[0m[1mazurerm_eventhub_authorization_rule.gps_send: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e/eventhubs/gps/authorizationRules/app-choferes-send][0m
-[0m[1mazurerm_eventhub_authorization_rule.gps_listen: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e/eventhubs/gps/authorizationRules/databricks-listen][0m
-[0m[1mazurerm_storage_account_local_user.sftp["expresopampa"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/localUsers/expresopampa][0m
-[0m[1mazurerm_storage_account_local_user.sftp["correolitoral"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/localUsers/correolitoral][0m
-[0m[1mazurerm_storage_account_local_user.sftp["transportesnorte"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/localUsers/transportesnorte][0m
-[0m[1mdatabricks_storage_credential.lake: Refreshing state... [id=rutas-del-sur-lake][0m
-[0m[1mdatabricks_external_location.documentos: Refreshing state... [id=rutas-del-sur-documentos][0m
-[0m[1mdatabricks_external_location.lake: Refreshing state... [id=rutas-del-sur-lake][0m
-[0m[1mdatabricks_catalog.dominio["operaciones"]: Refreshing state... [id=rds_operaciones_dev][0m
-[0m[1mdatabricks_catalog.dominio["comercial"]: Refreshing state... [id=rds_comercial_dev][0m
-[0m[1mdatabricks_catalog.dominio["finanzas"]: Refreshing state... [id=rds_finanzas_dev][0m
-[0m[1mdatabricks_grants.catalogo["finanzas"]: Refreshing state... [id=catalog/rds_finanzas_dev][0m
-[0m[1mdatabricks_grants.catalogo["operaciones"]: Refreshing state... [id=catalog/rds_operaciones_dev][0m
-[0m[1mdatabricks_grants.catalogo["comercial"]: Refreshing state... [id=catalog/rds_comercial_dev][0m
-[0m[1mazurerm_container_app.airflow[0]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-airflow][0m
-[0m[1mdatabricks_schema.s["finanzas.raw"]: Refreshing state... [id=rds_finanzas_dev.raw][0m
-[0m[1mdatabricks_schema.s["comercial.silver"]: Refreshing state... [id=rds_comercial_dev.silver][0m
-[0m[1mdatabricks_schema.s["comercial.gold"]: Refreshing state... [id=rds_comercial_dev.gold][0m
-[0m[1mdatabricks_schema.s["finanzas.gold"]: Refreshing state... [id=rds_finanzas_dev.gold][0m
-[0m[1mdatabricks_schema.s["operaciones.silver"]: Refreshing state... [id=rds_operaciones_dev.silver][0m
-[0m[1mdatabricks_schema.s["operaciones.bronze"]: Refreshing state... [id=rds_operaciones_dev.bronze][0m
-[0m[1mdatabricks_schema.s["operaciones.gold"]: Refreshing state... [id=rds_operaciones_dev.gold][0m
-[0m[1mdatabricks_schema.s["finanzas.silver"]: Refreshing state... [id=rds_finanzas_dev.silver][0m
-[0m[1mdatabricks_schema.s["finanzas.agentes"]: Refreshing state... [id=rds_finanzas_dev.agentes][0m
-[0m[1mdatabricks_schema.s["operaciones.ops"]: Refreshing state... [id=rds_operaciones_dev.ops][0m
-[0m[1mdatabricks_schema.s["operaciones.raw"]: Refreshing state... [id=rds_operaciones_dev.raw][0m
-[0m[1mtime_sleep.rbac: Refreshing state... [id=2026-12-01T13:31:43Z][0m
-[0m[1mdatabricks_volume.landing: Refreshing state... [id=rds_operaciones_dev.raw.landing][0m
-[0m[1mdatabricks_volume.documentos: Refreshing state... [id=rds_finanzas_dev.raw.documentos][0m
-[0m[1mdatabricks_secret.s["eventhub-gps-listen"]: Refreshing state... [id=rutas-del-sur|||eventhub-gps-listen][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-rs-api-key"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-rs-api-key/ef0f880659f54236a8a279836b3fb31e][0m
-[0m[1mazurerm_key_vault_secret.main["eventhub-gps-listen"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/eventhub-gps-listen/288e5703bfa5425d95edf4ab7eec07cf][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-ep"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-connections-sftp-ep/42a8c1f8d9a3403ead7fd4a2b1084ed0][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-fuentes-url"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-fuentes-url/c87c0f370f534d7684bacff5b74ecc7d][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-tn"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-connections-sftp-tn/f8f99c4ff9b04f6fb1b7fe01eda91307][0m
-[0m[1mazurerm_key_vault_secret.main["eventhub-gps-send"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/eventhub-gps-send/594777546b7345028462256345eaa5ca][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-la-*** Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-la-secret/5a50515432c14e2e97524e78eb4dfb35][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-my-api-key"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-my-api-key/a0ba0d4e9ff14546b709e131518de744][0m
-[0m[1mazurerm_key_vault_secret.main["admin-*** Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/admin-token/4f4dee3408774e91a56c501de535e343][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-databricks-host"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-databricks-host/0c37635fb8e146819658cc159bd4981e][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-la-client-id"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-la-client-id/b802eef92c524c61a28abe14ef7b8bff][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-cl"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-connections-sftp-cl/312d6c7eb63e4dcb973686ca408945bd][0m
-[0m[1mdatabricks_group_member.airflow_de: Refreshing state... [id=2122630426365317|144140485151594][0m
-
-Terraform used the selected providers to generate the following execution
-plan. Resource actions are indicated with the following symbols:
-  [32m+[0m create[0m
-  [33m~[0m update in-place[0m
-
-Terraform will perform the following actions:
-
-[1m  # azurerm_container_app.airflow[0][0m will be updated in-place
-[0m  [33m~[0m[0m resource "azurerm_container_app" "airflow" {
-        id                            = "/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-airflow"
-        name                          = "ca-rutasdelsu-airflow"
-        tags                          = {
-            "gestionado_por" = "terraform"
-            "proyecto"       = "rutas-del-sur"
-        }
-      [31m-[0m[0m workload_profile_name         = "Consumption" [90m-> null[0m[0m
-        [90m# (9 unchanged attributes hidden)[0m[0m
-
-      [33m~[0m[0m template {
-            [90m# (6 unchanged attributes hidden)[0m[0m
-
-          [33m~[0m[0m container {
-              [33m~[0m[0m image             = "acrrutasdelsua1f1e.azurecr.io/rutas-airflow:a79ba4a" [33m->[0m[0m "acrrutasdelsua1f1e.azurecr.io/rutas-airflow:1ae9a53"
-                name              = "airflow"
-                [90m# (5 unchanged attributes hidden)[0m[0m
-
-                [90m# (11 unchanged blocks hidden)[0m[0m
-            }
-        }
-
-        [90m# (4 unchanged blocks hidden)[0m[0m
-    }
-
-[1m  # azurerm_container_app.fuentes[0][0m will be updated in-place
-[0m  [33m~[0m[0m resource "azurerm_container_app" "fuentes" {
-        id                            = "/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-fuentes"
-        name                          = "ca-rutasdelsu-fuentes"
-        tags                          = {
-            "gestionado_por" = "terraform"
-            "proyecto"       = "rutas-del-sur"
-        }
-      [31m-[0m[0m workload_profile_name         = "Consumption" [90m-> null[0m[0m
-        [90m# (9 unchanged attributes hidden)[0m[0m
-
-      [33m~[0m[0m template {
-            [90m# (6 unchanged attributes hidden)[0m[0m
-
-          [33m~[0m[0m container {
-              [33m~[0m[0m image             = "acrrutasdelsua1f1e.azurecr.io/rutas-fuentes:a79ba4a" [33m->[0m[0m "acrrutasdelsua1f1e.azurecr.io/rutas-fuentes:1ae9a53"
-                name              = "fuentes"
-                [90m# (5 unchanged attributes hidden)[0m[0m
-
-                [90m# (3 unchanged blocks hidden)[0m[0m
-            }
-        }
-
-        [90m# (6 unchanged blocks hidden)[0m[0m
-    }
-
-[1m  # azurerm_container_app_environment.main[0m will be updated in-place
-[0m  [33m~[0m[0m resource "azurerm_container_app_environment" "main" {
-        id                                          = "/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/managedEnvironments/cae-rutasdelsu"
-        name                                        = "cae-rutasdelsu"
-        tags                                        = {
-            "gestionado_por" = "terraform"
-            "proyecto"       = "rutas-del-sur"
-        }
-        [90m# (17 unchanged attributes hidden)[0m[0m
-
-      [31m-[0m[0m workload_profile {
-          [31m-[0m[0m maximum_count         = 0 [90m-> null[0m[0m
-          [31m-[0m[0m minimum_count         = 0 [90m-> null[0m[0m
-          [31m-[0m[0m name                  = "Consumption" [90m-> null[0m[0m
-          [31m-[0m[0m workload_profile_type = "Consumption" [90m-> null[0m[0m
-        }
-    }
-
-[1m  # azurerm_key_vault_secret.main["airflow-admin-pass"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_key_vault_***" {
-      [32m+[0m[0m id                      = (known after apply)
-      [32m+[0m[0m key_vault_id            = "/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.KeyVault/vaults/kv-rutasdelsu-a1f1e"
-      [32m+[0m[0m name                    = "airflow-admin-pass"
-      [32m+[0m[0m resource_id             = (known after apply)
-      [32m+[0m[0m resource_versionless_id = (known after apply)
-      [32m+[0m[0m value                   = (sensitive value)
-      [32m+[0m[0m version                 = (known after apply)
-      [32m+[0m[0m versionless_id          = (known after apply)
-    }
-
-[1m  # databricks_grants.catalogo["comercial"][0m will be updated in-place
-[0m  [33m~[0m[0m resource "databricks_grants" "catalogo" {
-        id      = "catalog/rds_comercial_dev"
-        [90m# (1 unchanged attribute hidden)[0m[0m
-
-      [31m-[0m[0m grant {
-          [31m-[0m[0m principal  = "capturas-rutas@nahu98garciagmail.onmicrosoft.com" [90m-> null[0m[0m
-          [31m-[0m[0m privileges = [
-              [31m-[0m[0m "EXECUTE",
-              [31m-[0m[0m "READ_VOLUME",
-              [31m-[0m[0m "SELECT",
-              [31m-[0m[0m "USE_CATALOG",
-              [31m-[0m[0m "USE_SCHEMA",
-            ] [90m-> null[0m[0m
-        }
-
-        [90m# (2 unchanged blocks hidden)[0m[0m
-    }
-
-[1m  # databricks_grants.catalogo["finanzas"][0m will be updated in-place
-[0m  [33m~[0m[0m resource "databricks_grants" "catalogo" {
-        id      = "catalog/rds_finanzas_dev"
-        [90m# (1 unchanged attribute hidden)[0m[0m
-
-      [31m-[0m[0m grant {
-          [31m-[0m[0m principal  = "capturas-rutas@nahu98garciagmail.onmicrosoft.com" [90m-> null[0m[0m
-          [31m-[0m[0m privileges = [
-              [31m-[0m[0m "EXECUTE",
-              [31m-[0m[0m "READ_VOLUME",
-              [31m-[0m[0m "SELECT",
-              [31m-[0m[0m "USE_CATALOG",
-              [31m-[0m[0m "USE_SCHEMA",
-            ] [90m-> null[0m[0m
-        }
-
-        [90m# (2 unchanged blocks hidden)[0m[0m
-    }
-
-[1m  # databricks_grants.catalogo["operaciones"][0m will be updated in-place
-[0m  [33m~[0m[0m resource "databricks_grants" "catalogo" {
-        id      = "catalog/rds_operaciones_dev"
-        [90m# (1 unchanged attribute hidden)[0m[0m
-
-      [31m-[0m[0m grant {
-          [31m-[0m[0m principal  = "capturas-rutas@nahu98garciagmail.onmicrosoft.com" [90m-> null[0m[0m
-          [31m-[0m[0m privileges = [
-              [31m-[0m[0m "EXECUTE",
-              [31m-[0m[0m "READ_VOLUME",
-              [31m-[0m[0m "SELECT",
-              [31m-[0m[0m "USE_CATALOG",
-              [31m-[0m[0m "USE_SCHEMA",
-            ] [90m-> null[0m[0m
-        }
-
-        [90m# (2 unchanged blocks hidden)[0m[0m
-    }
-
-[1mPlan:[0m 1 to add, 6 to change, 0 to destroy.
-[0m[0m[1mazurerm_container_app_environment.main: Modifying... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/managedEnvironments/cae-rutasdelsu][0m[0m
-[0m[1mdatabricks_grants.catalogo["operaciones"]: Modifying... [id=catalog/rds_operaciones_dev][0m[0m
-[0m[1mdatabricks_grants.catalogo["finanzas"]: Modifying... [id=catalog/rds_finanzas_dev][0m[0m
-[0m[1mdatabricks_grants.catalogo["comercial"]: Modifying... [id=catalog/rds_comercial_dev][0m[0m
-[0m[1mdatabricks_grants.catalogo["finanzas"]: Modifications complete after 2s [id=catalog/rds_finanzas_dev][0m
-[0m[1mdatabricks_grants.catalogo["comercial"]: Modifications complete after 2s [id=catalog/rds_comercial_dev][0m
-[0m[1mdatabricks_grants.catalogo["operaciones"]: Modifications complete after 2s [id=catalog/rds_operaciones_dev][0m
-[0m[1mazurerm_container_app_environment.main: Still modifying... [id=/subscriptions/a81df133-c577-453c-b037-...App/managedEnvironments/cae-rutasdelsu, 10s elapsed][0m[0m
-[0m[1mazurerm_container_app_environment.main: Modifications complete after 14s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/managedEnvironments/cae-rutasdelsu][0m
-[0m[1mazurerm_container_app.airflow[0]: Modifying... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-airflow][0m[0m
-[0m[1mazurerm_container_app.fuentes[0]: Modifying... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-fuentes][0m[0m
-[0m[1mazurerm_container_app.airflow[0]: Still modifying... [id=/subscriptions/a81df133-c577-453c-b037-...pp/containerApps/ca-rutasdelsu-airflow, 10s elapsed][0m[0m
-[0m[1mazurerm_container_app.fuentes[0]: Still modifying... [id=/subscriptions/a81df133-c577-453c-b037-...pp/containerApps/ca-rutasdelsu-fuentes, 10s elapsed][0m[0m
-[0m[1mazurerm_container_app.airflow[0]: Modifications complete after 18s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-airflow][0m
-[0m[1mazurerm_container_app.fuentes[0]: Modifications complete after 19s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-fuentes][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-admin-pass"]: Creating...[0m[0m
-[0m[1mazurerm_key_vault_secret.main["airflow-admin-pass"]: Creation complete after 2s [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-admin-pass/f22a77e6efe6489d81a4e523a323312d][0m
-[0m[1m[32m
-Apply complete! Resources: 1 added, 6 changed, 0 destroyed.
-[0m[0m[1m[32m
-Outputs:
-
-[0macr = "acrrutasdelsua1f1e"
-airflow_url = "https://ca-rutasdelsu-airflow.ambitioussea-7adf3cb8.eastus2.azurecontainerapps.io"
-aks = ""
-catalogos = {
-  "comercial" = "rds_comercial_dev"
-  "finanzas" = "rds_finanzas_dev"
-  "operaciones" = "rds_operaciones_dev"
-}
-databricks_host = "https://adb-7405614218456154.14.azuredatabricks.net"
-databricks_resource_id = "/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/workspaces/dbw-rutasdelsur"
-eventhubs_namespace = "ehns-rutasdelsu-a1f1e"
-fuentes_url = "https://ca-rutasdelsu-fuentes.ambitioussea-7adf3cb8.eastus2.azurecontainerapps.io"
-key_vault = "kv-rutasdelsu-a1f1e"
-location = "eastus2"
-perfil = "economico"
-pg_fqdn = ""
-pg_server = ""
-resource_group = "rg-rutasdelsur"
-sql_server = ""
-storage_account = "strutasdelsua1f1e"
-warehouse_id = "dda6778a8a3fe1fb"
-RG=rg-rutasdelsur
-LOCATION=eastus2
-KEY_VAULT=kv-rutasdelsu-a1f1e
-STORAGE_ACCOUNT=strutasdelsua1f1e
-ACR=acrrutasdelsua1f1e
-EVENTHUBS_NAMESPACE=ehns-rutasdelsu-a1f1e
-PG_SERVER=
-PG_FQDN=
-WMS_SQL_SERVER=
-FUENTES_URL=https://ca-rutasdelsu-fuentes.ambitioussea-7adf3cb8.eastus2.azurecontainerapps.io
-DATABRICKS_HOST=https://adb-7405614218456154.14.azuredatabricks.net
-DATABRICKS_AZURE_RESOURCE_ID=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/workspaces/dbw-rutasdelsur
-DATABRICKS_WAREHOUSE_ID=dda6778a8a3fe1fb
-AKS=
-AIRFLOW_URL=https://ca-rutasdelsu-airflow.ambitioussea-7adf3cb8.eastus2.azurecontainerapps.io
-PERFIL=economico
-CAT_OPERACIONES=rds_operaciones_dev
-CAT_FINANZAS=rds_finanzas_dev
-CAT_COMERCIAL=rds_comercial_dev
-
-=== __run_5
-::add-mask::***
-SFTP transportesnorte: 271 archivos
-SFTP correolitoral: 271 archivos
-SFTP expresopampa: 271 archivos
-documentos: 90 PDF
-Event Hubs: 515 eventos GPS enviados (2 días)
-=== __run_6
-WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
-WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
-modo de fuentes: archivos
-system.access: access system schema can only be enabled by Databricks. Config: host=https://adb
-system.billing: billing system schema can only be enabled by Databricks. Config: host=https://ad
-system.lakeflow: lakeflow system schema can only be enabled by Databricks. Config: host=https://a
-system.query: query system schema can only be enabled by Databricks. Config: host=https://adb-
-::add-mask::***
-usuario de capturas: capturas-rutas@nahu98garciagmail.onmicrosoft.com
-=== __run_7
-Recommendation: permissions section should explicitly include the current deployment identity '46b0bd35-a950-4cda-b804-95cffb86518e' or one of its groups
-If it is not included, CAN_MANAGE permissions are only applied if the present identity is used to deploy.
-
-Consider using a adding a top-level permissions section such as the following:
-
-  permissions:
-    - service_principal_name: 46b0bd35-a950-4cda-b804-95cffb86518e
-      level: CAN_MANAGE
-
-See https://docs.databricks.com/dev-tools/bundles/permissions.html to learn more about permission configuration.
-  in databricks.yml:33:7
-
-Uploading bundle files to /Workspace/Users/46b0bd35-a950-4cda-b804-95cffb86518e/.bundle/rutas_del_sur/dev/files...
-Files: 247 uploaded, 16 deleted
-Resources: 0 created, 0 changed, 0 deleted, 14 unchanged
-=== __run_8
-WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
-WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
-448 archivos → /Volumes/rds_operaciones_dev/raw/landing
-=== __run_9
-::add-mask::***
-backfill portal_TN: 500 Internal Server Error
-::warning::Airflow con fallas (sigue el bootstrap)
-=== __run_10
-Recommendation: permissions section should explicitly include the current deployment identity '46b0bd35-a950-4cda-b804-95cffb86518e' or one of its groups
-If it is not included, CAN_MANAGE permissions are only applied if the present identity is used to deploy.
-
-Consider using a adding a top-level permissions section such as the following:
-
-  permissions:
-    - service_principal_name: 46b0bd35-a950-4cda-b804-95cffb86518e
-      level: CAN_MANAGE
-
-See https://docs.databricks.com/dev-tools/bundles/permissions.html to learn more about permission configuration.
-  in databricks.yml:33:7
-
-Run URL: https://adb-7405614218456154.14.azuredatabricks.net/jobs/586145351541152/runs/362604932072655?o=7405614218456154
-
-2026-12-01 14:50:30 "rutas_bootstrap" RUNNING
-2026-12-01 14:57:16 "rutas_bootstrap" TERMINATED SUCCESS
-Output:
-=======
-Task pronostico:
--- [1] -- @opcional: ai_forecast está en preview y puede venir deshabilitado en el workspace (Azure dev); no frena el
-   (opcional, no aplicada: [UNSUPPORTED_FEATURE.AI_FUNCTION_PREVIEW] The feature is not supported: AI function ai_forecast is in preview and currently disabled in this environment. SQLSTATE: 0A000; line 7 pos 16)
--- [2] -- @opcional: ai_forecast está en preview y puede venir deshabilitado en el workspace (Azure dev); no frena el
-   (opcional, no aplicada: [TABLE_OR_VIEW_NOT_FOUND] The table or view `rds_comercial_dev`.`gold`.`pronostico_backtest` cannot be found. Verify the spelling and correctness of the schema and catalog.)
--- [3] -- @opcional: ai_forecast está en preview y puede venir deshabilitado en el workspace (Azure dev); no frena el
-   (opcional, no aplicada: [UNSUPPORTED_FEATURE.AI_FUNCTION_PREVIEW] The feature is not supported: AI function ai_forecast is in preview and currently disabled in this environment. SQLSTATE: 0A000; line 6 pos 5)
-listo (3 sentencias opcionales no aplicadas)
-
-=======
-Task funciones_y_metricas:
--- [1] CREATE OR REPLACE FUNCTION rds_finanzas_dev.gold.calcular_penalidad(
--- [2] CREATE OR REPLACE FUNCTION rds_finanzas_dev.gold.penalidad_transportista(p_transportista STRING, p_mes STRING)
--- [3] CREATE OR REPLACE FUNCTION rds_finanzas_dev.gold.evidencia_entregas_tarde(p_transportista STRING, p_mes STRING
--- [4] CREATE OR REPLACE VIEW rds_operaciones_dev.gold.mv_sla
--- [5] CREATE OR REPLACE VIEW rds_finanzas_dev.gold.mv_costo
--- [6] CREATE OR REPLACE FUNCTION rds_finanzas_dev.gold.clausula_vigente(p_transportista STRING, p_mes STRING, p_tema
-listo (0 sentencias opcionales no aplicadas)
-
-=======
-Task gobierno:
--- [1] -- dinámica por destinatario) y permisos de grupos. Sentencias marcadas @opcional dependen de features en prev
--- [2] -- @opcional
--- [3] -- @opcional
--- [4] -- @opcional
--- [5] -- @opcional
--- [6] CREATE OR REPLACE FUNCTION rds_comercial_dev.gold.mascara_pii(valor STRING)
--- [7] -- @opcional ABAC: una política por catálogo, por tag (no máscara por columna)
-   (opcional, no aplicada: [RequestId=d3d13097-cedd-4e30-be99-141cb3aff98b ErrorClass=PRINCIPAL_DOES_NOT_EXIST.PRINCIPAL_DOES_NOT_EXIST] Could not find principal with name pii_readers.)
--- [8] CREATE VIEW IF NOT EXISTS rds_operaciones_dev.gold.v_cumplimiento_transportista
--- [9] ALTER VIEW rds_operaciones_dev.gold.v_cumplimiento_transportista
--- [10] -- @opcional share y destinatarios (requiere Delta Sharing habilitado y permisos de metastore admin)
-   (opcional, no aplicada: (com.databricks.sql.managedcatalog.acl.UnauthorizedAccessException) PERMISSION_DENIED: Principal 'gh-rutas-del-sur' does not have CREATE SHARE on Metastore 'metastore_azure_eastus2'.)
--- [11] -- @opcional
-   (opcional, no aplicada: [RequestId=01228d93-1ebc-41b6-b0f9-87fe419123b5 ErrorClass=SHARE_DOES_NOT_EXIST.RESOURCE_DOES_NOT_EXIST] Share 'rutas_transportistas_dev' does not exist.)
--- [12] -- @opcional destinatario TN: ve solo sus filas (propiedad transportista = TN)
-   (opcional, no aplicada: (com.databricks.sql.managedcatalog.acl.UnauthorizedAccessException) PERMISSION_DENIED: Principal 'gh-rutas-del-sur' does not have CREATE RECIPIENT on Metastore 'metastore_azure_eastus2'.)
--- [13] -- @opcional
-   (opcional, no aplicada: [RequestId=6710a48c-92cf-405c-930f-5e362930256d ErrorClass=SHARE_DOES_NOT_EXIST.RESOURCE_DOES_NOT_EXIST] Share 'rutas_transportistas_dev' does not exist.)
--- [14] -- @opcional destinatario LA: ve solo sus filas (propiedad transportista = LA)
-   (opcional, no aplicada: (com.databricks.sql.managedcatalog.acl.UnauthorizedAccessException) PERMISSION_DENIED: Principal 'gh-rutas-del-sur' does not have CREATE RECIPIENT on Metastore 'metastore_azure_eastus2'.)
--- [15] -- @opcional
-   (opcional, no aplicada: [RequestId=fe879f39-17a2-4d28-ad47-24e29692d5ee ErrorClass=SHARE_DOES_NOT_EXIST.RESOURCE_DOES_NOT_EXIST] Share 'rutas_transportistas_dev' does not exist.)
--- [16] -- @opcional destinatario RS: ve solo sus filas (propiedad transportista = RS)
-   (opcional, no aplicada: (com.databricks.sql.managedcatalog.acl.UnauthorizedAccessException) PERMISSION_DENIED: Principal 'gh-rutas-del-sur' does not have CREATE RECIPIENT on Metastore 'metastore_azure_eastus2'.)
--- [17] -- @opcional
-   (opcional, no aplicada: [RequestId=43ba48c9-5664-41ae-a0ee-8cc4466e571d ErrorClass=SHARE_DOES_NOT_EXIST.RESOURCE_DOES_NOT_EXIST] Share 'rutas_transportistas_dev' does not exist.)
--- [18] -- @opcional destinatario EP: ve solo sus filas (propiedad transportista = EP)
-   (opcional, no aplicada: (com.databricks.sql.managedcatalog.acl.UnauthorizedAccessException) PERMISSION_DENIED: Principal 'gh-rutas-del-sur' does not have CREATE RECIPIENT on Metastore 'metastore_azure_eastus2'.)
--- [19] -- @opcional
-   (opcional, no aplicada: [RequestId=9bfed299-4173-4d09-b636-49ec0bd89091 ErrorClass=SHARE_DOES_NOT_EXIST.RESOURCE_DOES_NOT_EXIST] Share 'rutas_transportistas_dev' does not exist.)
--- [20] -- @opcional destinatario CL: ve solo sus filas (propiedad transportista = CL)
-   (opcional, no aplicada: (com.databricks.sql.managedcatalog.acl.UnauthorizedAccessException) PERMISSION_DENIED: Principal 'gh-rutas-del-sur' does not have CREATE RECIPIENT on Metastore 'metastore_azure_eastus2'.)
--- [21] -- @opcional
-   (opcional, no aplicada: [RequestId=0c5ea767-25bb-4fcd-adf5-a68a3ec80e94 ErrorClass=SHARE_DOES_NOT_EXIST.RESOURCE_DOES_NOT_EXIST] Share 'rutas_transportistas_dev' does not exist.)
--- [22] -- @opcional destinatario FC: ve solo sus filas (propiedad transportista = FC)
-   (opcional, no aplicada: (com.databricks.sql.managedcatalog.acl.UnauthorizedAccessException) PERMISSION_DENIED: Principal 'gh-rutas-del-sur' does not have CREATE RECIPIENT on Metastore 'metastore_azure_eastus2'.)
--- [23] -- @opcional
-   (opcional, no aplicada: [RequestId=3c6d0f52-006c-482b-b20e-352c29ad8450 ErrorClass=SHARE_DOES_NOT_EXIST.RESOURCE_DOES_NOT_EXIST] Share 'rutas_transportistas_dev' does not exist.)
--- [24] -- @opcional destinatario ED: ve solo sus filas (propiedad transportista = ED)
-   (opcional, no aplicada: (com.databricks.sql.managedcatalog.acl.UnauthorizedAccessException) PERMISSION_DENIED: Principal 'gh-rutas-del-sur' does not have CREATE RECIPIENT on Metastore 'metastore_azure_eastus2'.)
--- [25] -- @opcional
-   (opcional, no aplicada: [RequestId=388c832c-61ed-4eea-b8ab-fd2ef8aa1840 ErrorClass=SHARE_DOES_NOT_EXIST.RESOURCE_DOES_NOT_EXIST] Share 'rutas_transportistas_dev' does not exist.)
--- [26] -- @opcional destinatario MY: ve solo sus filas (propiedad transportista = MY)
-   (opcional, no aplicada: (com.databricks.sql.managedcatalog.acl.UnauthorizedAccessException) PERMISSION_DENIED: Principal 'gh-rutas-del-sur' does not have CREATE RECIPIENT on Metastore 'metastore_azure_eastus2'.)
--- [27] -- @opcional
-   (opcional, no aplicada: [RequestId=051a1941-9b68-495d-bd9c-6f0506023eb1 ErrorClass=SHARE_DOES_NOT_EXIST.RESOURCE_DOES_NOT_EXIST] Share 'rutas_transportistas_dev' does not exist.)
--- [28] -- @opcional
-   (opcional, no aplicada: [RequestId=d7ca238c-6862-4b87-9365-984e60aac1c1 ErrorClass=PRINCIPAL_DOES_NOT_EXIST.PRINCIPAL_DOES_NOT_EXIST] Could not find principal with name operaciones_analistas.)
--- [29] -- @opcional
-   (opcional, no aplicada: [RequestId=80c76dfe-2ca5-43ad-92c4-4db66b719c4c ErrorClass=PRINCIPAL_DOES_NOT_EXIST.PRINCIPAL_DOES_NOT_EXIST] Could not find principal with name finanzas_analistas.)
--- [30] -- @opcional
-   (opcional, no aplicada: [RequestId=16f793fa-32dd-4d6c-94ad-4607fa52236c ErrorClass=PRINCIPAL_DOES_NOT_EXIST.PRINCIPAL_DOES_NOT_EXIST] Could not find principal with name comercial_analistas.)
--- [31] -- @opcional
-   (opcional, no aplicada: [RequestId=5cfcafab-6d34-4ec0-8f30-b2b794fced2a ErrorClass=PRINCIPAL_DOES_NOT_EXIST.PRINCIPAL_DOES_NOT_EXIST] Could not find principal with name compras_aprobadores.)
-listo (23 sentencias opcionales no aplicadas)
-
-=== __run_11
-WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
-WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
-Traceback (most recent call last):
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/agentes/desplegar.py", line 196, in <module>
-    main()
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/agentes/desplegar.py", line 160, in main
-    ids["genie"] = genie(w, a.target, ids)
-                   ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/agentes/desplegar.py", line 96, in genie
-    return w.api_client.do("POST", "/api/2.0/genie/spaces", body=body)["space_id"]
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/databricks/sdk/core.py", line 96, in do
-    return self._api_client.do(
-           ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/databricks/sdk/_base_client.py", line 230, in do
-    response = call(
-               ^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/databricks/sdk/retries.py", line 59, in wrapper
-    raise err
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/databricks/sdk/retries.py", line 38, in wrapper
-    return func(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/databricks/sdk/_base_client.py", line 341, in _perform
-    raise error from None
-databricks.sdk.errors.platform.PermissionDenied: An error occurred accessing the schema. Failed to fetch tables for the agent. Please resolve these errors to continue: Table 'rds_comercial_dev.gold.pronostico_volumen' does not exist. Config: host=https://adb-7405614218456154.14.azuredatabricks.net, account_id=8f687380-6786-41b2-871b-7c2a60c8eff2, workspace_id=7405614218456154, discovery_url=https://adb-7405614218456154.14.azuredatabricks.net/oidc/.well-known/oauth-authorization-server, token_audience=https://adb-7405614218456154.14.azuredatabricks.net/oidc/v1/token, azure_workspace_resource_id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/workspaces/dbw-rutasdelsur, azure_tenant_id=c65147a8-f540-4152-badb-6ee658e6f897, auth_type=azure-cli, warehouse_id=dda6778a8a3fe1fb. Env: DATABRICKS_HOST, DATABRICKS_AZURE_RESOURCE_ID, DATABRICKS_AUTH_TYPE, DATABRICKS_WAREHOUSE_ID
+Get:2 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-ipafont-gothic all 00303-23ubuntu1 [3703 kB]
+Ign:2 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-ipafont-gothic all 00303-23ubuntu1
+Get:3 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 fonts-freefont-ttf all 20211204+svn4273-4build1 [5656 kB]
+Ign:2 https://archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-ipafont-gothic all 00303-23ubuntu1
+Err:2 https://security.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-ipafont-gothic all 00303-23ubuntu1
+  Connection timed out [IP: 52.154.174.208 80]
+  Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 91.189.92.24 443]
+  Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 91.189.92.22 443]
+Ign:3 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 fonts-freefont-ttf all 20211204+svn4273-4build1
+Get:5 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-unifont all 1:16.0.04-1build1 [3169 kB]
+Ign:3 https://archive.ubuntu.com/ubuntu resolute/main amd64v3 fonts-freefont-ttf all 20211204+svn4273-4build1
+Err:3 https://security.ubuntu.com/ubuntu resolute/main amd64v3 fonts-freefont-ttf all 20211204+svn4273-4build1
+  Connection timed out [IP: 52.154.174.208 80]
+  Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 91.189.92.22 443]
+Ign:5 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-unifont all 1:16.0.04-1build1
+Get:6 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-wqy-zenhei all 0.9.45-8build1 [7863 kB]
+Ign:5 https://archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-unifont all 1:16.0.04-1build1
+Ign:6 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-wqy-zenhei all 0.9.45-8build1
+Err:5 https://security.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-unifont all 1:16.0.04-1build1
+  Connection timed out [IP: 52.154.174.208 80]
+  Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 91.189.92.22 443]
+Ign:6 https://archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-wqy-zenhei all 0.9.45-8build1
+Err:6 https://security.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-wqy-zenhei all 0.9.45-8build1
+  Connection failed [IP: 52.154.174.208 80]
+  Connection timed out [IP: 52.154.174.208 80]
+  Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 91.189.92.22 443]
+  Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 185.125.190.81 443]
+Fetched 1904 kB in 5min 22s (5918 B/s)
+E: Failed to fetch https://security.ubuntu.com/ubuntu/pool/universe/f/fonts-ipafont/fonts-ipafont-gothic_00303-23ubuntu1_all.deb  Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 91.189.92.22 443]
+E: Failed to fetch https://security.ubuntu.com/ubuntu/pool/main/f/fonts-freefont/fonts-freefont-ttf_20211204%2bsvn4273-4build1_all.deb  Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 91.189.92.22 443]
+E: Failed to fetch https://security.ubuntu.com/ubuntu/pool/universe/u/unifont/fonts-unifont_16.0.04-1build1_all.deb  Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 91.189.92.22 443]
+E: Failed to fetch https://security.ubuntu.com/ubuntu/pool/universe/f/fonts-wqy-zenhei/fonts-wqy-zenhei_0.9.45-8build1_all.deb  Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 185.125.190.81 443]
+E: Unable to fetch some archives, maybe run apt update or try with --fix-missing?
+Failed to install browsers
+Error: Installation process exited with code: 100
 === __run_13
-WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
-WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
-[job rutas_bootstrap · pronostico] FAILED: [UNSUPPORTED_FEATURE.AI_FUNCTION_PREVIEW] The feature is not supported: AI function ai_forecast is in preview and currently disabled in this environment. SQLSTATE: 0A000
-[job rutas_bootstrap · pronostico] FAILED: [UNSUPPORTED_FEATURE.AI_FUNCTION_PREVIEW] The feature is not supported: AI function ai_forecast is in preview and currently disabled in this environment. SQLSTATE: 0A000
+Traceback (most recent call last):
+  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/databricks/sdk/config.py", line 843, in init_auth
+    self._header_factory = self._credentials_strategy(self)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/databricks/sdk/credentials_provider.py", line 1539, in __call__
+    raise ValueError(
+ValueError: cannot configure default credentials, please check https://docs.databricks.com/en/dev-tools/auth.html#databricks-client-unified-authentication to configure credentials for your preferred authentication method.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/databricks/sdk/config.py", line 331, in __init__
+    self.init_auth()
+  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/databricks/sdk/config.py", line 848, in init_auth
+    raise ValueError(f"{self._credentials_strategy.auth_type()} auth: {e}") from e
+ValueError: default auth: cannot configure default credentials, please check https://docs.databricks.com/en/dev-tools/auth.html#databricks-client-unified-authentication to configure credentials for your preferred authentication method.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/scripts/plataforma/diagnostico.py", line 29, in <module>
+    main()
+  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/scripts/plataforma/diagnostico.py", line 9, in main
+    w = WorkspaceClient()
+        ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/databricks/sdk/__init__.py", line 350, in __init__
+    config = client.Config(
+             ^^^^^^^^^^^^^^
+  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/databricks/sdk/config.py", line 335, in __init__
+    raise ValueError(message) from e
+ValueError: default auth: cannot configure default credentials, please check https://docs.databricks.com/en/dev-tools/auth.html#databricks-client-unified-authentication to configure credentials for your preferred authentication method. Config: auth_type=azure-cli. Env: DATABRICKS_AUTH_TYPE
 === __run_14
