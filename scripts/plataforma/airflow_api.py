@@ -63,11 +63,23 @@ class Airflow:
         self.req("PATCH", f"/dags/{dag}", json={"is_paused": False}).raise_for_status()
 
     def backfill(self, dag: str, desde: str, hasta: str) -> None:
-        r = self.req("POST", "/backfills", json={"dag_id": dag, "from_date": f"{desde}T00:00:00Z", "to_date": f"{hasta}T23:59:59Z",
-                                                 "run_backwards": False, "dag_run_conf": {}, "reprocess_behavior": "none",
-                                                 "max_active_runs": 3})
-        if r.status_code >= 400:
-            raise SystemExit(f"backfill {dag}: {r.status_code} {r.text[:300]}")
+        """POST /backfills; si la API falla (500 con SQLite ocupado en el standalone), corridas día por día con logical_date."""
+        for intento in range(3):
+            r = self.req("POST", "/backfills", json={"dag_id": dag, "from_date": f"{desde}T00:00:00Z", "to_date": f"{hasta}T23:59:59Z",
+                                                     "run_backwards": False, "dag_run_conf": {}, "reprocess_behavior": "none",
+                                                     "max_active_runs": 2})
+            if r.status_code < 400 or r.status_code == 409:
+                return
+            print(f"backfill {dag}: {r.status_code} {r.text[:300]} (intento {intento + 1})")
+            time.sleep(15 * (intento + 1))
+        d = date.fromisoformat(desde)
+        while d <= date.fromisoformat(hasta):
+            r = self.req("POST", f"/dags/{dag}/dagRuns", json={"logical_date": f"{d.isoformat()}T06:00:00Z",
+                                                                "dag_run_id": f"manual_{d.isoformat()}"})
+            if r.status_code >= 400 and r.status_code != 409:
+                raise SystemExit(f"corrida {dag} {d}: {r.status_code} {r.text[:300]}")
+            d += timedelta(days=1)
+            time.sleep(2)
 
     def disparar(self, dag: str) -> None:
         r = self.req("POST", f"/dags/{dag}/dagRuns", json={"logical_date": None})

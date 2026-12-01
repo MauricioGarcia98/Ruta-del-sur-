@@ -151,7 +151,8 @@ jobs:
             || echo "::warning::la app o Lakebase no se pudieron desplegar (¿no disponible en la región?): sigue sin la app"
 
       - name: "10. Capturas reales (Azure, Airflow, Databricks, app)"
-        if: success() && (contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion))
+        # corre aunque haya fallado un paso anterior (con la plataforma levantada): las capturas muestran lo que hay
+        if: "!cancelled() && env.AIRFLOW_URL != '' && (contains(fromJSON('[\"up\",\"capturas\"]'), steps.q.outputs.accion))"
         run: python scripts/plataforma/capturas.py
 
       - name: Diagnóstico
@@ -166,6 +167,7 @@ jobs:
           import re, pathlib
           p = pathlib.Path("estado/plataforma.log")
           t = p.read_text(errors="replace") if p.exists() else ""
+          t = re.sub(r"::add-mask::.*", "::add-mask::***", t)  # el valor enmascarado ES el secreto (postmortem 09)
           pats = [r"SharedAccessKey=[^;\s\"']+", r"(postgres(?:ql)?://[^:\s]+:)[^@\s]+@", r"(?i)(password|passwd|secret|token|pwd)([\"'=:\s]+)[^\s\"',;]+",
                   r"eyJ[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+", r"dapi[0-9a-f]{32}", r"Aa1![A-Za-z0-9]{20,}"]
           for x in pats:

@@ -807,7 +807,7 @@ CAT_FINANZAS=rds_finanzas_dev
 CAT_COMERCIAL=rds_comercial_dev
 
 === __run_5
-::add-mask::Endpoint=sb://ehns-rutasdelsu-a1f1e.servicebus.windows.net/;SharedAccessKeyName=app-choferes-send;***;EntityPath=gps
+::add-mask::***
 SFTP transportesnorte: 271 archivos
 SFTP correolitoral: 271 archivos
 SFTP expresopampa: 271 archivos
@@ -844,7 +844,7 @@ WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token
 WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
 448 archivos → /Volumes/rds_operaciones_dev/raw/landing
 === __run_9
-::add-mask::sW0mBb1MVsNeirucG52eJlQuxspq
+::add-mask::***
 backfill portal_TN: 500 Internal Server Error
 ::warning::Airflow con fallas (sigue el bootstrap)
 === __run_10

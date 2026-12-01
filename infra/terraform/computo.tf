@@ -223,7 +223,7 @@ resource "azurerm_container_app" "airflow" {
   }
   secret {
     name  = "admin-pass"
-    value = random_password.p["airflow-admin"].result
+    value = random_password.p["airflow-admin-r2"].result
   }
   template {
     min_replicas = 1

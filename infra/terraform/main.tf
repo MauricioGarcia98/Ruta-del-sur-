@@ -43,7 +43,7 @@ resource "azurerm_resource_group" "main" {
 
 # ---------------------------------------------------------------- secretos generados (quedan en Key Vault)
 resource "random_password" "p" {
-  for_each = toset(["pg-admin", "sql-admin", "admin-token", "la-client-secret", "rs-api-key", "my-api-key", "airflow-admin"])
+  for_each = toset(["pg-admin", "sql-admin", "admin-token", "la-client-secret", "rs-api-key", "my-api-key", "airflow-admin-r2"])  # r2: rotada tras quedar en un log público (postmortem 09)
   length   = 28
   special  = false
 }
@@ -82,7 +82,7 @@ locals {
     "eventhub-gps-listen"               = azurerm_eventhub_authorization_rule.gps_listen.primary_connection_string
     "eventhub-gps-send"                 = azurerm_eventhub_authorization_rule.gps_send.primary_connection_string
     "admin-token"                       = random_password.p["admin-token"].result
-    "airflow-admin-pass"                = random_password.p["airflow-admin"].result
+    "airflow-admin-pass"                = random_password.p["airflow-admin-r2"].result
   }
 }
 

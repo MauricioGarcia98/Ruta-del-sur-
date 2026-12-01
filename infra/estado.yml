@@ -16,3 +16,4 @@ accion: up
 # 2026-12-01T14:25Z: up (alertas por mail del pipeline solo en prod/demo: el SP no tiene mail)
 # 2026-12-01T14:10Z: capturas reales (permiso de Graph User.ReadWrite.All otorgado por el usuario): portal de Azure, Databricks, Airflow, GitHub
 # 2026-12-01T14:45Z: up (clave de Airflow en Key Vault; ai_forecast opcional porque es preview deshabilitada en el workspace)
+# 2026-12-01T15:40Z: up (clave de Airflow rotada, Genie sin tablas inexistentes, backfill resiliente, capturas aunque falle un paso)

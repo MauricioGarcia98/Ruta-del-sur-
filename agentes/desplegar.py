@@ -67,12 +67,23 @@ def _id(semilla: str) -> str:
     return uuid.uuid5(uuid.NAMESPACE_URL, semilla).hex
 
 
+def _existe(w, tabla: str) -> bool:
+    try:
+        return bool(w.tables.exists(tabla).table_exists)
+    except Exception:  # noqa: BLE001 - sin permiso para consultar: que lo resuelva la API de Genie
+        return True
+
+
 def genie(w, target: str, ids: dict, nombre: str = "operaciones") -> str:
     """Crea o actualiza un Genie Agent desde agentes/genie/<nombre>.yml (tablas, Metric Views, funciones de UC, ejemplos)."""
     c = catalogos(target)
     fmt = {"op": c["operaciones"], "fin": c["finanzas"], "com": c["comercial"]}
     cfg = yaml.safe_load((ROOT / f"agentes/genie/{nombre}.yml").read_text(encoding="utf-8"))
-    ds = {"tables": sorted([{"identifier": t.format(**fmt)} for t in cfg["tablas"]], key=lambda x: x["identifier"])}
+    tablas = [t.format(**fmt) for t in cfg["tablas"]]
+    faltan = [t for t in tablas if not _existe(w, t)]  # p. ej. el pronóstico si ai_forecast está deshabilitado
+    if faltan:
+        print(f"Genie {nombre}: sin {faltan} (no existen en este workspace)")
+    ds = {"tables": sorted([{"identifier": t} for t in tablas if t not in faltan], key=lambda x: x["identifier"])}
     if cfg.get("metric_views"):
         ds["metric_views"] = sorted([{"identifier": t.format(**fmt)} for t in cfg["metric_views"]], key=lambda x: x["identifier"])
     instr = {
