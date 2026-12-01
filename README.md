@@ -6,7 +6,7 @@
 > después de [AndesCrédito](https://github.com/MauricioGarcia98/Andes-credito). La empresa es inventada. Los problemas,
 > las fuentes, los defectos de los datos y las fallas son los que pasan en producción.
 
-![Reclamos propuestos por el agente](docs/capturas/databricks/06-agente-reclamos.png)
+![Reclamos propuestos por el agente (reporte con datos de la API, no es captura de la UI)](docs/evidencias/api/06-agente-reclamos.png)
 
 📖 [Tutorial "construilo desde cero"](docs/tutorial/) · 🧭 [Guía paso a paso](docs/guia-paso-a-paso.md) · ☁️ [Levantar / borrar con un botón](docs/plataforma.md) ·
 🧩 [Casos y análisis ciego](docs/casos/) · 🧠 [Evaluación de la IA](docs/evaluacion-ia.md) · 📐 [Decisiones técnicas (ADRs)](docs/decisiones-tecnicas.md) ·
@@ -117,7 +117,7 @@ el caso 1 y cambié la herramienta para que no vuelva a pasar.
 
 Detalle, incluido lo que salió mal: [docs/evaluacion-ia.md](docs/evaluacion-ia.md).
 
-![La plataforma contra la verdad](docs/capturas/databricks/07-verificacion-verdad.png)
+![La plataforma contra la verdad](docs/evidencias/api/07-verificacion-verdad.png)
 
 ## Lo que cambió en el camino (y está documentado)
 

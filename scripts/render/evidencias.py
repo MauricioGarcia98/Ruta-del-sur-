@@ -5,7 +5,7 @@ workflow `up` crea un usuario temporal y saca capturas reales de la UI (scripts/
 de demostración se hace lo mismo que en AndesCrédito con Free Edition: se consultan las APIs (pipelines, jobs, tablas,
 Genie, agentes, MLflow) y se dibuja una página por evidencia, marcada como "render de datos reales".
 
-    python scripts/render/evidencias.py --target demo        # → docs/capturas/databricks/*.png (+ html/)
+    python scripts/render/evidencias.py --target demo        # → docs/evidencias/api/*.png (+ html/)
 """
 
 from __future__ import annotations
@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from agentes.comun import catalogos, leer_ids, preguntar_genie, sql  # noqa: E402
 
-OUT = ROOT / "docs" / "capturas" / "databricks"
+OUT = ROOT / "docs" / "evidencias" / "api"  # reportes armados con datos reales de la API: NO son capturas de la UI
 
 CSS = """
 :root{--bg:#f7f8fa;--card:#fff;--ink:#1c2230;--mute:#5d6676;--line:#e2e5ea;--ok:#1a7f4e;--bad:#b4231a;--acc:#2f5bd3;--warn:#a15c00}

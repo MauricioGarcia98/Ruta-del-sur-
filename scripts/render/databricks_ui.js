@@ -63,7 +63,7 @@ async function enLogin(page) {
     || page.url().includes('login.microsoftonline');
 }
 
-async function login(page) {
+async function login(page, destino = host) {   // destino: workspace o portal de Azure (mismo login de Entra ID)
   await page.goto(host + '/', { waitUntil: 'domcontentloaded', timeout: 120000 });
   for (let i = 0; i < 80; i++) {                      // máquina de estados del login
     await page.waitForTimeout(2500);
@@ -152,7 +152,9 @@ async function login(page) {
     if (await clickIf(page, 'input[value=Accept], button:has-text("Accept")', 800)) {
       continue;                                       // consentimiento de la app
     }
-    if (page.url().startsWith(host) && !(await enLogin(page))) {
+    if (/Stay signed in|Mantener la sesi[oó]n iniciada/i.test(await page.locator('body').innerText().catch(() => ''))
+        && await clickRol(page, /^(No)$/i, 1500)) continue;
+    if (page.url().startsWith(destino) && !(await enLogin(page))) {
       await page.waitForTimeout(4000);
       if (!(await enLogin(page))) return;            // adentro del workspace
     }
@@ -185,7 +187,12 @@ async function login(page) {
       await page.goto(t.url || (host + t.path), { waitUntil: 'domcontentloaded', timeout: 120000 });
       await page.waitForLoadState('networkidle', { timeout: 60000 }).catch(() => {});
       await page.waitForTimeout(t.wait || 8000);
-      await clickIf(page, 'button:has-text("Got it"), button:has-text("Entendido"), button[aria-label=Close]', 1000);
+      if (t.url && !t.url.startsWith(host) && await enLogin(page)) {   // portal de Azure: el mismo usuario entra por SSO
+        await login(page, new URL(t.url).origin);
+        await page.goto(t.url, { waitUntil: 'domcontentloaded', timeout: 120000 });
+        await page.waitForTimeout(t.wait || 8000);
+      }
+      await clickIf(page, 'button:has-text("Got it"), button:has-text("Entendido"), button:has-text("Maybe later"), button:has-text("Quizás más tarde"), button[aria-label=Close]', 1000);
       if (t.genie) {
         const box = page.locator('textarea').first();
         await box.click({ timeout: 30000 });

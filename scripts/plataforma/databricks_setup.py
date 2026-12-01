@@ -209,6 +209,11 @@ def demo_user(w: WorkspaceClient) -> str:
                    schemas=[iam.PatchSchema.URN_IETF_PARAMS_SCIM_API_MESSAGES_2_0_PATCH_OP])
     for cat in ESQUEMAS:
         sql(w, f"GRANT USE CATALOG, USE SCHEMA, SELECT, EXECUTE, READ VOLUME ON CATALOG {cat} TO `{upn}`")
+    if os.getenv("RG") and os.getenv("AZURE_SUBSCRIPTION_ID"):  # Reader en el resource group: capturas del portal de Azure
+        oid = graph("GET", f"/users/{upn}")["id"]
+        subprocess.run(["az", "role", "assignment", "create", "--assignee-object-id", oid, "--assignee-principal-type", "User",
+                        "--role", "Reader", "--scope", f"/subscriptions/{os.environ['AZURE_SUBSCRIPTION_ID']}/resourceGroups/{os.environ['RG']}",
+                        "-o", "none"], check=False)
     gh_env("CAP_USER", upn)
     gh_env("CAP_PASS", password, secreto=True)
     totp = kv and subprocess.run(["az", "keyvault", "secret", "show", "--vault-name", kv, "-n", "capturas-totp", "--query", "value",

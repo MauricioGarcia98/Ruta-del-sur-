@@ -4,7 +4,9 @@
    jobs, corrida del bootstrap, grafo del pipeline, dashboard publicado, catálogo y linaje, los tres Genie respondiendo,
    el experimento de MLflow y la app de aprobación.
 2. Interfaz de Airflow (LoadBalancer del api-server; usuario admin del chart): DAGs, grafo del orquestador con Cosmos.
-3. Evidencias desde la API (scripts/render/evidencias.py) y recursos del resource group (ARM).
+3. Portal de Azure (mismo usuario temporal, rol Reader en el resource group): resource group, Container Apps, Event Hubs,
+   storage con SFTP, workspace de Databricks.
+Los reportes armados con datos de la API (scripts/render/evidencias.py) van a docs/evidencias/api: no son capturas.
 """
 
 from __future__ import annotations
@@ -53,6 +55,15 @@ def targets(w: WorkspaceClient) -> list[dict]:
     app = next((a for a in w.apps.list() if a.name == f"rutas-reclamos-{TARGET}"), None)
     if app and app.url:
         t.append({"name": "46-ui-app-reclamos", "url": app.url, "wait": 15000})
+    portal = f"https://portal.azure.com/#@{os.environ.get('AZURE_DOMAIN', '')}/resource/subscriptions/{os.environ.get('AZURE_SUBSCRIPTION_ID', '')}/resourceGroups/{os.environ.get('RG', '')}"
+    rec = {"ehns": os.environ.get("EVENTHUBS_NAMESPACE"), "st": os.environ.get("STORAGE_ACCOUNT")}
+    t.append({"name": "20-portal-resource-group", "url": f"{portal}/overview", "wait": 20000})
+    t.append({"name": "21-portal-container-apps", "url": f"{portal}/providers/Microsoft.App/containerApps/ca-rutasdelsu-airflow/overview", "wait": 20000})
+    if rec["ehns"]:
+        t.append({"name": "22-portal-event-hubs", "url": f"{portal}/providers/Microsoft.EventHub/namespaces/{rec['ehns']}/overview", "wait": 20000})
+    if rec["st"]:
+        t.append({"name": "23-portal-storage-sftp", "url": f"{portal}/providers/Microsoft.Storage/storageAccounts/{rec['st']}/sftp", "wait": 20000})
+    t.append({"name": "24-portal-databricks", "url": f"{portal}/providers/Microsoft.Databricks/workspaces/dbw-rutasdelsur/overview", "wait": 20000})
     return t
 
 
@@ -73,7 +84,7 @@ def recursos_azure() -> Path:
     rows = json.loads(subprocess.run(["az", "resource", "list", "-g", rg, "-o", "json"], check=True, capture_output=True, text=True).stdout)
     cuerpo = "".join(f"<tr><td><b>{html.escape(r['name'])}</b></td><td>{html.escape(r['type'])}</td><td>{html.escape(r.get('location', ''))}</td>"
                      f"<td>{html.escape((r.get('sku') or {}).get('name', '') or '')}</td></tr>" for r in sorted(rows, key=lambda r: r["type"]))
-    p = OUT / "html" / "39-azure-recursos.html"
+    p = ROOT / "docs" / "evidencias" / "api" / "html" / "39-azure-recursos.html"
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(f"""<!doctype html><html><head><meta charset='utf-8'><style>body{{margin:0;background:#eef1f5;font-family:Segoe UI,sans-serif;padding:28px}}
 .win{{max-width:1180px;margin:auto;border-radius:12px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.18);background:#fff}}
@@ -88,7 +99,7 @@ def main() -> None:
     w = WorkspaceClient()
     OUT.mkdir(parents=True, exist_ok=True)
     subprocess.run([sys.executable, "scripts/render/evidencias.py", "--target", TARGET], cwd=ROOT, check=False)
-    subprocess.run(["node", "scripts/render/screenshot.js", str(OUT), str(recursos_azure())], cwd=ROOT, check=False)
+    subprocess.run(["node", "scripts/render/screenshot.js", str(ROOT / "docs/evidencias/api"), str(recursos_azure())], cwd=ROOT, check=False)
     airflow()
     if os.getenv("CAP_USER") and os.getenv("CAP_PASS"):
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:

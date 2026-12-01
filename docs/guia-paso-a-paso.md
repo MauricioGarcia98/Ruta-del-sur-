@@ -27,28 +27,28 @@ make evidencias
 ```
 
 ### 1. Pipeline Lakeflow (bronze → silver)
-![pipeline](capturas/databricks/01-pipeline-lakeflow.png)
+![pipeline](evidencias/api/01-pipeline-lakeflow.png)
 
 ### 2. Jobs (con las fallas reales que hubo que corregir)
-![jobs](capturas/databricks/02-jobs.png)
+![jobs](evidencias/api/02-jobs.png)
 
 ### 3. dbt sobre Databricks SQL
-![dbt](capturas/databricks/03-dbt-build.png)
+![dbt](evidencias/api/03-dbt-build.png)
 
 ### 4. Facturas PDF leídas con IA vs. la verdad
-![facturas](capturas/databricks/04-ia-facturas.png)
+![facturas](evidencias/api/04-ia-facturas.png)
 
 ### 5. Genie de operaciones (modo agente)
-![genie](capturas/databricks/05-genie-operaciones.png)
+![genie](evidencias/api/05-genie-operaciones.png)
 
 ### 6. Reclamos propuestos por el agente
-![reclamos](capturas/databricks/06-agente-reclamos.png)
+![reclamos](evidencias/api/06-agente-reclamos.png)
 
 ### 7. La plataforma contra la verdad
-![verdad](capturas/databricks/07-verificacion-verdad.png)
+![verdad](evidencias/api/07-verificacion-verdad.png)
 
 ### 8. Evaluación con MLflow
-![mlflow](capturas/databricks/08-evaluacion-mlflow.png)
+![mlflow](evidencias/api/08-evaluacion-mlflow.png)
 
 ## Camino C — solo local (sin nube)
 
