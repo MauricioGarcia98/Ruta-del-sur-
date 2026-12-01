@@ -182,6 +182,7 @@ def demo_user(w: WorkspaceClient) -> str:
     upn = f"{CAP_NICK}@{os.environ['AZURE_DOMAIN']}"
     kv = os.environ.get("KEY_VAULT")
     password = "Aa1!" + "".join(secrets.choice(string.ascii_letters + string.digits) for _ in range(28))
+    oid_nuevo = None
     try:
         guardada = kv and subprocess.run(["az", "keyvault", "secret", "show", "--vault-name", kv, "-n", "capturas-pass", "--query",
                                           "value", "-o", "tsv"], capture_output=True, text=True).stdout.strip()
@@ -195,9 +196,10 @@ def demo_user(w: WorkspaceClient) -> str:
     except urllib.error.HTTPError as e:
         if e.code != 404:
             raise
-        graph("POST", "/users", {"accountEnabled": True, "displayName": "Capturas Rutas del Sur (temporal)", "mailNickname": CAP_NICK,
+        nuevo = graph("POST", "/users", {"accountEnabled": True, "displayName": "Capturas Rutas del Sur (temporal)", "mailNickname": CAP_NICK,
                                  "userPrincipalName": upn, "usageLocation": "AR",
                                  "passwordProfile": {"forceChangePasswordNextSignIn": False, "password": password}})
+        oid_nuevo = nuevo.get("id")
         if kv:
             for n, v in [("capturas-pass", password), ("capturas-totp", "none")]:
                 subprocess.run(["az", "keyvault", "secret", "set", "--vault-name", kv, "-n", n, "--value", v, "-o", "none"], check=True)
@@ -210,7 +212,16 @@ def demo_user(w: WorkspaceClient) -> str:
     for cat in ESQUEMAS:
         sql(w, f"GRANT USE CATALOG, USE SCHEMA, SELECT, EXECUTE, READ VOLUME ON CATALOG {cat} TO `{upn}`")
     if os.getenv("RG") and os.getenv("AZURE_SUBSCRIPTION_ID"):  # Reader en el resource group: capturas del portal de Azure
-        oid = graph("GET", f"/users/{upn}")["id"]
+        oid = oid_nuevo
+        for _ in range(12):  # Entra ID tarda en replicar un usuario recién creado (404 en el primer GET)
+            if oid:
+                break
+            try:
+                oid = graph("GET", f"/users/{upn}")["id"]
+            except urllib.error.HTTPError as e:
+                if e.code != 404:
+                    raise
+                time.sleep(10)
         subprocess.run(["az", "role", "assignment", "create", "--assignee-object-id", oid, "--assignee-principal-type", "User",
                         "--role", "Reader", "--scope", f"/subscriptions/{os.environ['AZURE_SUBSCRIPTION_ID']}/resourceGroups/{os.environ['RG']}",
                         "-o", "none"], check=False)
