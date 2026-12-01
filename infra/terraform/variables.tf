@@ -53,3 +53,9 @@ variable "notification_email" {
   type    = string
   default = ""
 }
+
+variable "aks_vm_size" {
+  description = "Tamaño del nodo de AKS (si la suscripción no tiene cuota de D-series, usar Standard_B4ms)"
+  type        = string
+  default     = "Standard_D4s_v3"
+}

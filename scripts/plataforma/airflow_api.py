@@ -1,7 +1,8 @@
 """Opera Airflow en AKS desde el workflow `up` (con kubectl exec: no expone la API ni guarda claves).
 
     python scripts/plataforma/airflow_api.py backfill --esperar
-      → despausa los DAGs, crea un backfill de los 8 portales (2026-01-02 → fecha de corte) y de reclamos/datos públicos,
+      → despausa los DAGs, crea un backfill de los 8 portales para los ÚLTIMOS días (el histórico ya lo cargó
+        scripts/upload_landing.py con el mismo código de normalización: 330 días × 8 DAGs en un nodo serían horas),
         espera que terminen y que el orquestador (disparado por Assets) termine en verde.
 """
 
@@ -62,8 +63,10 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("accion", choices=["backfill"])
     ap.add_argument("--esperar", action="store_true")
-    ap.add_argument("--desde", default="2026-01-02")
+    ap.add_argument("--dias", type=int, default=7, help="días hacia atrás desde la fecha de corte")
     ap.add_argument("--hasta", default=os.getenv("SIM_HASTA", "2026-11-28"))
     a = ap.parse_args()
+    from datetime import date, timedelta
+    desde = (date.fromisoformat(a.hasta) - timedelta(days=a.dias)).isoformat()
     credenciales()
-    backfill(a.esperar, a.desde, a.hasta)
+    backfill(a.esperar, desde, a.hasta)

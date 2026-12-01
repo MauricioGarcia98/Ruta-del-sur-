@@ -118,7 +118,7 @@ resource "azurerm_kubernetes_cluster" "airflow" {
 
   default_node_pool {
     name       = "sistema"
-    vm_size    = "Standard_D4s_v3" # 1 nodo: scheduler, api-server, triggerer, worker y Postgres de metadatos
+    vm_size    = var.aks_vm_size # 1 nodo: scheduler, api-server, triggerer, worker y Postgres de metadatos
     node_count = 1
   }
   identity {

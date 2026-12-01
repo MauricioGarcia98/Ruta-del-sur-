@@ -19,6 +19,7 @@ import pandas as pd
 from simulador import config as C
 
 DDL = """
+ALTER ROLE CURRENT_USER WITH REPLICATION;   -- Lakeflow Connect lee el WAL con un slot de replicación lógica
 CREATE SCHEMA IF NOT EXISTS oms;
 CREATE TABLE IF NOT EXISTS oms.ordenes (
   orden_id text PRIMARY KEY, cliente_id text NOT NULL, creada_utc timestamptz NOT NULL, ciudad text NOT NULL,

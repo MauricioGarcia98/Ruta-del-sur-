@@ -85,12 +85,18 @@ locals {
   }
 }
 
+# Los roles de Azure tardan en propagarse: sin esta espera, la primera escritura en Key Vault devuelve 403.
+resource "time_sleep" "rbac" {
+  create_duration = "90s"
+  depends_on      = [azurerm_role_assignment.kv_deployer, azurerm_role_assignment.deployer_storage]
+}
+
 resource "azurerm_key_vault_secret" "main" {
   for_each     = nonsensitive(toset(keys(local.kv_secrets)))
   name         = each.key
   value        = local.kv_secrets[each.key]
   key_vault_id = azurerm_key_vault.main.id
-  depends_on   = [azurerm_role_assignment.kv_deployer]
+  depends_on   = [time_sleep.rbac]
 }
 
 # ---------------------------------------------------------------- presupuesto

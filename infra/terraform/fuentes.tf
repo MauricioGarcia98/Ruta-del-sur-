@@ -148,3 +148,10 @@ resource "azurerm_storage_account_local_user" "sftp" {
     resource_name = azurerm_storage_container.c["sftp"].name
   }
 }
+
+# Quien despliega (GitHub por OIDC) sube los archivos de los portales y los PDF como lo harían los sistemas externos.
+resource "azurerm_role_assignment" "deployer_storage" {
+  scope                = azurerm_storage_account.lake.id
+  role_definition_name = "Storage Blob Data Contributor"
+  principal_id         = data.azurerm_client_config.current.object_id
+}

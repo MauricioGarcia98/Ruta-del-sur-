@@ -1,0 +1,17 @@
+.git
+.venv
+.venv-airflow
+node_modules
+**/__pycache__
+dbt/target
+dbt/logs
+dbt/dbt_packages
+data/dbt_ci
+data/sim_ci
+data/sim/documentos
+data/sim/verdad
+data/sim/sistemas/gps
+data/sim/sistemas/oms
+data/sim/sistemas/wms
+airflow/logs
+docs

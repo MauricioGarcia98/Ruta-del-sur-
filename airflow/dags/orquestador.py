@@ -19,11 +19,13 @@ from airflow.providers.databricks.operators.databricks import DatabricksRunNowOp
 from airflow.sdk import DAG, Asset, AssetAny
 
 DBT_DIR = Path(os.getenv("RUTAS_DBT_DIR", Path(__file__).resolve().parents[2] / "dbt"))
+DBT_BIN = os.getenv("RUTAS_DBT_BIN", "dbt")  # venv propio de dbt (sus dependencias chocan con las de Airflow)
 WAREHOUSE = os.getenv("RUTAS_WAREHOUSE_ID", "")
 
 
 def _token_dbt(context) -> None:
-    """dbt-databricks se autentica con un token de Entra ID fresco (identidad del pod): sin PAT guardados."""
+    """dbt-databricks se autentica con un token de Entra ID fresco (identidad del pod): sin PAT guardados.
+    El subproceso de dbt hereda el entorno (append_env=True)."""
     if not os.environ.get("DBT_DATABRICKS_TOKEN"):
         from rutas_comun.landing import token_databricks
         os.environ["DBT_DATABRICKS_TOKEN"] = os.environ.get("DATABRICKS_TOKEN") or token_databricks()
@@ -38,7 +40,7 @@ def dbt_group(dag):
         project_config=ProjectConfig(DBT_DIR, manifest_path=DBT_DIR / "target" / "manifest.json"),
         profile_config=ProfileConfig(profile_name="rutas_del_sur", target_name="databricks",
                                      profiles_yml_filepath=DBT_DIR / "profiles.yml"),
-        execution_config=ExecutionConfig(invocation_mode=InvocationMode.DBT_RUNNER),
+        execution_config=ExecutionConfig(dbt_executable_path=DBT_BIN, invocation_mode=InvocationMode.SUBPROCESS),
         render_config=RenderConfig(load_method=LoadMode.DBT_MANIFEST, test_behavior=TestBehavior.AFTER_EACH),
         operator_args={"append_env": True, "pre_execute": _token_dbt, "install_deps": True},
         dag=dag,

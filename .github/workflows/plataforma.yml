@@ -105,11 +105,19 @@ jobs:
         if: steps.q.outputs.accion == 'up'
         run: databricks bundle deploy -t dev --var warehouse_id=$DATABRICKS_WAREHOUSE_ID --var eventhubs_namespace=$EVENTHUBS_NAMESPACE
 
-      - name: "6. Airflow orquesta: portales (SFTP/API/mail) → landing → pipeline → dbt → IA de documentos"
+      - name: "6. Histórico masivo a la landing (mismo código que Airflow): GPS, maestros, portales, datos públicos"
         if: steps.q.outputs.accion == 'up'
-        run: python scripts/plataforma/airflow_api.py backfill --esperar
+        run: python scripts/upload_landing.py --cat-operaciones $CAT_OPERACIONES --cat-finanzas $CAT_FINANZAS --solo sistemas/gps,sistemas/maestros,portales_norm,publicos
 
-      - name: "7. Agentes (Genie de operaciones, contratos y reclamos): desplegar, evaluar (MLflow), proponer reclamos y app"
+      - name: "7. Airflow orquesta los últimos días: portales (SFTP/API/mail) → landing → pipeline → IA → dbt (Cosmos) → calidad"
+        if: steps.q.outputs.accion == 'up'
+        run: python scripts/plataforma/airflow_api.py backfill --esperar --dias 7 || echo "::warning::Airflow con fallas (sigue el bootstrap)"
+
+      - name: "8. Bootstrap: pipeline, IA de documentos, dbt, funciones de UC, Metric Views, gobierno, calidad"
+        if: steps.q.outputs.accion == 'up'
+        run: databricks bundle run rutas_bootstrap -t dev --var warehouse_id=$DATABRICKS_WAREHOUSE_ID --var eventhubs_namespace=$EVENTHUBS_NAMESPACE
+
+      - name: "9. Agentes (Genie de operaciones, contratos y reclamos): desplegar, evaluar (MLflow), proponer reclamos y app"
         if: contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion)
         run: |
           python agentes/desplegar.py --target dev
@@ -119,7 +127,7 @@ jobs:
           python scripts/plataforma/databricks_setup.py permisos-app
           databricks bundle run rutas_reclamos -t dev --var warehouse_id=$DATABRICKS_WAREHOUSE_ID
 
-      - name: "8. Capturas reales (Azure, Airflow, Databricks, app)"
+      - name: "10. Capturas reales (Azure, Airflow, Databricks, app)"
         if: contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion)
         run: python scripts/plataforma/capturas.py
 
