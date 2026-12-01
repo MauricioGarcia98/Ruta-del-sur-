@@ -387,7 +387,7 @@ Postmortem sin culpables y runbook por incidente, con la consulta de diagnóstic
 Plan B documentado por pieza, y despliegue que detecta qué está disponible (KA/Supervisor o Genie).
 
 **119. ¿Qué falta?**  
-Evaluar la clasificación de reclamos contra las etiquetas como scorer, el pronóstico de volumen con ai_forecast y correr up en Azure para las capturas de la interfaz.
+Sumar el calendario de eventos como regresor del pronóstico (el backtest da intervalos angostos en CyberMonday), decisiones humanas reales en la app y correr up en Azure para las capturas de la interfaz.
 
 **120. ¿Cómo repetís exactamente la misma empresa?**  
 Semilla fija, fecha de corte fija y el escenario revelado verificado contra el hash.
