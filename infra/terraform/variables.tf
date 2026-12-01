@@ -57,5 +57,5 @@ variable "notification_email" {
 variable "aks_vm_size" {
   description = "Tamaño del nodo de AKS (si la suscripción no tiene cuota de D-series, usar Standard_B4ms)"
   type        = string
-  default     = "Standard_D4s_v3"
+  default     = "Standard_B4s_v2" # la suscripción solo permite B-series v2 en eastus2 (error real del primer up)
 }

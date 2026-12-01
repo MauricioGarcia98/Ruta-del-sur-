@@ -71,13 +71,13 @@ jobs:
         if: steps.q.outputs.accion != 'none'
         with: { terraform_version: "1.9.8", terraform_wrapper: false }
       - name: Dependencias
-        if: steps.q.outputs.accion != 'none'
+        if: success() && (steps.q.outputs.accion != 'none')
         run: |
           uv venv -p 3.12 && uv pip install -e '.[simulador,sinks,agentes]' azure-identity
           echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
           npm install --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
       - uses: azure/login@v2
-        if: steps.q.outputs.accion != 'none'
+        if: success() && (steps.q.outputs.accion != 'none')
         with:
           client-id: ${{ env.AZURE_CLIENT_ID }}
           tenant-id: ${{ env.AZURE_TENANT_ID }}
@@ -85,17 +85,17 @@ jobs:
 
       # ------------------------------------------------------------------ UP
       - name: "1. La empresa: 11 meses de operación (escenario revelado si existe, determinístico)"
-        if: steps.q.outputs.accion == 'up'
+        if: success() && (steps.q.outputs.accion == 'up')
         run: python -m simulador.run seed --escenario auto --reset
 
       - name: "2. Azure + Unity Catalog con Terraform"
-        if: contains(fromJSON('["up","capturas","diagnostico"]'), steps.q.outputs.accion)
+        if: success() && (contains(fromJSON('["up","capturas","diagnostico"]'), steps.q.outputs.accion))
         run: |
           [ -d data/sim ] || python -m simulador.run seed --escenario auto --sin-pdfs
           bash infra/terraform/tf.sh apply
 
       - name: "3. Cargar las fuentes: OMS (Postgres), WMS (SQL Server), SFTP, documentos, GPS (Event Hubs)"
-        if: steps.q.outputs.accion == 'up'
+        if: success() && (steps.q.outputs.accion == 'up')
         run: |
           export OMS_PG_DSN=$(az keyvault secret show --vault-name $KEY_VAULT -n oms-pg-dsn --query value -o tsv); echo "::add-mask::$OMS_PG_DSN"
           export WMS_SQL_PASSWORD=$(az keyvault secret show --vault-name $KEY_VAULT -n wms-sql-password --query value -o tsv); echo "::add-mask::$WMS_SQL_PASSWORD"
@@ -106,27 +106,27 @@ jobs:
           python -m simulador.sinks.eventhubs --dias 2
 
       - name: "4. Databricks: Lakeflow Connect (CDC de OMS y WMS), system tables, usuario de capturas"
-        if: contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion)
+        if: success() && (contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion))
         run: python scripts/plataforma/databricks_setup.py setup
 
       - name: "5. Bundle: pipelines Lakeflow, jobs (dbt, IA de documentos), Metric Views, dashboard, app, Lakebase"
-        if: steps.q.outputs.accion == 'up'
+        if: success() && (steps.q.outputs.accion == 'up')
         run: databricks bundle deploy -t dev --var warehouse_id=$DATABRICKS_WAREHOUSE_ID --var eventhubs_namespace=$EVENTHUBS_NAMESPACE
 
       - name: "6. Histórico masivo a la landing (mismo código que Airflow): GPS, maestros, portales, datos públicos"
-        if: steps.q.outputs.accion == 'up'
+        if: success() && (steps.q.outputs.accion == 'up')
         run: python scripts/upload_landing.py --cat-operaciones $CAT_OPERACIONES --cat-finanzas $CAT_FINANZAS --solo sistemas/gps,sistemas/maestros,portales_norm,publicos
 
       - name: "7. Airflow orquesta los últimos días: portales (SFTP/API/mail) → landing → pipeline → IA → dbt (Cosmos) → calidad"
-        if: steps.q.outputs.accion == 'up'
+        if: success() && (steps.q.outputs.accion == 'up')
         run: python scripts/plataforma/airflow_api.py backfill --esperar --dias 7 || echo "::warning::Airflow con fallas (sigue el bootstrap)"
 
       - name: "8. Bootstrap: pipeline, IA de documentos, dbt, funciones de UC, Metric Views, gobierno, calidad"
-        if: steps.q.outputs.accion == 'up'
+        if: success() && (steps.q.outputs.accion == 'up')
         run: databricks bundle run rutas_bootstrap -t dev --var warehouse_id=$DATABRICKS_WAREHOUSE_ID --var eventhubs_namespace=$EVENTHUBS_NAMESPACE
 
       - name: "9. Agentes (Genie de operaciones, contratos y reclamos): desplegar, evaluar (MLflow), proponer reclamos y app"
-        if: contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion)
+        if: success() && (contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion))
         run: |
           python agentes/desplegar.py --target dev
           python agentes/evaluacion/evaluar.py --target dev || echo "::warning::la evaluación de agentes no pasó todos los umbrales"
@@ -136,7 +136,7 @@ jobs:
           databricks bundle run rutas_reclamos -t dev --var warehouse_id=$DATABRICKS_WAREHOUSE_ID
 
       - name: "10. Capturas reales (Azure, Airflow, Databricks, app)"
-        if: contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion)
+        if: success() && (contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion))
         run: python scripts/plataforma/capturas.py
 
       - name: Diagnóstico
