@@ -130,7 +130,7 @@ resource "azurerm_storage_container" "c" {
 
 # Un usuario SFTP por transportista, encerrado en su carpeta (como un servidor SFTP de verdad).
 resource "azurerm_storage_account_local_user" "sftp" {
-  for_each             = toset(["transportes-norte", "correo-litoral", "expreso-pampa"])
+  for_each             = toset(["transportesnorte", "correolitoral", "expresopampa"])
   name                 = each.key
   storage_account_id   = azurerm_storage_account.lake.id
   ssh_key_enabled      = false

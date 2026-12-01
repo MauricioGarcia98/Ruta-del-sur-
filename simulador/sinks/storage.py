@@ -15,7 +15,7 @@ from pathlib import Path
 
 from simulador import config as C
 
-SFTP = {"TN": "transportes-norte", "CL": "correo-litoral", "EP": "expreso-pampa"}
+SFTP = {"TN": "transportesnorte", "CL": "correolitoral", "EP": "expresopampa"}
 
 
 def _svc():

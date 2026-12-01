@@ -7,11 +7,11 @@ services:
     ports: ["8000:8000"]
   sftp:
     image: atmoz/sftp:alpine
-    command: transportes-norte:dev:1001 correo-litoral:dev:1001 expreso-pampa:dev:1001
+    command: transportesnorte:dev:1001 correolitoral:dev:1001 expresopampa:dev:1001
     volumes:
-      - ../data/sim/portales/TN:/home/transportes-norte/salida:ro
-      - ../data/sim/portales/CL:/home/correo-litoral/salida:ro
-      - ../data/sim/portales/EP:/home/expreso-pampa/salida:ro
+      - ../data/sim/portales/TN:/home/transportesnorte/salida:ro
+      - ../data/sim/portales/CL:/home/correolitoral/salida:ro
+      - ../data/sim/portales/EP:/home/expresopampa/salida:ro
   airflow:
     build: { context: .., dockerfile: airflow/Dockerfile }
     command: standalone
@@ -21,9 +21,9 @@ services:
       AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_USERS: "admin:admin"
       AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_ALL_ADMINS: "True"
       RUTAS_LANDING_LOCAL: /opt/airflow/landing
-      AIRFLOW_CONN_SFTP_TN: sftp://transportes-norte:dev@sftp:22
-      AIRFLOW_CONN_SFTP_CL: sftp://correo-litoral:dev@sftp:22
-      AIRFLOW_CONN_SFTP_EP: sftp://expreso-pampa:dev@sftp:22
+      AIRFLOW_CONN_SFTP_TN: sftp://transportesnorte:dev@sftp:22
+      AIRFLOW_CONN_SFTP_CL: sftp://correolitoral:dev@sftp:22
+      AIRFLOW_CONN_SFTP_EP: sftp://expresopampa:dev@sftp:22
       AIRFLOW_VAR_FUENTES_URL: http://fuentes:8000
       AIRFLOW_VAR_LA_CLIENT_ID: rutas-ingesta
       AIRFLOW_VAR_LA_SECRET: dev-secret

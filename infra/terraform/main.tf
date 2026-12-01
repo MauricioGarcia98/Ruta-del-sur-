@@ -68,9 +68,9 @@ resource "azurerm_role_assignment" "kv_deployer" {
 locals {
   kv_secrets = {
     # convención del secrets backend de Airflow: airflow-connections-<conn_id> (URI) y airflow-variables-<var>
-    "airflow-connections-sftp-tn"       = "sftp://${azurerm_storage_account.lake.name}.transportes-norte:${urlencode(azurerm_storage_account_local_user.sftp["transportes-norte"].password)}@${azurerm_storage_account.lake.primary_blob_host}:22"
-    "airflow-connections-sftp-cl"       = "sftp://${azurerm_storage_account.lake.name}.correo-litoral:${urlencode(azurerm_storage_account_local_user.sftp["correo-litoral"].password)}@${azurerm_storage_account.lake.primary_blob_host}:22"
-    "airflow-connections-sftp-ep"       = "sftp://${azurerm_storage_account.lake.name}.expreso-pampa:${urlencode(azurerm_storage_account_local_user.sftp["expreso-pampa"].password)}@${azurerm_storage_account.lake.primary_blob_host}:22"
+    "airflow-connections-sftp-tn"       = "sftp://${azurerm_storage_account.lake.name}.transportesnorte:${urlencode(azurerm_storage_account_local_user.sftp["transportesnorte"].password)}@${azurerm_storage_account.lake.primary_blob_host}:22"
+    "airflow-connections-sftp-cl"       = "sftp://${azurerm_storage_account.lake.name}.correolitoral:${urlencode(azurerm_storage_account_local_user.sftp["correolitoral"].password)}@${azurerm_storage_account.lake.primary_blob_host}:22"
+    "airflow-connections-sftp-ep"       = "sftp://${azurerm_storage_account.lake.name}.expresopampa:${urlencode(azurerm_storage_account_local_user.sftp["expresopampa"].password)}@${azurerm_storage_account.lake.primary_blob_host}:22"
     "airflow-variables-fuentes-url"     = local.fuentes_url
     "airflow-variables-la-client-id"    = "rutas-ingesta"
     "airflow-variables-la-secret"       = random_password.p["la-client-secret"].result
