@@ -6,56 +6,56 @@ Downloading cpython-3.12.16-linux-x86_64-gnu (download) (33.1MiB)
 Using CPython 3.12.16
 Creating virtual environment at: .venv
 Activate with: .venv/bin/activate
-Resolved 125 packages in 604ms
+Resolved 125 packages in 1.72s
    Building rutas-del-sur @ file:///home/runner/work/Ruta-del-sur-/Ruta-del-sur-
-Downloading cryptography (4.5MiB)
-Downloading pandas (11.5MiB)
-Downloading tik***
-Downloading mlflow (12.0MiB)
-Downloading mlflow-skinny (4.2MiB)
-Downloading matplotlib (9.4MiB)
-Downloading numpy (15.0MiB)
-Downloading scikit-learn (8.7MiB)
-Downloading databricks-sdk (1.3MiB)
-Downloading scipy (33.7MiB)
-Downloading botocore (16.5MiB)
-Downloading pynacl (1.3MiB)
-Downloading pyarrow (52.5MiB)
-Downloading reportlab (1.9MiB)
-Downloading aiohttp (1.8MiB)
-Downloading fonttools (6.4MiB)
-Downloading pydantic-core (2.2MiB)
-Downloading sqlalchemy (4.5MiB)
-Downloading kiwisolver (1.4MiB)
-Downloading psycopg-binary (3.7MiB)
 Downloading pillow (6.8MiB)
+Downloading botocore (16.5MiB)
+Downloading scikit-learn (8.7MiB)
+Downloading scipy (33.7MiB)
+Downloading pyarrow (52.5MiB)
+Downloading mlflow (12.0MiB)
+Downloading pandas (11.5MiB)
+Downloading numpy (15.0MiB)
+Downloading matplotlib (9.4MiB)
+Downloading psycopg-binary (3.7MiB)
+Downloading mlflow-skinny (4.2MiB)
+Downloading sqlalchemy (4.5MiB)
+Downloading cryptography (4.5MiB)
+Downloading fonttools (6.4MiB)
+Downloading reportlab (1.9MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading databricks-sdk (1.3MiB)
+Downloading aiohttp (1.8MiB)
+Downloading pynacl (1.3MiB)
+Downloading tik***
+Downloading kiwisolver (1.4MiB)
 Downloading mlflow-tracing (2.0MiB)
 Downloading pymssql (3.1MiB)
  Downloaded tik*** databricks-sdk
  Downloaded pynacl
  Downloaded kiwisolver
- Downloaded reportlab
  Downloaded aiohttp
+ Downloaded reportlab
  Downloaded mlflow-tracing
  Downloaded pydantic-core
  Downloaded pymssql
  Downloaded psycopg-binary
  Downloaded mlflow-skinny
- Downloaded cryptography
  Downloaded sqlalchemy
+ Downloaded cryptography
  Downloaded fonttools
  Downloaded pillow
  Downloaded scikit-learn
  Downloaded matplotlib
- Downloaded numpy
  Downloaded mlflow
  Downloaded pandas
+ Downloaded numpy
  Downloaded botocore
  Downloaded scipy
- Downloaded pyarrow
       Built rutas-del-sur @ file:///home/runner/work/Ruta-del-sur-/Ruta-del-sur-
-Prepared 125 packages in 1.24s
-Installed 125 packages in 162ms
+ Downloaded pyarrow
+Prepared 125 packages in 1.65s
+Installed 125 packages in 457ms
  + aiohappyeyeballs==2.7.1
  + aiohttp==3.14.5
  + aiosignal==1.4.0
@@ -185,27 +185,27 @@ Installed 125 packages in 162ms
 added 2 packages in 1s
 Installing dependencies...
 Switching to root user to install dependencies...
-Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
-Hit:2 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute InRelease
+Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
 Get:6 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease [3964 B]
-Get:3 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
-Get:4 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
-Get:5 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
 Get:7 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [192 kB]
-Get:8 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [932 kB]
-Get:9 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [207 kB]
-Get:20 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [178 kB]
-Get:10 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [404 kB]
-Get:11 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [127 kB]
-Get:12 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64v3 Packages [640 kB]
-Get:13 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [132 kB]
-Get:14 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [768 kB]
-Get:15 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-security/main Translation-en [167 kB]
-Get:16 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [231 kB]
-Get:17 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [75.0 kB]
-Get:18 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-security/restricted amd64v3 Packages [618 kB]
-Get:19 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [128 kB]
-Fetched 5216 kB in 0s (10.5 MB/s)
+Get:8 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [178 kB]
+Hit:2 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
+Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:5 http://azure.archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [932 kB]
+Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [207 kB]
+Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [404 kB]
+Get:12 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [127 kB]
+Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64v3 Packages [640 kB]
+Get:14 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [132 kB]
+Get:15 http://azure.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [768 kB]
+Get:16 http://azure.archive.ubuntu.com/ubuntu resolute-security/main Translation-en [167 kB]
+Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [231 kB]
+Get:18 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [75.0 kB]
+Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted amd64v3 Packages [618 kB]
+Get:20 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [128 kB]
+Fetched 5216 kB in 1s (10.2 MB/s)
 Reading package lists...
 Reading package lists...
 Building dependency tree...
@@ -269,22 +269,22 @@ The following NEW packages will be installed:
   xfonts-utils
 The following packages will be upgraded:
   libasound2-data libasound2t64
-2 upgraded, 9 newly installed, 0 to remove and 42 not upgraded.
+2 upgraded, 9 newly installed, 0 to remove and 47 not upgraded.
 Need to get 22.3 MB of archives.
 After this operation, 80.2 MB of additional disk space will be used.
-Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
-Get:2 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-ipafont-gothic all 00303-23ubuntu1 [3703 kB]
-Get:3 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 fonts-freefont-ttf all 20211204+svn4273-4build1 [5656 kB]
-Get:4 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-tlwg-loma-otf all 1:0.7.3-1build1 [106 kB]
-Get:5 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-unifont all 1:16.0.04-1build1 [3169 kB]
-Get:6 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-wqy-zenhei all 0.9.45-8build1 [7863 kB]
-Get:7 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libasound2t64 amd64 1.2.15.3-1ubuntu1.2 [418 kB]
-Get:8 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libasound2-data all 1.2.15.3-1ubuntu1.2 [19.7 kB]
-Get:9 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-encodings all 1:1.0.5-0ubuntu3 [576 kB]
-Get:10 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-utils amd64 1:7.7+7build1 [97.3 kB]
-Get:11 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-cyrillic all 1:1.0.5+nmu1build1 [384 kB]
-Get:12 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-scalable all 1:1.0.3-1.3build1 [304 kB]
-Fetched 22.3 MB in 1s (32.3 MB/s)
+Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+Get:2 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-ipafont-gothic all 00303-23ubuntu1 [3703 kB]
+Get:3 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 fonts-freefont-ttf all 20211204+svn4273-4build1 [5656 kB]
+Get:4 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-tlwg-loma-otf all 1:0.7.3-1build1 [106 kB]
+Get:5 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-unifont all 1:16.0.04-1build1 [3169 kB]
+Get:6 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-wqy-zenhei all 0.9.45-8build1 [7863 kB]
+Get:7 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libasound2t64 amd64 1.2.15.3-1ubuntu1.2 [418 kB]
+Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libasound2-data all 1.2.15.3-1ubuntu1.2 [19.7 kB]
+Get:9 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-encodings all 1:1.0.5-0ubuntu3 [576 kB]
+Get:10 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-utils amd64 1:7.7+7build1 [97.3 kB]
+Get:11 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-cyrillic all 1:1.0.5+nmu1build1 [384 kB]
+Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-scalable all 1:1.0.3-1.3build1 [304 kB]
+Fetched 22.3 MB in 0s (45.7 MB/s)
 Selecting previously unselected package fonts-ipafont-gothic.
 (Reading database ... 
 (Reading database ... 5%
@@ -307,7 +307,7 @@ Selecting previously unselected package fonts-ipafont-gothic.
 (Reading database ... 90%
 (Reading database ... 95%
 (Reading database ... 100%
-(Reading database ... 214066 files and directories currently installed.)
+(Reading database ... 214389 files and directories currently installed.)
 Preparing to unpack .../00-fonts-ipafont-gothic_00303-23ubuntu1_all.deb ...
 Unpacking fonts-ipafont-gothic (00303-23ubuntu1) ...
 Selecting previously unselected package fonts-freefont-ttf.
@@ -407,8 +407,8 @@ Downloading Chromium Headless Shell 131.0.6778.33 (playwright build v1148) from 
 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 100.9 MiB
 Chromium Headless Shell 131.0.6778.33 (playwright build v1148) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1148
 === __run_3
-simulación: 157,970 órdenes · 154,503 entregas · 869,628 eventos GPS · 80 facturas · 1,777 reclamos (11s) — escenario ciego
-→ /home/runner/work/Ruta-del-sur-/Ruta-del-sur-/data/sim (39s)
+simulación: 157,970 órdenes · 154,503 entregas · 869,628 eventos GPS · 80 facturas · 1,777 reclamos (16s) — escenario ciego
+→ /home/runner/work/Ruta-del-sur-/Ruta-del-sur-/data/sim (56s)
 === __run_4
 ==> Storage del estado (rg-rutasdelsur-tfstate / strutasdelsutfa1f1e)
 [0m[1mInitializing the backend...[0m
@@ -416,11 +416,11 @@ simulación: 157,970 órdenes · 154,503 entregas · 869,628 eventos GPS · 80 f
 Successfully configured the backend "azurerm"! Terraform will automatically
 use this backend unless the backend configuration changes.[0m
 [0m[1mInitializing provider plugins...[0m
+- Reusing previous version of hashicorp/helm from the dependency lock file
 - Reusing previous version of hashicorp/time from the dependency lock file
 - Reusing previous version of hashicorp/azurerm from the dependency lock file
 - Reusing previous version of hashicorp/random from the dependency lock file
 - Reusing previous version of databricks/databricks from the dependency lock file
-- Reusing previous version of hashicorp/helm from the dependency lock file
 - Installing hashicorp/time v0.14.2...
 - Installed hashicorp/time v0.14.2 (signed by HashiCorp)
 - Installing hashicorp/azurerm v4.81.0...
@@ -445,119 +445,15 @@ If you ever set or change modules or backend configuration for Terraform,
 rerun this command to reinitialize your working directory. If you forget, other
 commands will detect it and remind you to do so if necessary.[0m
 [0m[1mdata.azurerm_client_config.current: Reading...[0m[0m
+[0m[1mazurerm_resource_group.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur][0m
 [0m[1mdata.azurerm_client_config.current: Read complete after 0s [id=Y2xpZW50Q29uZmlncy9jbGllbnRJZD00NmIwYmQzNS1hOTUwLTRjZGEtYjgwNC05NWNmZmI4NjUxOGU7b2JqZWN0SWQ9MjQ2NmEyYTAtMTdkZS00MWUyLWJhNTktZTUwMjljZDljYjk0O3N1YnNjcmlwdGlvbklkPWE4MWRmMTMzLWM1NzctNDUzYy1iMDM3LWM3NTAzYTE2MWYwNjt0ZW5hbnRJZD1jNjUxNDdhOC1mNTQwLTQxNTItYmFkYi02ZWU2NThlNmY4OTc=][0m
+[0m[1mazurerm_container_registry.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e][0m
+[0m[1mazurerm_databricks_workspace.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/workspaces/dbw-rutasdelsur][0m
 
-Terraform used the selected providers to generate the following execution
-plan. Resource actions are indicated with the following symbols:
-  [32m+[0m create[0m
+[0m[1m[32mNo changes.[0m[1m Your infrastructure matches the configuration.[0m
 
-Terraform will perform the following actions:
-
-[1m  # azurerm_container_registry.main[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_container_registry" "main" {
-      [32m+[0m[0m admin_enabled                                = false
-      [32m+[0m[0m admin_*** value)
-      [32m+[0m[0m admin_username                               = (known after apply)
-      [32m+[0m[0m azuread_authentication_as_arm_policy_enabled = true
-      [32m+[0m[0m data_endpoint_host_names                     = (known after apply)
-      [32m+[0m[0m encryption                                   = (known after apply)
-      [32m+[0m[0m export_policy_enabled                        = true
-      [32m+[0m[0m id                                           = (known after apply)
-      [32m+[0m[0m location                                     = "eastus2"
-      [32m+[0m[0m login_server                                 = (known after apply)
-      [32m+[0m[0m name                                         = "acrrutasdelsua1f1e"
-      [32m+[0m[0m network_rule_bypass_for_tasks_enabled        = false
-      [32m+[0m[0m network_rule_bypass_option                   = "AzureServices"
-      [32m+[0m[0m network_rule_set                             = (known after apply)
-      [32m+[0m[0m public_network_access_enabled                = true
-      [32m+[0m[0m resource_group_name                          = "rg-rutasdelsur"
-      [32m+[0m[0m role_assignment_mode                         = "LegacyRegistryPermissions"
-      [32m+[0m[0m sku                                          = "Basic"
-      [32m+[0m[0m tags                                         = {
-          [32m+[0m[0m "gestionado_por" = "terraform"
-          [32m+[0m[0m "proyecto"       = "rutas-del-sur"
-        }
-      [32m+[0m[0m trust_policy_enabled                         = false
-      [32m+[0m[0m zone_redundancy_enabled                      = false
-    }
-
-[1m  # azurerm_databricks_workspace.main[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_databricks_workspace" "main" {
-      [32m+[0m[0m customer_managed_key_enabled      = false
-      [32m+[0m[0m disk_encryption_set_id            = (known after apply)
-      [32m+[0m[0m id                                = (known after apply)
-      [32m+[0m[0m infrastructure_encryption_enabled = false
-      [32m+[0m[0m location                          = "eastus2"
-      [32m+[0m[0m managed_disk_identity             = (known after apply)
-      [32m+[0m[0m managed_resource_group_id         = (known after apply)
-      [32m+[0m[0m managed_resource_group_name       = "databricks-rg-rutasdelsur"
-      [32m+[0m[0m name                              = "dbw-rutasdelsur"
-      [32m+[0m[0m public_network_access_enabled     = true
-      [32m+[0m[0m resource_group_name               = "rg-rutasdelsur"
-      [32m+[0m[0m sku                               = "premium"
-      [32m+[0m[0m storage_account_identity          = (known after apply)
-      [32m+[0m[0m tags                              = {
-          [32m+[0m[0m "gestionado_por" = "terraform"
-          [32m+[0m[0m "proyecto"       = "rutas-del-sur"
-        }
-      [32m+[0m[0m workspace_id                      = (known after apply)
-      [32m+[0m[0m workspace_url                     = (known after apply)
-
-      [32m+[0m[0m custom_parameters (known after apply)
-    }
-
-[1m  # azurerm_resource_group.main[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_resource_group" "main" {
-      [32m+[0m[0m id       = (known after apply)
-      [32m+[0m[0m location = "eastus2"
-      [32m+[0m[0m name     = "rg-rutasdelsur"
-      [32m+[0m[0m tags     = {
-          [32m+[0m[0m "gestionado_por" = "terraform"
-          [32m+[0m[0m "proyecto"       = "rutas-del-sur"
-        }
-    }
-
-[1mPlan:[0m 3 to add, 0 to change, 0 to destroy.
-[0m
-Changes to Outputs:
-  [32m+[0m[0m acr                    = "acrrutasdelsua1f1e"
-  [32m+[0m[0m databricks_host        = (known after apply)
-  [32m+[0m[0m databricks_resource_id = (known after apply)
-  [32m+[0m[0m location               = "eastus2"
-  [32m+[0m[0m resource_group         = "rg-rutasdelsur"
-[0m[1mazurerm_resource_group.main: Creating...[0m[0m
-[0m[1mazurerm_resource_group.main: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_resource_group.main: Still creating... [20s elapsed][0m[0m
-[0m[1mazurerm_resource_group.main: Creation complete after 23s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur][0m
-[0m[1mazurerm_container_registry.main: Creating...[0m[0m
-[0m[1mazurerm_databricks_workspace.main: Creating...[0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_container_registry.main: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_container_registry.main: Creation complete after 18s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e][0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [20s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [30s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [40s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [50s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [1m0s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [1m10s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [1m20s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [1m30s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [1m40s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [1m50s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [2m0s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [2m10s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [2m20s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [2m30s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [2m40s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [2m50s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [3m0s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [3m10s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [3m20s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [3m30s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [3m40s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [3m50s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Still creating... [4m0s elapsed][0m[0m
-[0m[1mazurerm_databricks_workspace.main: Creation complete after 4m2s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/workspaces/dbw-rutasdelsur][0m
+[0mTerraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
 [33m╷[0m[0m
 [33m│[0m [0m[1m[33mWarning: [0m[0m[1mResource targeting is in effect[0m
 [33m│[0m [0m
@@ -584,1840 +480,210 @@ Changes to Outputs:
 [33m│[0m [0merror message.
 [33m╵[0m[0m
 [0m[1m[32m
-Apply complete! Resources: 3 added, 0 changed, 0 destroyed.
+Apply complete! Resources: 0 added, 0 changed, 0 destroyed.
 [0m[0m[1m[32m
 Outputs:
 
 [0macr = "acrrutasdelsua1f1e"
+airflow_url = "https://ca-rutasdelsu-airflow.ambitioussea-7adf3cb8.eastus2.azurecontainerapps.io"
+aks = ""
+catalogos = {
+  "comercial" = "rds_comercial_dev"
+  "finanzas" = "rds_finanzas_dev"
+  "operaciones" = "rds_operaciones_dev"
+}
 databricks_host = "https://adb-7405614218456154.14.azuredatabricks.net"
 databricks_resource_id = "/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/workspaces/dbw-rutasdelsur"
+eventhubs_namespace = "ehns-rutasdelsu-a1f1e"
+fuentes_url = "https://ca-rutasdelsu-fuentes.ambitioussea-7adf3cb8.eastus2.azurecontainerapps.io"
+key_vault = "kv-rutasdelsu-a1f1e"
 location = "eastus2"
+perfil = "economico"
+pg_fqdn = ""
+pg_server = ""
 resource_group = "rg-rutasdelsur"
+sql_server = ""
+storage_account = "strutasdelsua1f1e"
+warehouse_id = "dda6778a8a3fe1fb"
 Login Succeeded
-sha256:95e1ed1d55b06649a5e1fcc1ae8be268d258a953283e5c30cd79b7024c6a401b
-acrrutasdelsua1f1e.azurecr.io/rutas-fuentes:d0ef949
-sha256:dca20ac1adffadec1b3fbf748e8b55ac9a4cd8ae32669e84bd72eb0d11607bb2
-acrrutasdelsua1f1e.azurecr.io/rutas-airflow:d0ef949
+sha256:f9a668f441f9d29dc1715c52c80e495ee8789d4459b188702b718e7b918e9f23
+acrrutasdelsua1f1e.azurecr.io/rutas-fuentes:19aa30d
+sha256:863dc778f324991d0fc5befaf148faebf729f9136e3138c941ac6b4ae8d4e465
+acrrutasdelsua1f1e.azurecr.io/rutas-airflow:19aa30d
+[0m[1mrandom_password.p["my-api-key"]: Refreshing state... [id=none][0m
+[0m[1mrandom_password.p["sql-admin"]: Refreshing state... [id=none][0m
+[0m[1mrandom_password.p["rs-api-key"]: Refreshing state... [id=none][0m
+[0m[1mrandom_password.p["airflow-admin"]: Refreshing state... [id=none][0m
+[0m[1mrandom_password.p["pg-admin"]: Refreshing state... [id=none][0m
+[0m[1mrandom_password.p["la-client-*** Refreshing state... [id=none][0m
+[0m[1mrandom_password.p["admin-*** Refreshing state... [id=none][0m
 [0m[1mdata.azurerm_client_config.current: Reading...[0m[0m
 [0m[1mazurerm_resource_group.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur][0m
 [0m[1mdata.azurerm_client_config.current: Read complete after 0s [id=Y2xpZW50Q29uZmlncy9jbGllbnRJZD00NmIwYmQzNS1hOTUwLTRjZGEtYjgwNC05NWNmZmI4NjUxOGU7b2JqZWN0SWQ9MjQ2NmEyYTAtMTdkZS00MWUyLWJhNTktZTUwMjljZDljYjk0O3N1YnNjcmlwdGlvbklkPWE4MWRmMTMzLWM1NzctNDUzYy1iMDM3LWM3NTAzYTE2MWYwNjt0ZW5hbnRJZD1jNjUxNDdhOC1mNTQwLTQxNTItYmFkYi02ZWU2NThlNmY4OTc=][0m
-[0m[1mazurerm_databricks_workspace.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/workspaces/dbw-rutasdelsur][0m
+[0m[1mazurerm_databricks_access_connector.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/accessConnectors/ac-rutasdelsu][0m
 [0m[1mazurerm_container_registry.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e][0m
+[0m[1mazurerm_log_analytics_workspace.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.OperationalInsights/workspaces/log-rutasdelsu][0m
+[0m[1mazurerm_user_assigned_identity.airflow: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-rutasdelsu-airflow][0m
+[0m[1mazurerm_user_assigned_identity.fuentes: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-rutasdelsu-fuentes][0m
+[0m[1mazurerm_databricks_workspace.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/workspaces/dbw-rutasdelsur][0m
+[0m[1mazurerm_key_vault.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.KeyVault/vaults/kv-rutasdelsu-a1f1e][0m
+[0m[1mazurerm_eventhub_namespace.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e][0m
+[0m[1mazurerm_storage_account.lake: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e][0m
+[0m[1mazurerm_container_app_environment.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/managedEnvironments/cae-rutasdelsu][0m
+[0m[1mazurerm_role_assignment.fuentes_pull: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/4e36fbba-9855-9177-dfee-b1a6d31d98d7][0m
+[0m[1mdatabricks_secret_scope.main: Refreshing state... [id=rutas-del-sur][0m
+[0m[1mdatabricks_group.g["data_engineers"]: Refreshing state... [id=2122630426365317][0m
+[0m[1mdatabricks_group.g["compras_aprobadores"]: Refreshing state... [id=2123518083788236][0m
+[0m[1mdatabricks_sql_endpoint.main: Refreshing state... [id=dda6778a8a3fe1fb][0m
+[0m[1mdatabricks_group.g["directorio"]: Refreshing state... [id=2123254887584906][0m
+[0m[1mdatabricks_group.g["finanzas_analistas"]: Refreshing state... [id=2125071789120456][0m
+[0m[1mdatabricks_group.g["operaciones_analistas"]: Refreshing state... [id=2127757492316095][0m
+[0m[1mdatabricks_group.g["pii_readers"]: Refreshing state... [id=2126959048875429][0m
+[0m[1mdatabricks_group.g["comercial_analistas"]: Refreshing state... [id=2121421246228163][0m
+[0m[1mazurerm_role_assignment.kv_deployer: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.KeyVault/vaults/kv-rutasdelsu-a1f1e/providers/Microsoft.Authorization/roleAssignments/ec75ff45-4889-c086-82f6-9d9dbe027650][0m
+[0m[1mazurerm_eventhub.gps: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e/eventhubs/gps][0m
+[0m[1mazurerm_container_app.fuentes[0]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-fuentes][0m
+[0m[1mazurerm_role_assignment.airflow_kv: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.KeyVault/vaults/kv-rutasdelsu-a1f1e/providers/Microsoft.Authorization/roleAssignments/90993b78-fd67-adee-62f5-62b19e746bcc][0m
+[0m[1mazurerm_role_assignment.airflow_pull: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/00c56130-e88d-38cb-22f0-e61868e8b249][0m
+[0m[1mdatabricks_service_principal.airflow: Refreshing state... [id=144140485151594][0m
+[0m[1mazurerm_role_assignment.connector_storage: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/139e3ac2-8df9-ebb2-7034-dc353fa5bb30][0m
+[0m[1mazurerm_role_assignment.deployer_storage: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/f788bf96-fdbb-b4a8-b5f1-eebefb552c43][0m
+[0m[1mazurerm_storage_container.c["documentos"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/blobServices/default/containers/documentos][0m
+[0m[1mazurerm_storage_container.c["lakehouse"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/blobServices/default/containers/lakehouse][0m
+[0m[1mazurerm_storage_container.c["sftp"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/blobServices/default/containers/sftp][0m
+[0m[1mdatabricks_permissions.warehouse: Refreshing state... [id=/sql/warehouses/dda6778a8a3fe1fb][0m
+[0m[1mdatabricks_group_member.airflow_de: Refreshing state... [id=2122630426365317|144140485151594][0m
+[0m[1mazurerm_eventhub_authorization_rule.gps_listen: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e/eventhubs/gps/authorizationRules/databricks-listen][0m
+[0m[1mazurerm_eventhub_authorization_rule.gps_send: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e/eventhubs/gps/authorizationRules/app-choferes-send][0m
+[0m[1mazurerm_storage_account_local_user.sftp["correolitoral"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/localUsers/correolitoral][0m
+[0m[1mazurerm_storage_account_local_user.sftp["expresopampa"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/localUsers/expresopampa][0m
+[0m[1mazurerm_storage_account_local_user.sftp["transportesnorte"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/localUsers/transportesnorte][0m
+[0m[1mdatabricks_storage_credential.lake: Refreshing state... [id=rutas-del-sur-lake][0m
+[0m[1mtime_sleep.rbac: Refreshing state... [id=2026-12-01T13:31:43Z][0m
+[0m[1mdatabricks_external_location.lake: Refreshing state... [id=rutas-del-sur-lake][0m
+[0m[1mdatabricks_external_location.documentos: Refreshing state... [id=rutas-del-sur-documentos][0m
+[0m[1mdatabricks_catalog.dominio["finanzas"]: Refreshing state... [id=rds_finanzas_dev][0m
+[0m[1mdatabricks_catalog.dominio["operaciones"]: Refreshing state... [id=rds_operaciones_dev][0m
+[0m[1mdatabricks_catalog.dominio["comercial"]: Refreshing state... [id=rds_comercial_dev][0m
+[0m[1mdatabricks_grants.catalogo["comercial"]: Refreshing state... [id=catalog/rds_comercial_dev][0m
+[0m[1mdatabricks_grants.catalogo["operaciones"]: Refreshing state... [id=catalog/rds_operaciones_dev][0m
+[0m[1mdatabricks_schema.s["operaciones.raw"]: Refreshing state... [id=rds_operaciones_dev.raw][0m
+[0m[1mdatabricks_grants.catalogo["finanzas"]: Refreshing state... [id=catalog/rds_finanzas_dev][0m
+[0m[1mdatabricks_schema.s["operaciones.bronze"]: Refreshing state... [id=rds_operaciones_dev.bronze][0m
+[0m[1mdatabricks_schema.s["finanzas.agentes"]: Refreshing state... [id=rds_finanzas_dev.agentes][0m
+[0m[1mazurerm_container_app.airflow[0]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-airflow][0m
+[0m[1mdatabricks_schema.s["finanzas.gold"]: Refreshing state... [id=rds_finanzas_dev.gold][0m
+[0m[1mdatabricks_schema.s["operaciones.gold"]: Refreshing state... [id=rds_operaciones_dev.gold][0m
+[0m[1mdatabricks_schema.s["operaciones.ops"]: Refreshing state... [id=rds_operaciones_dev.ops][0m
+[0m[1mdatabricks_schema.s["finanzas.raw"]: Refreshing state... [id=rds_finanzas_dev.raw][0m
+[0m[1mdatabricks_schema.s["comercial.silver"]: Refreshing state... [id=rds_comercial_dev.silver][0m
+[0m[1mdatabricks_schema.s["operaciones.silver"]: Refreshing state... [id=rds_operaciones_dev.silver][0m
+[0m[1mdatabricks_schema.s["finanzas.silver"]: Refreshing state... [id=rds_finanzas_dev.silver][0m
+[0m[1mdatabricks_schema.s["comercial.gold"]: Refreshing state... [id=rds_comercial_dev.gold][0m
+[0m[1mdatabricks_volume.documentos: Refreshing state... [id=rds_finanzas_dev.raw.documentos][0m
+[0m[1mdatabricks_volume.landing: Refreshing state... [id=rds_operaciones_dev.raw.landing][0m
+[0m[1mdatabricks_secret.s["eventhub-gps-listen"]: Refreshing state... [id=rutas-del-sur|||eventhub-gps-listen][0m
+[0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-cl"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-connections-sftp-cl/312d6c7eb63e4dcb973686ca408945bd][0m
+[0m[1mazurerm_key_vault_secret.main["airflow-variables-la-client-id"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-la-client-id/b802eef92c524c61a28abe14ef7b8bff][0m
+[0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-tn"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-connections-sftp-tn/f8f99c4ff9b04f6fb1b7fe01eda91307][0m
+[0m[1mazurerm_key_vault_secret.main["airflow-variables-rs-api-key"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-rs-api-key/ef0f880659f54236a8a279836b3fb31e][0m
+[0m[1mazurerm_key_vault_secret.main["airflow-variables-fuentes-url"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-fuentes-url/c87c0f370f534d7684bacff5b74ecc7d][0m
+[0m[1mazurerm_key_vault_secret.main["admin-*** Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/admin-token/4f4dee3408774e91a56c501de535e343][0m
+[0m[1mazurerm_key_vault_secret.main["airflow-variables-la-*** Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-la-secret/5a50515432c14e2e97524e78eb4dfb35][0m
+[0m[1mazurerm_key_vault_secret.main["eventhub-gps-send"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/eventhub-gps-send/594777546b7345028462256345eaa5ca][0m
+[0m[1mazurerm_key_vault_secret.main["eventhub-gps-listen"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/eventhub-gps-listen/288e5703bfa5425d95edf4ab7eec07cf][0m
+[0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-ep"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-connections-sftp-ep/42a8c1f8d9a3403ead7fd4a2b1084ed0][0m
+[0m[1mazurerm_key_vault_secret.main["airflow-variables-my-api-key"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-my-api-key/a0ba0d4e9ff14546b709e131518de744][0m
+[0m[1mazurerm_key_vault_secret.main["airflow-variables-databricks-host"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-databricks-host/0c37635fb8e146819658cc159bd4981e][0m
 
 Terraform used the selected providers to generate the following execution
 plan. Resource actions are indicated with the following symbols:
-  [32m+[0m create[0m
+  [33m~[0m update in-place[0m
 
 Terraform will perform the following actions:
 
-[1m  # azurerm_container_app.airflow[0][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_container_app" "airflow" {
-      [32m+[0m[0m container_app_environment_id  = (known after apply)
-      [32m+[0m[0m custom_domain_verification_id = (sensitive value)
-      [32m+[0m[0m id                            = (known after apply)
-      [32m+[0m[0m latest_revision_fqdn          = (known after apply)
-      [32m+[0m[0m latest_revision_name          = (known after apply)
-      [32m+[0m[0m location                      = (known after apply)
-      [32m+[0m[0m name                          = "ca-rutasdelsu-airflow"
-      [32m+[0m[0m outbound_ip_addresses         = (known after apply)
-      [32m+[0m[0m resource_group_name           = "rg-rutasdelsur"
-      [32m+[0m[0m revision_mode                 = "Single"
-      [32m+[0m[0m tags                          = {
-          [32m+[0m[0m "gestionado_por" = "terraform"
-          [32m+[0m[0m "proyecto"       = "rutas-del-sur"
+[1m  # azurerm_container_app.airflow[0][0m will be updated in-place
+[0m  [33m~[0m[0m resource "azurerm_container_app" "airflow" {
+        id                            = "/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-airflow"
+        name                          = "ca-rutasdelsu-airflow"
+        tags                          = {
+            "gestionado_por" = "terraform"
+            "proyecto"       = "rutas-del-sur"
         }
+      [31m-[0m[0m workload_profile_name         = "Consumption" [90m-> null[0m[0m
+        [90m# (9 unchanged attributes hidden)[0m[0m
 
-      [32m+[0m[0m identity {
-          [32m+[0m[0m identity_ids = (known after apply)
-          [32m+[0m[0m principal_id = (known after apply)
-          [32m+[0m[0m tenant_id    = (known after apply)
-          [32m+[0m[0m type         = "UserAssigned"
-        }
+      [33m~[0m[0m template {
+            [90m# (6 unchanged attributes hidden)[0m[0m
 
-      [32m+[0m[0m ingress {
-          [32m+[0m[0m allow_insecure_connections = false
-          [32m+[0m[0m custom_domain              = (known after apply)
-          [32m+[0m[0m external_enabled           = true
-          [32m+[0m[0m fqdn                       = (known after apply)
-          [32m+[0m[0m target_port                = 8080
-          [32m+[0m[0m transport                  = "auto"
+          [33m~[0m[0m container {
+              [33m~[0m[0m image             = "acrrutasdelsua1f1e.azurecr.io/rutas-airflow:d0ef949" [33m->[0m[0m "acrrutasdelsua1f1e.azurecr.io/rutas-airflow:19aa30d"
+                name              = "airflow"
+                [90m# (5 unchanged attributes hidden)[0m[0m
 
-          [32m+[0m[0m traffic_weight {
-              [32m+[0m[0m latest_revision = true
-              [32m+[0m[0m percentage      = 100
+                [90m# (11 unchanged blocks hidden)[0m[0m
             }
         }
 
-      [32m+[0m[0m registry {
-          [32m+[0m[0m identity = (known after apply)
-          [32m+[0m[0m server   = "acrrutasdelsua1f1e.azurecr.io"
-        }
-
-      [32m+[0m[0m ***
-          # At least one attribute in this block is (or was) sensitive,
-          # so its contents will not be displayed.
-        }
-
-      [32m+[0m[0m template {
-          [32m+[0m[0m cooldown_period_in_seconds       = 300
-          [32m+[0m[0m max_replicas                     = 1
-          [32m+[0m[0m min_replicas                     = 1
-          [32m+[0m[0m polling_interval_in_seconds      = 30
-          [32m+[0m[0m revision_suffix                  = (known after apply)
-          [32m+[0m[0m termination_grace_period_seconds = 0
-
-          [32m+[0m[0m container {
-              [32m+[0m[0m command           = [
-                  [32m+[0m[0m "bash",
-                  [32m+[0m[0m "-c",
-                  [32m+[0m[0m "printf '{\"admin\": \"%s\"}' \"$ADMIN_PASS\" > /opt/airflow/passwords.json && exec airflow standalone",
-                ]
-              [32m+[0m[0m cpu               = 2
-              [32m+[0m[0m ephemeral_storage = (known after apply)
-              [32m+[0m[0m image             = "acrrutasdelsua1f1e.azurecr.io/rutas-airflow:d0ef949"
-              [32m+[0m[0m memory            = "4Gi"
-              [32m+[0m[0m name              = "airflow"
-
-              [32m+[0m[0m env {
-                  [32m+[0m[0m name        = "ADMIN_PASS"
-                  [32m+[0m[0m secret_name = "admin-pass"
-                }
-              [32m+[0m[0m env {
-                  [32m+[0m[0m name  = "AIRFLOW__CORE__LOAD_EXAMPLES"
-                  [32m+[0m[0m value = "False"
-                }
-              [32m+[0m[0m env {
-                  [32m+[0m[0m name  = "AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_USERS"
-                  [32m+[0m[0m value = "admin:admin"
-                }
-              [32m+[0m[0m env {
-                  [32m+[0m[0m name  = "AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_PASSWORDS_FILE"
-                  [32m+[0m[0m value = "/opt/airflow/passwords.json"
-                }
-              [32m+[0m[0m env {
-                  [32m+[0m[0m name  = "AZURE_CLIENT_ID"
-                  [32m+[0m[0m value = (known after apply)
-                }
-              [32m+[0m[0m env {
-                  [32m+[0m[0m name  = "AIRFLOW__SECRETS__BACKEND"
-                  [32m+[0m[0m value = "airflow.providers.microsoft.azure.secrets.key_vault.AzureKeyVaultBackend"
-                }
-              [32m+[0m[0m env {
-                  [32m+[0m[0m name  = "AIRFLOW__SECRETS__BACKEND_KWARGS"
-                  [32m+[0m[0m value = (known after apply)
-                }
-              [32m+[0m[0m env {
-                  [32m+[0m[0m name  = "AIRFLOW_CONN_DATABRICKS_DEFAULT"
-                  [32m+[0m[0m value = (known after apply)
-                }
-              [32m+[0m[0m env {
-                  [32m+[0m[0m name  = "RUTAS_WAREHOUSE_ID"
-                  [32m+[0m[0m value = (known after apply)
-                }
-              [32m+[0m[0m env {
-                  [32m+[0m[0m name  = "RUTAS_CAT_OPERACIONES"
-                  [32m+[0m[0m value = "rds_operaciones_dev"
-                }
-              [32m+[0m[0m env {
-                  [32m+[0m[0m name  = "DATABRICKS_HOST"
-                  [32m+[0m[0m value = "https://adb-7405614218456154.14.azuredatabricks.net"
-                }
-            }
-        }
+        [90m# (4 unchanged blocks hidden)[0m[0m
     }
 
-[1m  # azurerm_container_app.fuentes[0][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_container_app" "fuentes" {
-      [32m+[0m[0m container_app_environment_id  = (known after apply)
-      [32m+[0m[0m custom_domain_verification_id = (sensitive value)
-      [32m+[0m[0m id                            = (known after apply)
-      [32m+[0m[0m latest_revision_fqdn          = (known after apply)
-      [32m+[0m[0m latest_revision_name          = (known after apply)
-      [32m+[0m[0m location                      = (known after apply)
-      [32m+[0m[0m name                          = "ca-rutasdelsu-fuentes"
-      [32m+[0m[0m outbound_ip_addresses         = (known after apply)
-      [32m+[0m[0m resource_group_name           = "rg-rutasdelsur"
-      [32m+[0m[0m revision_mode                 = "Single"
-      [32m+[0m[0m tags                          = {
-          [32m+[0m[0m "gestionado_por" = "terraform"
-          [32m+[0m[0m "proyecto"       = "rutas-del-sur"
+[1m  # azurerm_container_app.fuentes[0][0m will be updated in-place
+[0m  [33m~[0m[0m resource "azurerm_container_app" "fuentes" {
+        id                            = "/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-fuentes"
+        name                          = "ca-rutasdelsu-fuentes"
+        tags                          = {
+            "gestionado_por" = "terraform"
+            "proyecto"       = "rutas-del-sur"
         }
+      [31m-[0m[0m workload_profile_name         = "Consumption" [90m-> null[0m[0m
+        [90m# (9 unchanged attributes hidden)[0m[0m
 
-      [32m+[0m[0m identity {
-          [32m+[0m[0m identity_ids = (known after apply)
-          [32m+[0m[0m principal_id = (known after apply)
-          [32m+[0m[0m tenant_id    = (known after apply)
-          [32m+[0m[0m type         = "UserAssigned"
-        }
+      [33m~[0m[0m template {
+            [90m# (6 unchanged attributes hidden)[0m[0m
 
-      [32m+[0m[0m ingress {
-          [32m+[0m[0m allow_insecure_connections = false
-          [32m+[0m[0m custom_domain              = (known after apply)
-          [32m+[0m[0m external_enabled           = true
-          [32m+[0m[0m fqdn                       = (known after apply)
-          [32m+[0m[0m target_port                = 8000
-          [32m+[0m[0m transport                  = "auto"
+          [33m~[0m[0m container {
+              [33m~[0m[0m image             = "acrrutasdelsua1f1e.azurecr.io/rutas-fuentes:d0ef949" [33m->[0m[0m "acrrutasdelsua1f1e.azurecr.io/rutas-fuentes:19aa30d"
+                name              = "fuentes"
+                [90m# (5 unchanged attributes hidden)[0m[0m
 
-          [32m+[0m[0m traffic_weight {
-              [32m+[0m[0m latest_revision = true
-              [32m+[0m[0m percentage      = 100
+                [90m# (3 unchanged blocks hidden)[0m[0m
             }
         }
 
-      [32m+[0m[0m registry {
-          [32m+[0m[0m identity = (known after apply)
-          [32m+[0m[0m server   = "acrrutasdelsua1f1e.azurecr.io"
-        }
+        [90m# (6 unchanged blocks hidden)[0m[0m
+    }
 
-      [32m+[0m[0m ***
-          # At least one attribute in this block is (or was) sensitive,
-          # so its contents will not be displayed.
+[1m  # azurerm_container_app_environment.main[0m will be updated in-place
+[0m  [33m~[0m[0m resource "azurerm_container_app_environment" "main" {
+        id                                          = "/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/managedEnvironments/cae-rutasdelsu"
+        name                                        = "cae-rutasdelsu"
+        tags                                        = {
+            "gestionado_por" = "terraform"
+            "proyecto"       = "rutas-del-sur"
         }
-      [32m+[0m[0m ***
-          # At least one attribute in this block is (or was) sensitive,
-          # so its contents will not be displayed.
-        }
-      [32m+[0m[0m ***
-          # At least one attribute in this block is (or was) sensitive,
-          # so its contents will not be displayed.
-        }
+        [90m# (17 unchanged attributes hidden)[0m[0m
 
-      [32m+[0m[0m template {
-          [32m+[0m[0m cooldown_period_in_seconds       = 300
-          [32m+[0m[0m max_replicas                     = 1
-          [32m+[0m[0m min_replicas                     = 0
-          [32m+[0m[0m polling_interval_in_seconds      = 30
-          [32m+[0m[0m revision_suffix                  = (known after apply)
-          [32m+[0m[0m termination_grace_period_seconds = 0
-
-          [32m+[0m[0m container {
-              [32m+[0m[0m cpu               = 0.5
-              [32m+[0m[0m ephemeral_storage = (known after apply)
-              [32m+[0m[0m image             = "acrrutasdelsua1f1e.azurecr.io/rutas-fuentes:d0ef949"
-              [32m+[0m[0m memory            = "1Gi"
-              [32m+[0m[0m name              = "fuentes"
-
-              [32m+[0m[0m env {
-                  [32m+[0m[0m name        = "ADMIN_*** secret_name = "admin-***
-              [32m+[0m[0m env {
-                  [32m+[0m[0m name        = "OAUTH_CLIENTS"
-                  [32m+[0m[0m secret_name = "oauth-clients"
-                }
-              [32m+[0m[0m env {
-                  [32m+[0m[0m name        = "CARRIER_API_KEYS"
-                  [32m+[0m[0m secret_name = "api-keys"
-                }
-            }
+      [31m-[0m[0m workload_profile {
+          [31m-[0m[0m maximum_count         = 0 [90m-> null[0m[0m
+          [31m-[0m[0m minimum_count         = 0 [90m-> null[0m[0m
+          [31m-[0m[0m name                  = "Consumption" [90m-> null[0m[0m
+          [31m-[0m[0m workload_profile_type = "Consumption" [90m-> null[0m[0m
         }
     }
 
-[1m  # azurerm_container_app_environment.main[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_container_app_environment" "main" {
-      [32m+[0m[0m custom_domain_verification_id    = (known after apply)
-      [32m+[0m[0m default_domain                   = (known after apply)
-      [32m+[0m[0m docker_bridge_cidr               = (known after apply)
-      [32m+[0m[0m id                               = (known after apply)
-      [32m+[0m[0m internal_load_balancer_enabled   = false
-      [32m+[0m[0m location                         = "eastus2"
-      [32m+[0m[0m log_analytics_workspace_id       = (known after apply)
-      [32m+[0m[0m logs_destination                 = (known after apply)
-      [32m+[0m[0m mutual_tls_enabled               = false
-      [32m+[0m[0m name                             = "cae-rutasdelsu"
-      [32m+[0m[0m platform_reserved_cidr           = (known after apply)
-      [32m+[0m[0m platform_reserved_dns_ip_address = (known after apply)
-      [32m+[0m[0m public_network_access            = (known after apply)
-      [32m+[0m[0m resource_group_name              = "rg-rutasdelsur"
-      [32m+[0m[0m static_ip_address                = (known after apply)
-      [32m+[0m[0m tags                             = {
-          [32m+[0m[0m "gestionado_por" = "terraform"
-          [32m+[0m[0m "proyecto"       = "rutas-del-sur"
-        }
-      [32m+[0m[0m zone_redundancy_enabled          = false
-    }
-
-[1m  # azurerm_databricks_access_connector.main[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_databricks_access_connector" "main" {
-      [32m+[0m[0m id                  = (known after apply)
-      [32m+[0m[0m location            = "eastus2"
-      [32m+[0m[0m name                = "ac-rutasdelsu"
-      [32m+[0m[0m resource_group_name = "rg-rutasdelsur"
-
-      [32m+[0m[0m identity {
-          [32m+[0m[0m principal_id = (known after apply)
-          [32m+[0m[0m tenant_id    = (known after apply)
-          [32m+[0m[0m type         = "SystemAssigned"
-        }
-    }
-
-[1m  # azurerm_eventhub.gps[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_eventhub" "gps" {
-      [32m+[0m[0m id                  = (known after apply)
-      [32m+[0m[0m message_retention   = 1
-      [32m+[0m[0m name                = "gps"
-      [32m+[0m[0m namespace_id        = (known after apply)
-      [32m+[0m[0m namespace_name      = (known after apply)
-      [32m+[0m[0m partition_count     = 4
-      [32m+[0m[0m partition_ids       = (known after apply)
-      [32m+[0m[0m resource_group_name = (known after apply)
-      [32m+[0m[0m status              = "Active"
-
-      [32m+[0m[0m retention_description (known after apply)
-    }
-
-[1m  # azurerm_eventhub_authorization_rule.gps_listen[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_eventhub_authorization_rule" "gps_listen" {
-      [32m+[0m[0m eventhub_name                     = "gps"
-      [32m+[0m[0m id                                = (known after apply)
-      [32m+[0m[0m listen                            = true
-      [32m+[0m[0m manage                            = false
-      [32m+[0m[0m name                              = "databricks-listen"
-      [32m+[0m[0m namespace_name                    = "ehns-rutasdelsu-a1f1e"
-      [32m+[0m[0m primary_connection_string         = (sensitive value)
-      [32m+[0m[0m primary_connection_string_alias   = (sensitive value)
-      [32m+[0m[0m primary_key                       = (sensitive value)
-      [32m+[0m[0m resource_group_name               = "rg-rutasdelsur"
-      [32m+[0m[0m secondary_connection_string       = (sensitive value)
-      [32m+[0m[0m secondary_connection_string_alias = (sensitive value)
-      [32m+[0m[0m secondary_key                     = (sensitive value)
-      [32m+[0m[0m send                              = false
-    }
-
-[1m  # azurerm_eventhub_authorization_rule.gps_send[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_eventhub_authorization_rule" "gps_send" {
-      [32m+[0m[0m eventhub_name                     = "gps"
-      [32m+[0m[0m id                                = (known after apply)
-      [32m+[0m[0m listen                            = false
-      [32m+[0m[0m manage                            = false
-      [32m+[0m[0m name                              = "app-choferes-send"
-      [32m+[0m[0m namespace_name                    = "ehns-rutasdelsu-a1f1e"
-      [32m+[0m[0m primary_connection_string         = (sensitive value)
-      [32m+[0m[0m primary_connection_string_alias   = (sensitive value)
-      [32m+[0m[0m primary_key                       = (sensitive value)
-      [32m+[0m[0m resource_group_name               = "rg-rutasdelsur"
-      [32m+[0m[0m secondary_connection_string       = (sensitive value)
-      [32m+[0m[0m secondary_connection_string_alias = (sensitive value)
-      [32m+[0m[0m secondary_key                     = (sensitive value)
-      [32m+[0m[0m send                              = true
-    }
-
-[1m  # azurerm_eventhub_namespace.main[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_eventhub_namespace" "main" {
-      [32m+[0m[0m auto_inflate_enabled                      = false
-      [32m+[0m[0m capacity                                  = 1
-      [32m+[0m[0m default_primary_connection_string         = (sensitive value)
-      [32m+[0m[0m default_primary_connection_string_alias   = (sensitive value)
-      [32m+[0m[0m default_primary_key                       = (sensitive value)
-      [32m+[0m[0m default_secondary_connection_string       = (sensitive value)
-      [32m+[0m[0m default_secondary_connection_string_alias = (sensitive value)
-      [32m+[0m[0m default_secondary_key                     = (sensitive value)
-      [32m+[0m[0m id                                        = (known after apply)
-      [32m+[0m[0m local_authentication_enabled              = true
-      [32m+[0m[0m location                                  = "eastus2"
-      [32m+[0m[0m minimum_tls_version                       = "1.2"
-      [32m+[0m[0m name                                      = "ehns-rutasdelsu-a1f1e"
-      [32m+[0m[0m network_rulesets                          = (known after apply)
-      [32m+[0m[0m public_network_access_enabled             = true
-      [32m+[0m[0m resource_group_name                       = "rg-rutasdelsur"
-      [32m+[0m[0m sku                                       = "Standard"
-      [32m+[0m[0m tags                                      = {
-          [32m+[0m[0m "gestionado_por" = "terraform"
-          [32m+[0m[0m "proyecto"       = "rutas-del-sur"
-        }
-    }
-
-[1m  # azurerm_key_vault.main[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_key_vault" "main" {
-      [32m+[0m[0m access_policy                 = (known after apply)
-      [32m+[0m[0m enable_rbac_authorization     = (known after apply)
-      [32m+[0m[0m id                            = (known after apply)
-      [32m+[0m[0m location                      = "eastus2"
-      [32m+[0m[0m name                          = "kv-rutasdelsu-a1f1e"
-      [32m+[0m[0m public_network_access_enabled = true
-      [32m+[0m[0m purge_protection_enabled      = false
-      [32m+[0m[0m rbac_authorization_enabled    = true
-      [32m+[0m[0m resource_group_name           = "rg-rutasdelsur"
-      [32m+[0m[0m sku_name                      = "standard"
-      [32m+[0m[0m soft_delete_retention_days    = 7
-      [32m+[0m[0m tags                          = {
-          [32m+[0m[0m "gestionado_por" = "terraform"
-          [32m+[0m[0m "proyecto"       = "rutas-del-sur"
-        }
-      [32m+[0m[0m tenant_id                     = "c65147a8-f540-4152-badb-6ee658e6f897"
-      [32m+[0m[0m vault_uri                     = (known after apply)
-
-      [32m+[0m[0m contact (known after apply)
-
-      [32m+[0m[0m network_acls (known after apply)
-    }
-
-[1m  # azurerm_key_vault_secret.main["admin-*** will be created
-[0m  [32m+[0m[0m resource "azurerm_key_vault_***" {
-      [32m+[0m[0m id                      = (known after apply)
-      [32m+[0m[0m key_vault_id            = (known after apply)
-      [32m+[0m[0m name                    = "admin-*** resource_id             = (known after apply)
-      [32m+[0m[0m resource_versionless_id = (known after apply)
-      [32m+[0m[0m value                   = (sensitive value)
-      [32m+[0m[0m version                 = (known after apply)
-      [32m+[0m[0m versionless_id          = (known after apply)
-    }
-
-[1m  # azurerm_key_vault_secret.main["airflow-connections-sftp-cl"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_key_vault_***" {
-      [32m+[0m[0m id                      = (known after apply)
-      [32m+[0m[0m key_vault_id            = (known after apply)
-      [32m+[0m[0m name                    = "airflow-connections-sftp-cl"
-      [32m+[0m[0m resource_id             = (known after apply)
-      [32m+[0m[0m resource_versionless_id = (known after apply)
-      [32m+[0m[0m value                   = (sensitive value)
-      [32m+[0m[0m version                 = (known after apply)
-      [32m+[0m[0m versionless_id          = (known after apply)
-    }
-
-[1m  # azurerm_key_vault_secret.main["airflow-connections-sftp-ep"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_key_vault_***" {
-      [32m+[0m[0m id                      = (known after apply)
-      [32m+[0m[0m key_vault_id            = (known after apply)
-      [32m+[0m[0m name                    = "airflow-connections-sftp-ep"
-      [32m+[0m[0m resource_id             = (known after apply)
-      [32m+[0m[0m resource_versionless_id = (known after apply)
-      [32m+[0m[0m value                   = (sensitive value)
-      [32m+[0m[0m version                 = (known after apply)
-      [32m+[0m[0m versionless_id          = (known after apply)
-    }
-
-[1m  # azurerm_key_vault_secret.main["airflow-connections-sftp-tn"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_key_vault_***" {
-      [32m+[0m[0m id                      = (known after apply)
-      [32m+[0m[0m key_vault_id            = (known after apply)
-      [32m+[0m[0m name                    = "airflow-connections-sftp-tn"
-      [32m+[0m[0m resource_id             = (known after apply)
-      [32m+[0m[0m resource_versionless_id = (known after apply)
-      [32m+[0m[0m value                   = (sensitive value)
-      [32m+[0m[0m version                 = (known after apply)
-      [32m+[0m[0m versionless_id          = (known after apply)
-    }
-
-[1m  # azurerm_key_vault_secret.main["airflow-variables-databricks-host"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_key_vault_***" {
-      [32m+[0m[0m id                      = (known after apply)
-      [32m+[0m[0m key_vault_id            = (known after apply)
-      [32m+[0m[0m name                    = "airflow-variables-databricks-host"
-      [32m+[0m[0m resource_id             = (known after apply)
-      [32m+[0m[0m resource_versionless_id = (known after apply)
-      [32m+[0m[0m value                   = (sensitive value)
-      [32m+[0m[0m version                 = (known after apply)
-      [32m+[0m[0m versionless_id          = (known after apply)
-    }
-
-[1m  # azurerm_key_vault_secret.main["airflow-variables-fuentes-url"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_key_vault_***" {
-      [32m+[0m[0m id                      = (known after apply)
-      [32m+[0m[0m key_vault_id            = (known after apply)
-      [32m+[0m[0m name                    = "airflow-variables-fuentes-url"
-      [32m+[0m[0m resource_id             = (known after apply)
-      [32m+[0m[0m resource_versionless_id = (known after apply)
-      [32m+[0m[0m value                   = (sensitive value)
-      [32m+[0m[0m version                 = (known after apply)
-      [32m+[0m[0m versionless_id          = (known after apply)
-    }
-
-[1m  # azurerm_key_vault_secret.main["airflow-variables-la-client-id"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_key_vault_***" {
-      [32m+[0m[0m id                      = (known after apply)
-      [32m+[0m[0m key_vault_id            = (known after apply)
-      [32m+[0m[0m name                    = "airflow-variables-la-client-id"
-      [32m+[0m[0m resource_id             = (known after apply)
-      [32m+[0m[0m resource_versionless_id = (known after apply)
-      [32m+[0m[0m value                   = (sensitive value)
-      [32m+[0m[0m version                 = (known after apply)
-      [32m+[0m[0m versionless_id          = (known after apply)
-    }
-
-[1m  # azurerm_key_vault_secret.main["airflow-variables-la-*** will be created
-[0m  [32m+[0m[0m resource "azurerm_key_vault_***" {
-      [32m+[0m[0m id                      = (known after apply)
-      [32m+[0m[0m key_vault_id            = (known after apply)
-      [32m+[0m[0m name                    = "airflow-variables-la-*** resource_id             = (known after apply)
-      [32m+[0m[0m resource_versionless_id = (known after apply)
-      [32m+[0m[0m value                   = (sensitive value)
-      [32m+[0m[0m version                 = (known after apply)
-      [32m+[0m[0m versionless_id          = (known after apply)
-    }
-
-[1m  # azurerm_key_vault_secret.main["airflow-variables-my-api-key"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_key_vault_***" {
-      [32m+[0m[0m id                      = (known after apply)
-      [32m+[0m[0m key_vault_id            = (known after apply)
-      [32m+[0m[0m name                    = "airflow-variables-my-api-key"
-      [32m+[0m[0m resource_id             = (known after apply)
-      [32m+[0m[0m resource_versionless_id = (known after apply)
-      [32m+[0m[0m value                   = (sensitive value)
-      [32m+[0m[0m version                 = (known after apply)
-      [32m+[0m[0m versionless_id          = (known after apply)
-    }
-
-[1m  # azurerm_key_vault_secret.main["airflow-variables-rs-api-key"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_key_vault_***" {
-      [32m+[0m[0m id                      = (known after apply)
-      [32m+[0m[0m key_vault_id            = (known after apply)
-      [32m+[0m[0m name                    = "airflow-variables-rs-api-key"
-      [32m+[0m[0m resource_id             = (known after apply)
-      [32m+[0m[0m resource_versionless_id = (known after apply)
-      [32m+[0m[0m value                   = (sensitive value)
-      [32m+[0m[0m version                 = (known after apply)
-      [32m+[0m[0m versionless_id          = (known after apply)
-    }
-
-[1m  # azurerm_key_vault_secret.main["eventhub-gps-listen"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_key_vault_***" {
-      [32m+[0m[0m id                      = (known after apply)
-      [32m+[0m[0m key_vault_id            = (known after apply)
-      [32m+[0m[0m name                    = "eventhub-gps-listen"
-      [32m+[0m[0m resource_id             = (known after apply)
-      [32m+[0m[0m resource_versionless_id = (known after apply)
-      [32m+[0m[0m value                   = (sensitive value)
-      [32m+[0m[0m version                 = (known after apply)
-      [32m+[0m[0m versionless_id          = (known after apply)
-    }
-
-[1m  # azurerm_key_vault_secret.main["eventhub-gps-send"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_key_vault_***" {
-      [32m+[0m[0m id                      = (known after apply)
-      [32m+[0m[0m key_vault_id            = (known after apply)
-      [32m+[0m[0m name                    = "eventhub-gps-send"
-      [32m+[0m[0m resource_id             = (known after apply)
-      [32m+[0m[0m resource_versionless_id = (known after apply)
-      [32m+[0m[0m value                   = (sensitive value)
-      [32m+[0m[0m version                 = (known after apply)
-      [32m+[0m[0m versionless_id          = (known after apply)
-    }
-
-[1m  # azurerm_log_analytics_workspace.main[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_log_analytics_workspace" "main" {
-      [32m+[0m[0m allow_resource_only_permissions = true
-      [32m+[0m[0m daily_quota_gb                  = -1
-      [32m+[0m[0m id                              = (known after apply)
-      [32m+[0m[0m internet_ingestion_enabled      = true
-      [32m+[0m[0m internet_query_enabled          = true
-      [32m+[0m[0m local_authentication_disabled   = (known after apply)
-      [32m+[0m[0m local_authentication_enabled    = true
-      [32m+[0m[0m location                        = "eastus2"
-      [32m+[0m[0m name                            = "log-rutasdelsu"
-      [32m+[0m[0m primary_shared_key              = (sensitive value)
-      [32m+[0m[0m resource_group_name             = "rg-rutasdelsur"
-      [32m+[0m[0m retention_in_days               = 30
-      [32m+[0m[0m secondary_shared_key            = (sensitive value)
-      [32m+[0m[0m sku                             = "PerGB2018"
-      [32m+[0m[0m workspace_id                    = (known after apply)
-    }
-
-[1m  # azurerm_role_assignment.airflow_kv[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_role_assignment" "airflow_kv" {
-      [32m+[0m[0m condition_version                = (known after apply)
-      [32m+[0m[0m id                               = (known after apply)
-      [32m+[0m[0m name                             = (known after apply)
-      [32m+[0m[0m principal_id                     = (known after apply)
-      [32m+[0m[0m principal_type                   = (known after apply)
-      [32m+[0m[0m role_definition_id               = (known after apply)
-      [32m+[0m[0m role_definition_name             = "Key Vault Secrets User"
-      [32m+[0m[0m scope                            = (known after apply)
-      [32m+[0m[0m skip_service_principal_aad_check = (known after apply)
-    }
-
-[1m  # azurerm_role_assignment.airflow_pull[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_role_assignment" "airflow_pull" {
-      [32m+[0m[0m condition_version                = (known after apply)
-      [32m+[0m[0m id                               = (known after apply)
-      [32m+[0m[0m name                             = (known after apply)
-      [32m+[0m[0m principal_id                     = (known after apply)
-      [32m+[0m[0m principal_type                   = (known after apply)
-      [32m+[0m[0m role_definition_id               = (known after apply)
-      [32m+[0m[0m role_definition_name             = "AcrPull"
-      [32m+[0m[0m scope                            = "/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e"
-      [32m+[0m[0m skip_service_principal_aad_check = (known after apply)
-    }
-
-[1m  # azurerm_role_assignment.connector_storage[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_role_assignment" "connector_storage" {
-      [32m+[0m[0m condition_version                = (known after apply)
-      [32m+[0m[0m id                               = (known after apply)
-      [32m+[0m[0m name                             = (known after apply)
-      [32m+[0m[0m principal_id                     = (known after apply)
-      [32m+[0m[0m principal_type                   = (known after apply)
-      [32m+[0m[0m role_definition_id               = (known after apply)
-      [32m+[0m[0m role_definition_name             = "Storage Blob Data Contributor"
-      [32m+[0m[0m scope                            = (known after apply)
-      [32m+[0m[0m skip_service_principal_aad_check = (known after apply)
-    }
-
-[1m  # azurerm_role_assignment.deployer_storage[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_role_assignment" "deployer_storage" {
-      [32m+[0m[0m condition_version                = (known after apply)
-      [32m+[0m[0m id                               = (known after apply)
-      [32m+[0m[0m name                             = (known after apply)
-      [32m+[0m[0m principal_id                     = "2466a2a0-17de-41e2-ba59-e5029cd9cb94"
-      [32m+[0m[0m principal_type                   = (known after apply)
-      [32m+[0m[0m role_definition_id               = (known after apply)
-      [32m+[0m[0m role_definition_name             = "Storage Blob Data Contributor"
-      [32m+[0m[0m scope                            = (known after apply)
-      [32m+[0m[0m skip_service_principal_aad_check = (known after apply)
-    }
-
-[1m  # azurerm_role_assignment.fuentes_pull[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_role_assignment" "fuentes_pull" {
-      [32m+[0m[0m condition_version                = (known after apply)
-      [32m+[0m[0m id                               = (known after apply)
-      [32m+[0m[0m name                             = (known after apply)
-      [32m+[0m[0m principal_id                     = (known after apply)
-      [32m+[0m[0m principal_type                   = (known after apply)
-      [32m+[0m[0m role_definition_id               = (known after apply)
-      [32m+[0m[0m role_definition_name             = "AcrPull"
-      [32m+[0m[0m scope                            = "/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e"
-      [32m+[0m[0m skip_service_principal_aad_check = (known after apply)
-    }
-
-[1m  # azurerm_role_assignment.kv_deployer[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_role_assignment" "kv_deployer" {
-      [32m+[0m[0m condition_version                = (known after apply)
-      [32m+[0m[0m id                               = (known after apply)
-      [32m+[0m[0m name                             = (known after apply)
-      [32m+[0m[0m principal_id                     = "2466a2a0-17de-41e2-ba59-e5029cd9cb94"
-      [32m+[0m[0m principal_type                   = (known after apply)
-      [32m+[0m[0m role_definition_id               = (known after apply)
-      [32m+[0m[0m role_definition_name             = "Key Vault Secrets Officer"
-      [32m+[0m[0m scope                            = (known after apply)
-      [32m+[0m[0m skip_service_principal_aad_check = (known after apply)
-    }
-
-[1m  # azurerm_storage_account.lake[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_storage_account" "lake" {
-      [32m+[0m[0m access_tier                        = (known after apply)
-      [32m+[0m[0m account_kind                       = "StorageV2"
-      [32m+[0m[0m account_replication_type           = "LRS"
-      [32m+[0m[0m account_tier                       = "Standard"
-      [32m+[0m[0m allow_nested_items_to_be_public    = false
-      [32m+[0m[0m cross_tenant_replication_enabled   = false
-      [32m+[0m[0m default_to_oauth_authentication    = false
-      [32m+[0m[0m dns_endpoint_type                  = "Standard"
-      [32m+[0m[0m https_traffic_only_enabled         = true
-      [32m+[0m[0m id                                 = (known after apply)
-      [32m+[0m[0m infrastructure_encryption_enabled  = false
-      [32m+[0m[0m is_hns_enabled                     = true
-      [32m+[0m[0m large_file_share_enabled           = (known after apply)
-      [32m+[0m[0m local_user_enabled                 = true
-      [32m+[0m[0m location                           = "eastus2"
-      [32m+[0m[0m min_tls_version                    = "TLS1_2"
-      [32m+[0m[0m name                               = "strutasdelsua1f1e"
-      [32m+[0m[0m nfsv3_enabled                      = false
-      [32m+[0m[0m primary_access_key                 = (sensitive value)
-      [32m+[0m[0m primary_blob_connection_string     = (sensitive value)
-      [32m+[0m[0m primary_blob_endpoint              = (known after apply)
-      [32m+[0m[0m primary_blob_host                  = (known after apply)
-      [32m+[0m[0m primary_blob_internet_endpoint     = (known after apply)
-      [32m+[0m[0m primary_blob_internet_host         = (known after apply)
-      [32m+[0m[0m primary_blob_microsoft_endpoint    = (known after apply)
-      [32m+[0m[0m primary_blob_microsoft_host        = (known after apply)
-      [32m+[0m[0m primary_connection_string          = (sensitive value)
-      [32m+[0m[0m primary_dfs_endpoint               = (known after apply)
-      [32m+[0m[0m primary_dfs_host                   = (known after apply)
-      [32m+[0m[0m primary_dfs_internet_endpoint      = (known after apply)
-      [32m+[0m[0m primary_dfs_internet_host          = (known after apply)
-      [32m+[0m[0m primary_dfs_microsoft_endpoint     = (known after apply)
-      [32m+[0m[0m primary_dfs_microsoft_host         = (known after apply)
-      [32m+[0m[0m primary_file_endpoint              = (known after apply)
-      [32m+[0m[0m primary_file_host                  = (known after apply)
-      [32m+[0m[0m primary_file_internet_endpoint     = (known after apply)
-      [32m+[0m[0m primary_file_internet_host         = (known after apply)
-      [32m+[0m[0m primary_file_microsoft_endpoint    = (known after apply)
-      [32m+[0m[0m primary_file_microsoft_host        = (known after apply)
-      [32m+[0m[0m primary_location                   = (known after apply)
-      [32m+[0m[0m primary_queue_endpoint             = (known after apply)
-      [32m+[0m[0m primary_queue_host                 = (known after apply)
-      [32m+[0m[0m primary_queue_microsoft_endpoint   = (known after apply)
-      [32m+[0m[0m primary_queue_microsoft_host       = (known after apply)
-      [32m+[0m[0m primary_table_endpoint             = (known after apply)
-      [32m+[0m[0m primary_table_host                 = (known after apply)
-      [32m+[0m[0m primary_table_microsoft_endpoint   = (known after apply)
-      [32m+[0m[0m primary_table_microsoft_host       = (known after apply)
-      [32m+[0m[0m primary_web_endpoint               = (known after apply)
-      [32m+[0m[0m primary_web_host                   = (known after apply)
-      [32m+[0m[0m primary_web_internet_endpoint      = (known after apply)
-      [32m+[0m[0m primary_web_internet_host          = (known after apply)
-      [32m+[0m[0m primary_web_microsoft_endpoint     = (known after apply)
-      [32m+[0m[0m primary_web_microsoft_host         = (known after apply)
-      [32m+[0m[0m public_network_access_enabled      = true
-      [32m+[0m[0m queue_encryption_key_type          = "Service"
-      [32m+[0m[0m resource_group_name                = "rg-rutasdelsur"
-      [32m+[0m[0m secondary_access_key               = (sensitive value)
-      [32m+[0m[0m secondary_blob_connection_string   = (sensitive value)
-      [32m+[0m[0m secondary_blob_endpoint            = (known after apply)
-      [32m+[0m[0m secondary_blob_host                = (known after apply)
-      [32m+[0m[0m secondary_blob_internet_endpoint   = (known after apply)
-      [32m+[0m[0m secondary_blob_internet_host       = (known after apply)
-      [32m+[0m[0m secondary_blob_microsoft_endpoint  = (known after apply)
-      [32m+[0m[0m secondary_blob_microsoft_host      = (known after apply)
-      [32m+[0m[0m secondary_connection_string        = (sensitive value)
-      [32m+[0m[0m secondary_dfs_endpoint             = (known after apply)
-      [32m+[0m[0m secondary_dfs_host                 = (known after apply)
-      [32m+[0m[0m secondary_dfs_internet_endpoint    = (known after apply)
-      [32m+[0m[0m secondary_dfs_internet_host        = (known after apply)
-      [32m+[0m[0m secondary_dfs_microsoft_endpoint   = (known after apply)
-      [32m+[0m[0m secondary_dfs_microsoft_host       = (known after apply)
-      [32m+[0m[0m secondary_file_endpoint            = (known after apply)
-      [32m+[0m[0m secondary_file_host                = (known after apply)
-      [32m+[0m[0m secondary_file_internet_endpoint   = (known after apply)
-      [32m+[0m[0m secondary_file_internet_host       = (known after apply)
-      [32m+[0m[0m secondary_file_microsoft_endpoint  = (known after apply)
-      [32m+[0m[0m secondary_file_microsoft_host      = (known after apply)
-      [32m+[0m[0m secondary_location                 = (known after apply)
-      [32m+[0m[0m secondary_queue_endpoint           = (known after apply)
-      [32m+[0m[0m secondary_queue_host               = (known after apply)
-      [32m+[0m[0m secondary_queue_microsoft_endpoint = (known after apply)
-      [32m+[0m[0m secondary_queue_microsoft_host     = (known after apply)
-      [32m+[0m[0m secondary_table_endpoint           = (known after apply)
-      [32m+[0m[0m secondary_table_host               = (known after apply)
-      [32m+[0m[0m secondary_table_microsoft_endpoint = (known after apply)
-      [32m+[0m[0m secondary_table_microsoft_host     = (known after apply)
-      [32m+[0m[0m secondary_web_endpoint             = (known after apply)
-      [32m+[0m[0m secondary_web_host                 = (known after apply)
-      [32m+[0m[0m secondary_web_internet_endpoint    = (known after apply)
-      [32m+[0m[0m secondary_web_internet_host        = (known after apply)
-      [32m+[0m[0m secondary_web_microsoft_endpoint   = (known after apply)
-      [32m+[0m[0m secondary_web_microsoft_host       = (known after apply)
-      [32m+[0m[0m sftp_enabled                       = true
-      [32m+[0m[0m shared_access_key_enabled          = true
-      [32m+[0m[0m table_encryption_key_type          = "Service"
-      [32m+[0m[0m tags                               = {
-          [32m+[0m[0m "gestionado_por" = "terraform"
-          [32m+[0m[0m "proyecto"       = "rutas-del-sur"
-        }
-
-      [32m+[0m[0m blob_properties (known after apply)
-
-      [32m+[0m[0m network_rules (known after apply)
-
-      [32m+[0m[0m queue_properties (known after apply)
-
-      [32m+[0m[0m routing (known after apply)
-
-      [32m+[0m[0m share_properties (known after apply)
-
-      [32m+[0m[0m static_website (known after apply)
-    }
-
-[1m  # azurerm_storage_account_local_user.sftp["correolitoral"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_storage_account_local_user" "sftp" {
-      [32m+[0m[0m home_directory       = "sftp/correolitoral"
-      [32m+[0m[0m id                   = (known after apply)
-      [32m+[0m[0m name                 = "correolitoral"
-      [32m+[0m[0m *** value)
-      [32m+[0m[0m sid                  = (sensitive value)
-      [32m+[0m[0m ssh_key_enabled      = false
-      [32m+[0m[0m ssh_password_enabled = true
-      [32m+[0m[0m storage_account_id   = (known after apply)
-
-      [32m+[0m[0m permission_scope {
-          [32m+[0m[0m resource_name = "sftp"
-          [32m+[0m[0m service       = "blob"
-
-          [32m+[0m[0m permissions {
-              [32m+[0m[0m create = true
-              [32m+[0m[0m delete = true
-              [32m+[0m[0m list   = true
-              [32m+[0m[0m read   = true
-              [32m+[0m[0m write  = true
-            }
-        }
-    }
-
-[1m  # azurerm_storage_account_local_user.sftp["expresopampa"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_storage_account_local_user" "sftp" {
-      [32m+[0m[0m home_directory       = "sftp/expresopampa"
-      [32m+[0m[0m id                   = (known after apply)
-      [32m+[0m[0m name                 = "expresopampa"
-      [32m+[0m[0m *** value)
-      [32m+[0m[0m sid                  = (sensitive value)
-      [32m+[0m[0m ssh_key_enabled      = false
-      [32m+[0m[0m ssh_password_enabled = true
-      [32m+[0m[0m storage_account_id   = (known after apply)
-
-      [32m+[0m[0m permission_scope {
-          [32m+[0m[0m resource_name = "sftp"
-          [32m+[0m[0m service       = "blob"
-
-          [32m+[0m[0m permissions {
-              [32m+[0m[0m create = true
-              [32m+[0m[0m delete = true
-              [32m+[0m[0m list   = true
-              [32m+[0m[0m read   = true
-              [32m+[0m[0m write  = true
-            }
-        }
-    }
-
-[1m  # azurerm_storage_account_local_user.sftp["transportesnorte"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_storage_account_local_user" "sftp" {
-      [32m+[0m[0m home_directory       = "sftp/transportesnorte"
-      [32m+[0m[0m id                   = (known after apply)
-      [32m+[0m[0m name                 = "transportesnorte"
-      [32m+[0m[0m *** value)
-      [32m+[0m[0m sid                  = (sensitive value)
-      [32m+[0m[0m ssh_key_enabled      = false
-      [32m+[0m[0m ssh_password_enabled = true
-      [32m+[0m[0m storage_account_id   = (known after apply)
-
-      [32m+[0m[0m permission_scope {
-          [32m+[0m[0m resource_name = "sftp"
-          [32m+[0m[0m service       = "blob"
-
-          [32m+[0m[0m permissions {
-              [32m+[0m[0m create = true
-              [32m+[0m[0m delete = true
-              [32m+[0m[0m list   = true
-              [32m+[0m[0m read   = true
-              [32m+[0m[0m write  = true
-            }
-        }
-    }
-
-[1m  # azurerm_storage_container.c["documentos"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_storage_container" "c" {
-      [32m+[0m[0m container_access_type             = "private"
-      [32m+[0m[0m default_encryption_scope          = (known after apply)
-      [32m+[0m[0m encryption_scope_override_enabled = true
-      [32m+[0m[0m has_immutability_policy           = (known after apply)
-      [32m+[0m[0m has_legal_hold                    = (known after apply)
-      [32m+[0m[0m id                                = (known after apply)
-      [32m+[0m[0m metadata                          = (known after apply)
-      [32m+[0m[0m name                              = "documentos"
-      [32m+[0m[0m resource_manager_id               = (known after apply)
-      [32m+[0m[0m storage_account_id                = (known after apply)
-      [32m+[0m[0m url                               = (known after apply)
-    }
-
-[1m  # azurerm_storage_container.c["lakehouse"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_storage_container" "c" {
-      [32m+[0m[0m container_access_type             = "private"
-      [32m+[0m[0m default_encryption_scope          = (known after apply)
-      [32m+[0m[0m encryption_scope_override_enabled = true
-      [32m+[0m[0m has_immutability_policy           = (known after apply)
-      [32m+[0m[0m has_legal_hold                    = (known after apply)
-      [32m+[0m[0m id                                = (known after apply)
-      [32m+[0m[0m metadata                          = (known after apply)
-      [32m+[0m[0m name                              = "lakehouse"
-      [32m+[0m[0m resource_manager_id               = (known after apply)
-      [32m+[0m[0m storage_account_id                = (known after apply)
-      [32m+[0m[0m url                               = (known after apply)
-    }
-
-[1m  # azurerm_storage_container.c["sftp"][0m will be created
-[0m  [32m+[0m[0m resource "azurerm_storage_container" "c" {
-      [32m+[0m[0m container_access_type             = "private"
-      [32m+[0m[0m default_encryption_scope          = (known after apply)
-      [32m+[0m[0m encryption_scope_override_enabled = true
-      [32m+[0m[0m has_immutability_policy           = (known after apply)
-      [32m+[0m[0m has_legal_hold                    = (known after apply)
-      [32m+[0m[0m id                                = (known after apply)
-      [32m+[0m[0m metadata                          = (known after apply)
-      [32m+[0m[0m name                              = "sftp"
-      [32m+[0m[0m resource_manager_id               = (known after apply)
-      [32m+[0m[0m storage_account_id                = (known after apply)
-      [32m+[0m[0m url                               = (known after apply)
-    }
-
-[1m  # azurerm_user_assigned_identity.airflow[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_user_assigned_identity" "airflow" {
-      [32m+[0m[0m client_id           = (known after apply)
-      [32m+[0m[0m id                  = (known after apply)
-      [32m+[0m[0m location            = "eastus2"
-      [32m+[0m[0m name                = "id-rutasdelsu-airflow"
-      [32m+[0m[0m principal_id        = (known after apply)
-      [32m+[0m[0m resource_group_name = "rg-rutasdelsur"
-      [32m+[0m[0m tenant_id           = (known after apply)
-    }
-
-[1m  # azurerm_user_assigned_identity.fuentes[0m will be created
-[0m  [32m+[0m[0m resource "azurerm_user_assigned_identity" "fuentes" {
-      [32m+[0m[0m client_id           = (known after apply)
-      [32m+[0m[0m id                  = (known after apply)
-      [32m+[0m[0m location            = "eastus2"
-      [32m+[0m[0m name                = "id-rutasdelsu-fuentes"
-      [32m+[0m[0m principal_id        = (known after apply)
-      [32m+[0m[0m resource_group_name = "rg-rutasdelsur"
-      [32m+[0m[0m tenant_id           = (known after apply)
-    }
-
-[1m  # databricks_catalog.dominio["comercial"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_catalog" "dominio" {
-      [32m+[0m[0m catalog_type                   = (known after apply)
-      [32m+[0m[0m comment                        = "Promesas, reclamos de clientes, pronóstico de volumen"
-      [32m+[0m[0m created_at                     = (known after apply)
-      [32m+[0m[0m created_by                     = (known after apply)
-      [32m+[0m[0m enable_predictive_optimization = (known after apply)
-      [32m+[0m[0m force_destroy                  = true
-      [32m+[0m[0m full_name                      = (known after apply)
-      [32m+[0m[0m id                             = (known after apply)
-      [32m+[0m[0m isolation_mode                 = (known after apply)
-      [32m+[0m[0m metastore_id                   = (known after apply)
-      [32m+[0m[0m name                           = "rds_comercial_dev"
-      [32m+[0m[0m owner                          = (known after apply)
-      [32m+[0m[0m properties                     = {
-          [32m+[0m[0m "dominio" = "comercial"
-          [32m+[0m[0m "entorno" = "dev"
-        }
-      [32m+[0m[0m securable_type                 = (known after apply)
-      [32m+[0m[0m storage_location               = (known after apply)
-      [32m+[0m[0m storage_root                   = "abfss://lakehouse@strutasdelsua1f1e.dfs.core.windows.net/comercial_dev"
-      [32m+[0m[0m updated_at                     = (known after apply)
-      [32m+[0m[0m updated_by                     = (known after apply)
-
-      [32m+[0m[0m effective_predictive_optimization_flag (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-
-      [32m+[0m[0m provisioning_info (known after apply)
-    }
-
-[1m  # databricks_catalog.dominio["finanzas"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_catalog" "dominio" {
-      [32m+[0m[0m catalog_type                   = (known after apply)
-      [32m+[0m[0m comment                        = "Facturas, conciliación, contratos, penalidades, reclamos a transportistas"
-      [32m+[0m[0m created_at                     = (known after apply)
-      [32m+[0m[0m created_by                     = (known after apply)
-      [32m+[0m[0m enable_predictive_optimization = (known after apply)
-      [32m+[0m[0m force_destroy                  = true
-      [32m+[0m[0m full_name                      = (known after apply)
-      [32m+[0m[0m id                             = (known after apply)
-      [32m+[0m[0m isolation_mode                 = (known after apply)
-      [32m+[0m[0m metastore_id                   = (known after apply)
-      [32m+[0m[0m name                           = "rds_finanzas_dev"
-      [32m+[0m[0m owner                          = (known after apply)
-      [32m+[0m[0m properties                     = {
-          [32m+[0m[0m "dominio" = "finanzas"
-          [32m+[0m[0m "entorno" = "dev"
-        }
-      [32m+[0m[0m securable_type                 = (known after apply)
-      [32m+[0m[0m storage_location               = (known after apply)
-      [32m+[0m[0m storage_root                   = "abfss://lakehouse@strutasdelsua1f1e.dfs.core.windows.net/finanzas_dev"
-      [32m+[0m[0m updated_at                     = (known after apply)
-      [32m+[0m[0m updated_by                     = (known after apply)
-
-      [32m+[0m[0m effective_predictive_optimization_flag (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-
-      [32m+[0m[0m provisioning_info (known after apply)
-    }
-
-[1m  # databricks_catalog.dominio["operaciones"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_catalog" "dominio" {
-      [32m+[0m[0m catalog_type                   = (known after apply)
-      [32m+[0m[0m comment                        = "Órdenes, despachos, entregas, GPS, SLA (bronze/silver/gold)"
-      [32m+[0m[0m created_at                     = (known after apply)
-      [32m+[0m[0m created_by                     = (known after apply)
-      [32m+[0m[0m enable_predictive_optimization = (known after apply)
-      [32m+[0m[0m force_destroy                  = true
-      [32m+[0m[0m full_name                      = (known after apply)
-      [32m+[0m[0m id                             = (known after apply)
-      [32m+[0m[0m isolation_mode                 = (known after apply)
-      [32m+[0m[0m metastore_id                   = (known after apply)
-      [32m+[0m[0m name                           = "rds_operaciones_dev"
-      [32m+[0m[0m owner                          = (known after apply)
-      [32m+[0m[0m properties                     = {
-          [32m+[0m[0m "dominio" = "operaciones"
-          [32m+[0m[0m "entorno" = "dev"
-        }
-      [32m+[0m[0m securable_type                 = (known after apply)
-      [32m+[0m[0m storage_location               = (known after apply)
-      [32m+[0m[0m storage_root                   = "abfss://lakehouse@strutasdelsua1f1e.dfs.core.windows.net/operaciones_dev"
-      [32m+[0m[0m updated_at                     = (known after apply)
-      [32m+[0m[0m updated_by                     = (known after apply)
-
-      [32m+[0m[0m effective_predictive_optimization_flag (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-
-      [32m+[0m[0m provisioning_info (known after apply)
-    }
-
-[1m  # databricks_external_location.documentos[0m will be created
-[0m  [32m+[0m[0m resource "databricks_external_location" "documentos" {
-      [32m+[0m[0m browse_only                  = (known after apply)
-      [32m+[0m[0m created_at                   = (known after apply)
-      [32m+[0m[0m created_by                   = (known after apply)
-      [32m+[0m[0m credential_id                = (known after apply)
-      [32m+[0m[0m credential_name              = "rutas-del-sur-lake"
-      [32m+[0m[0m effective_enable_file_events = (known after apply)
-      [32m+[0m[0m force_destroy                = true
-      [32m+[0m[0m id                           = (known after apply)
-      [32m+[0m[0m isolation_mode               = (known after apply)
-      [32m+[0m[0m metastore_id                 = (known after apply)
-      [32m+[0m[0m name                         = "rutas-del-sur-documentos"
-      [32m+[0m[0m owner                        = (known after apply)
-      [32m+[0m[0m read_only                    = true
-      [32m+[0m[0m updated_at                   = (known after apply)
-      [32m+[0m[0m updated_by                   = (known after apply)
-      [32m+[0m[0m url                          = "abfss://documentos@strutasdelsua1f1e.dfs.core.windows.net"
-
-      [32m+[0m[0m effective_file_event_queue (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_external_location.lake[0m will be created
-[0m  [32m+[0m[0m resource "databricks_external_location" "lake" {
-      [32m+[0m[0m browse_only                  = (known after apply)
-      [32m+[0m[0m created_at                   = (known after apply)
-      [32m+[0m[0m created_by                   = (known after apply)
-      [32m+[0m[0m credential_id                = (known after apply)
-      [32m+[0m[0m credential_name              = "rutas-del-sur-lake"
-      [32m+[0m[0m effective_enable_file_events = (known after apply)
-      [32m+[0m[0m force_destroy                = true
-      [32m+[0m[0m id                           = (known after apply)
-      [32m+[0m[0m isolation_mode               = (known after apply)
-      [32m+[0m[0m metastore_id                 = (known after apply)
-      [32m+[0m[0m name                         = "rutas-del-sur-lake"
-      [32m+[0m[0m owner                        = (known after apply)
-      [32m+[0m[0m updated_at                   = (known after apply)
-      [32m+[0m[0m updated_by                   = (known after apply)
-      [32m+[0m[0m url                          = "abfss://lakehouse@strutasdelsua1f1e.dfs.core.windows.net"
-
-      [32m+[0m[0m effective_file_event_queue (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_grants.catalogo["comercial"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_grants" "catalogo" {
-      [32m+[0m[0m catalog = "rds_comercial_dev"
-      [32m+[0m[0m id      = (known after apply)
-
-      [32m+[0m[0m grant {
-          [32m+[0m[0m principal  = (known after apply)
-          [32m+[0m[0m privileges = [
-              [32m+[0m[0m "READ_VOLUME",
-              [32m+[0m[0m "SELECT",
-              [32m+[0m[0m "USE_CATALOG",
-              [32m+[0m[0m "USE_SCHEMA",
-            ]
-        }
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_grants.catalogo["finanzas"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_grants" "catalogo" {
-      [32m+[0m[0m catalog = "rds_finanzas_dev"
-      [32m+[0m[0m id      = (known after apply)
-
-      [32m+[0m[0m grant {
-          [32m+[0m[0m principal  = (known after apply)
-          [32m+[0m[0m privileges = [
-              [32m+[0m[0m "READ_VOLUME",
-              [32m+[0m[0m "SELECT",
-              [32m+[0m[0m "USE_CATALOG",
-              [32m+[0m[0m "USE_SCHEMA",
-            ]
-        }
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_grants.catalogo["operaciones"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_grants" "catalogo" {
-      [32m+[0m[0m catalog = "rds_operaciones_dev"
-      [32m+[0m[0m id      = (known after apply)
-
-      [32m+[0m[0m grant {
-          [32m+[0m[0m principal  = (known after apply)
-          [32m+[0m[0m privileges = [
-              [32m+[0m[0m "ALL_PRIVILEGES",
-            ]
-        }
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_group.g["comercial_analistas"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_group" "g" {
-      [32m+[0m[0m acl_principal_id           = (known after apply)
-      [32m+[0m[0m allow_cluster_create       = false
-      [32m+[0m[0m allow_instance_pool_create = false
-      [32m+[0m[0m databricks_sql_access      = false
-      [32m+[0m[0m display_name               = "comercial_analistas"
-      [32m+[0m[0m id                         = (known after apply)
-      [32m+[0m[0m url                        = (known after apply)
-      [32m+[0m[0m workspace_access           = false
-      [32m+[0m[0m workspace_consume          = false
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_group.g["compras_aprobadores"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_group" "g" {
-      [32m+[0m[0m acl_principal_id           = (known after apply)
-      [32m+[0m[0m allow_cluster_create       = false
-      [32m+[0m[0m allow_instance_pool_create = false
-      [32m+[0m[0m databricks_sql_access      = false
-      [32m+[0m[0m display_name               = "compras_aprobadores"
-      [32m+[0m[0m id                         = (known after apply)
-      [32m+[0m[0m url                        = (known after apply)
-      [32m+[0m[0m workspace_access           = false
-      [32m+[0m[0m workspace_consume          = false
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_group.g["data_engineers"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_group" "g" {
-      [32m+[0m[0m acl_principal_id           = (known after apply)
-      [32m+[0m[0m allow_cluster_create       = false
-      [32m+[0m[0m allow_instance_pool_create = false
-      [32m+[0m[0m databricks_sql_access      = false
-      [32m+[0m[0m display_name               = "data_engineers"
-      [32m+[0m[0m id                         = (known after apply)
-      [32m+[0m[0m url                        = (known after apply)
-      [32m+[0m[0m workspace_access           = false
-      [32m+[0m[0m workspace_consume          = false
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_group.g["directorio"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_group" "g" {
-      [32m+[0m[0m acl_principal_id           = (known after apply)
-      [32m+[0m[0m allow_cluster_create       = false
-      [32m+[0m[0m allow_instance_pool_create = false
-      [32m+[0m[0m databricks_sql_access      = false
-      [32m+[0m[0m display_name               = "directorio"
-      [32m+[0m[0m id                         = (known after apply)
-      [32m+[0m[0m url                        = (known after apply)
-      [32m+[0m[0m workspace_access           = false
-      [32m+[0m[0m workspace_consume          = false
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_group.g["finanzas_analistas"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_group" "g" {
-      [32m+[0m[0m acl_principal_id           = (known after apply)
-      [32m+[0m[0m allow_cluster_create       = false
-      [32m+[0m[0m allow_instance_pool_create = false
-      [32m+[0m[0m databricks_sql_access      = false
-      [32m+[0m[0m display_name               = "finanzas_analistas"
-      [32m+[0m[0m id                         = (known after apply)
-      [32m+[0m[0m url                        = (known after apply)
-      [32m+[0m[0m workspace_access           = false
-      [32m+[0m[0m workspace_consume          = false
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_group.g["operaciones_analistas"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_group" "g" {
-      [32m+[0m[0m acl_principal_id           = (known after apply)
-      [32m+[0m[0m allow_cluster_create       = false
-      [32m+[0m[0m allow_instance_pool_create = false
-      [32m+[0m[0m databricks_sql_access      = false
-      [32m+[0m[0m display_name               = "operaciones_analistas"
-      [32m+[0m[0m id                         = (known after apply)
-      [32m+[0m[0m url                        = (known after apply)
-      [32m+[0m[0m workspace_access           = false
-      [32m+[0m[0m workspace_consume          = false
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_group.g["pii_readers"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_group" "g" {
-      [32m+[0m[0m acl_principal_id           = (known after apply)
-      [32m+[0m[0m allow_cluster_create       = false
-      [32m+[0m[0m allow_instance_pool_create = false
-      [32m+[0m[0m databricks_sql_access      = false
-      [32m+[0m[0m display_name               = "pii_readers"
-      [32m+[0m[0m id                         = (known after apply)
-      [32m+[0m[0m url                        = (known after apply)
-      [32m+[0m[0m workspace_access           = false
-      [32m+[0m[0m workspace_consume          = false
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_group_member.airflow_de[0m will be created
-[0m  [32m+[0m[0m resource "databricks_group_member" "airflow_de" {
-      [32m+[0m[0m group_id  = (known after apply)
-      [32m+[0m[0m id        = (known after apply)
-      [32m+[0m[0m member_id = (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_permissions.warehouse[0m will be created
-[0m  [32m+[0m[0m resource "databricks_permissions" "warehouse" {
-      [32m+[0m[0m id              = (known after apply)
-      [32m+[0m[0m object_type     = (known after apply)
-      [32m+[0m[0m sql_endpoint_id = (known after apply)
-
-      [32m+[0m[0m access_control {
-          [32m+[0m[0m group_name             = "users"
-          [32m+[0m[0m permission_level       = "CAN_USE"
-            [90m# (2 unchanged attributes hidden)[0m[0m
-        }
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_schema.s["comercial.gold"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_schema" "s" {
-      [32m+[0m[0m catalog_name                   = "rds_comercial_dev"
-      [32m+[0m[0m comment                        = "Promesas, NPS operativo, pronóstico (dbt)"
-      [32m+[0m[0m enable_predictive_optimization = (known after apply)
-      [32m+[0m[0m force_destroy                  = true
-      [32m+[0m[0m id                             = (known after apply)
-      [32m+[0m[0m metastore_id                   = (known after apply)
-      [32m+[0m[0m name                           = "gold"
-      [32m+[0m[0m owner                          = (known after apply)
-      [32m+[0m[0m schema_id                      = (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_schema.s["comercial.silver"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_schema" "s" {
-      [32m+[0m[0m catalog_name                   = "rds_comercial_dev"
-      [32m+[0m[0m comment                        = "Reclamos de clientes clasificados"
-      [32m+[0m[0m enable_predictive_optimization = (known after apply)
-      [32m+[0m[0m force_destroy                  = true
-      [32m+[0m[0m id                             = (known after apply)
-      [32m+[0m[0m metastore_id                   = (known after apply)
-      [32m+[0m[0m name                           = "silver"
-      [32m+[0m[0m owner                          = (known after apply)
-      [32m+[0m[0m schema_id                      = (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_schema.s["finanzas.agentes"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_schema" "s" {
-      [32m+[0m[0m catalog_name                   = "rds_finanzas_dev"
-      [32m+[0m[0m comment                        = "Reclamos propuestos, decisiones humanas, evaluación"
-      [32m+[0m[0m enable_predictive_optimization = (known after apply)
-      [32m+[0m[0m force_destroy                  = true
-      [32m+[0m[0m id                             = (known after apply)
-      [32m+[0m[0m metastore_id                   = (known after apply)
-      [32m+[0m[0m name                           = "agentes"
-      [32m+[0m[0m owner                          = (known after apply)
-      [32m+[0m[0m schema_id                      = (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_schema.s["finanzas.gold"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_schema" "s" {
-      [32m+[0m[0m catalog_name                   = "rds_finanzas_dev"
-      [32m+[0m[0m comment                        = "Conciliación, contratos, penalidades (dbt) y funciones del agente"
-      [32m+[0m[0m enable_predictive_optimization = (known after apply)
-      [32m+[0m[0m force_destroy                  = true
-      [32m+[0m[0m id                             = (known after apply)
-      [32m+[0m[0m metastore_id                   = (known after apply)
-      [32m+[0m[0m name                           = "gold"
-      [32m+[0m[0m owner                          = (known after apply)
-      [32m+[0m[0m schema_id                      = (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_schema.s["finanzas.raw"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_schema" "s" {
-      [32m+[0m[0m catalog_name                   = "rds_finanzas_dev"
-      [32m+[0m[0m comment                        = "PDF de facturas y contratos (volume externo, solo lectura)"
-      [32m+[0m[0m enable_predictive_optimization = (known after apply)
-      [32m+[0m[0m force_destroy                  = true
-      [32m+[0m[0m id                             = (known after apply)
-      [32m+[0m[0m metastore_id                   = (known after apply)
-      [32m+[0m[0m name                           = "raw"
-      [32m+[0m[0m owner                          = (known after apply)
-      [32m+[0m[0m schema_id                      = (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_schema.s["finanzas.silver"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_schema" "s" {
-      [32m+[0m[0m catalog_name                   = "rds_finanzas_dev"
-      [32m+[0m[0m comment                        = "Documentos parseados (ai_parse_document / ai_extract)"
-      [32m+[0m[0m enable_predictive_optimization = (known after apply)
-      [32m+[0m[0m force_destroy                  = true
-      [32m+[0m[0m id                             = (known after apply)
-      [32m+[0m[0m metastore_id                   = (known after apply)
-      [32m+[0m[0m name                           = "silver"
-      [32m+[0m[0m owner                          = (known after apply)
-      [32m+[0m[0m schema_id                      = (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_schema.s["operaciones.bronze"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_schema" "s" {
-      [32m+[0m[0m catalog_name                   = "rds_operaciones_dev"
-      [32m+[0m[0m comment                        = "Copia fiel de las fuentes + metadatos de ingesta"
-      [32m+[0m[0m enable_predictive_optimization = (known after apply)
-      [32m+[0m[0m force_destroy                  = true
-      [32m+[0m[0m id                             = (known after apply)
-      [32m+[0m[0m metastore_id                   = (known after apply)
-      [32m+[0m[0m name                           = "bronze"
-      [32m+[0m[0m owner                          = (known after apply)
-      [32m+[0m[0m schema_id                      = (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_schema.s["operaciones.gold"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_schema" "s" {
-      [32m+[0m[0m catalog_name                   = "rds_operaciones_dev"
-      [32m+[0m[0m comment                        = "Marts de operaciones (dbt)"
-      [32m+[0m[0m enable_predictive_optimization = (known after apply)
-      [32m+[0m[0m force_destroy                  = true
-      [32m+[0m[0m id                             = (known after apply)
-      [32m+[0m[0m metastore_id                   = (known after apply)
-      [32m+[0m[0m name                           = "gold"
-      [32m+[0m[0m owner                          = (known after apply)
-      [32m+[0m[0m schema_id                      = (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_schema.s["operaciones.ops"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_schema" "s" {
-      [32m+[0m[0m catalog_name                   = "rds_operaciones_dev"
-      [32m+[0m[0m comment                        = "Calidad, frescura, SLOs"
-      [32m+[0m[0m enable_predictive_optimization = (known after apply)
-      [32m+[0m[0m force_destroy                  = true
-      [32m+[0m[0m id                             = (known after apply)
-      [32m+[0m[0m metastore_id                   = (known after apply)
-      [32m+[0m[0m name                           = "ops"
-      [32m+[0m[0m owner                          = (known after apply)
-      [32m+[0m[0m schema_id                      = (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_schema.s["operaciones.raw"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_schema" "s" {
-      [32m+[0m[0m catalog_name                   = "rds_operaciones_dev"
-      [32m+[0m[0m comment                        = "Volumes de landing (archivos tal cual llegan)"
-      [32m+[0m[0m enable_predictive_optimization = (known after apply)
-      [32m+[0m[0m force_destroy                  = true
-      [32m+[0m[0m id                             = (known after apply)
-      [32m+[0m[0m metastore_id                   = (known after apply)
-      [32m+[0m[0m name                           = "raw"
-      [32m+[0m[0m owner                          = (known after apply)
-      [32m+[0m[0m schema_id                      = (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_schema.s["operaciones.silver"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_schema" "s" {
-      [32m+[0m[0m catalog_name                   = "rds_operaciones_dev"
-      [32m+[0m[0m comment                        = "Limpio, deduplicado, con zonas horarias corregidas"
-      [32m+[0m[0m enable_predictive_optimization = (known after apply)
-      [32m+[0m[0m force_destroy                  = true
-      [32m+[0m[0m id                             = (known after apply)
-      [32m+[0m[0m metastore_id                   = (known after apply)
-      [32m+[0m[0m name                           = "silver"
-      [32m+[0m[0m owner                          = (known after apply)
-      [32m+[0m[0m schema_id                      = (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_secret.s["eventhub-gps-listen"][0m will be created
-[0m  [32m+[0m[0m resource "databricks_***" {
-      [32m+[0m[0m config_reference       = (known after apply)
-      [32m+[0m[0m id                     = (known after apply)
-      [32m+[0m[0m key                    = "eventhub-gps-listen"
-      [32m+[0m[0m last_updated_timestamp = (known after apply)
-      [32m+[0m[0m scope                  = "rutas-del-sur"
-      [32m+[0m[0m string_value           = (sensitive value)
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_secret_scope.main[0m will be created
-[0m  [32m+[0m[0m resource "databricks_secret_scope" "main" {
-      [32m+[0m[0m backend_type = (known after apply)
-      [32m+[0m[0m id           = (known after apply)
-      [32m+[0m[0m name         = "rutas-del-sur"
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_service_principal.airflow[0m will be created
-[0m  [32m+[0m[0m resource "databricks_service_principal" "airflow" {
-      [32m+[0m[0m acl_principal_id           = (known after apply)
-      [32m+[0m[0m active                     = true
-      [32m+[0m[0m allow_cluster_create       = false
-      [32m+[0m[0m allow_instance_pool_create = false
-      [32m+[0m[0m application_id             = (known after apply)
-      [32m+[0m[0m databricks_sql_access      = false
-      [32m+[0m[0m display_name               = "airflow-rutas-del-sur"
-      [32m+[0m[0m home                       = (known after apply)
-      [32m+[0m[0m id                         = (known after apply)
-      [32m+[0m[0m repos                      = (known after apply)
-      [32m+[0m[0m workspace_access           = false
-      [32m+[0m[0m workspace_consume          = false
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_sql_endpoint.main[0m will be created
-[0m  [32m+[0m[0m resource "databricks_sql_endpoint" "main" {
-      [32m+[0m[0m auto_stop_mins            = 10
-      [32m+[0m[0m cluster_size              = "2X-Small"
-      [32m+[0m[0m creator_name              = (known after apply)
-      [32m+[0m[0m customer_version_label    = (known after apply)
-      [32m+[0m[0m data_source_id            = (known after apply)
-      [32m+[0m[0m enable_photon             = true
-      [32m+[0m[0m enable_serverless_compute = true
-      [32m+[0m[0m health                    = (known after apply)
-      [32m+[0m[0m id                        = (known after apply)
-      [32m+[0m[0m jdbc_url                  = (known after apply)
-      [32m+[0m[0m max_dbu                   = (known after apply)
-      [32m+[0m[0m max_num_clusters          = 1
-      [32m+[0m[0m name                      = "rutas-del-sur"
-      [32m+[0m[0m num_active_sessions       = (known after apply)
-      [32m+[0m[0m num_clusters              = (known after apply)
-      [32m+[0m[0m odbc_params               = (known after apply)
-      [32m+[0m[0m spot_instance_policy      = "COST_OPTIMIZED"
-      [32m+[0m[0m state                     = (known after apply)
-      [32m+[0m[0m statement_timeout         = (known after apply)
-      [32m+[0m[0m warehouse_type            = "PRO"
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_storage_credential.lake[0m will be created
-[0m  [32m+[0m[0m resource "databricks_storage_credential" "lake" {
-      [32m+[0m[0m comment               = "Identidad administrada del Access Connector: sin claves de storage"
-      [32m+[0m[0m id                    = (known after apply)
-      [32m+[0m[0m isolation_mode        = (known after apply)
-      [32m+[0m[0m metastore_id          = (known after apply)
-      [32m+[0m[0m name                  = "rutas-del-sur-lake"
-      [32m+[0m[0m owner                 = (known after apply)
-      [32m+[0m[0m storage_credential_id = (known after apply)
-
-      [32m+[0m[0m azure_managed_identity {
-          [32m+[0m[0m access_connector_id = (known after apply)
-          [32m+[0m[0m credential_id       = (known after apply)
-        }
-
-      [32m+[0m[0m databricks_gcp_service_account (known after apply)
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_volume.documentos[0m will be created
-[0m  [32m+[0m[0m resource "databricks_volume" "documentos" {
-      [32m+[0m[0m catalog_name     = "rds_finanzas_dev"
-      [32m+[0m[0m comment          = "Contratos, adendas y facturas en PDF (\"SharePoint\" simulado)"
-      [32m+[0m[0m id               = (known after apply)
-      [32m+[0m[0m name             = "documentos"
-      [32m+[0m[0m owner            = (known after apply)
-      [32m+[0m[0m schema_name      = "raw"
-      [32m+[0m[0m storage_location = "abfss://documentos@strutasdelsua1f1e.dfs.core.windows.net"
-      [32m+[0m[0m volume_path      = (known after apply)
-      [32m+[0m[0m volume_type      = "EXTERNAL"
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # databricks_volume.landing[0m will be created
-[0m  [32m+[0m[0m resource "databricks_volume" "landing" {
-      [32m+[0m[0m catalog_name = "rds_operaciones_dev"
-      [32m+[0m[0m comment      = "Lo que traen Airflow (SFTP, APIs, mail) y los incidentes"
-      [32m+[0m[0m id           = (known after apply)
-      [32m+[0m[0m name         = "landing"
-      [32m+[0m[0m owner        = (known after apply)
-      [32m+[0m[0m schema_name  = "raw"
-      [32m+[0m[0m volume_path  = (known after apply)
-      [32m+[0m[0m volume_type  = "MANAGED"
-
-      [32m+[0m[0m provider_config (known after apply)
-    }
-
-[1m  # random_password.p["admin-*** will be created
-[0m  [32m+[0m[0m resource "random_***" {
-      [32m+[0m[0m bcrypt_hash = (sensitive value)
-      [32m+[0m[0m id          = (known after apply)
-      [32m+[0m[0m length      = 28
-      [32m+[0m[0m lower       = true
-      [32m+[0m[0m min_lower   = 0
-      [32m+[0m[0m min_numeric = 0
-      [32m+[0m[0m min_special = 0
-      [32m+[0m[0m min_upper   = 0
-      [32m+[0m[0m number      = true
-      [32m+[0m[0m numeric     = true
-      [32m+[0m[0m result      = (sensitive value)
-      [32m+[0m[0m special     = false
-      [32m+[0m[0m upper       = true
-    }
-
-[1m  # random_password.p["airflow-admin"][0m will be created
-[0m  [32m+[0m[0m resource "random_***" {
-      [32m+[0m[0m bcrypt_hash = (sensitive value)
-      [32m+[0m[0m id          = (known after apply)
-      [32m+[0m[0m length      = 28
-      [32m+[0m[0m lower       = true
-      [32m+[0m[0m min_lower   = 0
-      [32m+[0m[0m min_numeric = 0
-      [32m+[0m[0m min_special = 0
-      [32m+[0m[0m min_upper   = 0
-      [32m+[0m[0m number      = true
-      [32m+[0m[0m numeric     = true
-      [32m+[0m[0m result      = (sensitive value)
-      [32m+[0m[0m special     = false
-      [32m+[0m[0m upper       = true
-    }
-
-[1m  # random_password.p["la-client-*** will be created
-[0m  [32m+[0m[0m resource "random_***" {
-      [32m+[0m[0m bcrypt_hash = (sensitive value)
-      [32m+[0m[0m id          = (known after apply)
-      [32m+[0m[0m length      = 28
-      [32m+[0m[0m lower       = true
-      [32m+[0m[0m min_lower   = 0
-      [32m+[0m[0m min_numeric = 0
-      [32m+[0m[0m min_special = 0
-      [32m+[0m[0m min_upper   = 0
-      [32m+[0m[0m number      = true
-      [32m+[0m[0m numeric     = true
-      [32m+[0m[0m result      = (sensitive value)
-      [32m+[0m[0m special     = false
-      [32m+[0m[0m upper       = true
-    }
-
-[1m  # random_password.p["my-api-key"][0m will be created
-[0m  [32m+[0m[0m resource "random_***" {
-      [32m+[0m[0m bcrypt_hash = (sensitive value)
-      [32m+[0m[0m id          = (known after apply)
-      [32m+[0m[0m length      = 28
-      [32m+[0m[0m lower       = true
-      [32m+[0m[0m min_lower   = 0
-      [32m+[0m[0m min_numeric = 0
-      [32m+[0m[0m min_special = 0
-      [32m+[0m[0m min_upper   = 0
-      [32m+[0m[0m number      = true
-      [32m+[0m[0m numeric     = true
-      [32m+[0m[0m result      = (sensitive value)
-      [32m+[0m[0m special     = false
-      [32m+[0m[0m upper       = true
-    }
-
-[1m  # random_password.p["pg-admin"][0m will be created
-[0m  [32m+[0m[0m resource "random_***" {
-      [32m+[0m[0m bcrypt_hash = (sensitive value)
-      [32m+[0m[0m id          = (known after apply)
-      [32m+[0m[0m length      = 28
-      [32m+[0m[0m lower       = true
-      [32m+[0m[0m min_lower   = 0
-      [32m+[0m[0m min_numeric = 0
-      [32m+[0m[0m min_special = 0
-      [32m+[0m[0m min_upper   = 0
-      [32m+[0m[0m number      = true
-      [32m+[0m[0m numeric     = true
-      [32m+[0m[0m result      = (sensitive value)
-      [32m+[0m[0m special     = false
-      [32m+[0m[0m upper       = true
-    }
-
-[1m  # random_password.p["rs-api-key"][0m will be created
-[0m  [32m+[0m[0m resource "random_***" {
-      [32m+[0m[0m bcrypt_hash = (sensitive value)
-      [32m+[0m[0m id          = (known after apply)
-      [32m+[0m[0m length      = 28
-      [32m+[0m[0m lower       = true
-      [32m+[0m[0m min_lower   = 0
-      [32m+[0m[0m min_numeric = 0
-      [32m+[0m[0m min_special = 0
-      [32m+[0m[0m min_upper   = 0
-      [32m+[0m[0m number      = true
-      [32m+[0m[0m numeric     = true
-      [32m+[0m[0m result      = (sensitive value)
-      [32m+[0m[0m special     = false
-      [32m+[0m[0m upper       = true
-    }
-
-[1m  # random_password.p["sql-admin"][0m will be created
-[0m  [32m+[0m[0m resource "random_***" {
-      [32m+[0m[0m bcrypt_hash = (sensitive value)
-      [32m+[0m[0m id          = (known after apply)
-      [32m+[0m[0m length      = 28
-      [32m+[0m[0m lower       = true
-      [32m+[0m[0m min_lower   = 0
-      [32m+[0m[0m min_numeric = 0
-      [32m+[0m[0m min_special = 0
-      [32m+[0m[0m min_upper   = 0
-      [32m+[0m[0m number      = true
-      [32m+[0m[0m numeric     = true
-      [32m+[0m[0m result      = (sensitive value)
-      [32m+[0m[0m special     = false
-      [32m+[0m[0m upper       = true
-    }
-
-[1m  # time_sleep.rbac[0m will be created
-[0m  [32m+[0m[0m resource "time_sleep" "rbac" {
-      [32m+[0m[0m create_duration = "90s"
-      [32m+[0m[0m id              = (known after apply)
-    }
-
-[1mPlan:[0m 80 to add, 0 to change, 0 to destroy.
-[0m
-Changes to Outputs:
-  [32m+[0m[0m airflow_url            = (known after apply)
-  [32m+[0m[0m aks                    = ""
-  [32m+[0m[0m catalogos              = {
-      [32m+[0m[0m comercial   = "rds_comercial_dev"
-      [32m+[0m[0m finanzas    = "rds_finanzas_dev"
-      [32m+[0m[0m operaciones = "rds_operaciones_dev"
-    }
-  [32m+[0m[0m eventhubs_namespace    = "ehns-rutasdelsu-a1f1e"
-  [32m+[0m[0m fuentes_url            = (known after apply)
-  [32m+[0m[0m key_vault              = "kv-rutasdelsu-a1f1e"
-  [32m+[0m[0m perfil                 = "economico"
-  [32m+[0m[0m pg_fqdn                = ""
-  [32m+[0m[0m pg_server              = ""
-  [32m+[0m[0m sql_server             = ""
-  [32m+[0m[0m storage_account        = "strutasdelsua1f1e"
-  [32m+[0m[0m warehouse_id           = (known after apply)
-[0m[1mrandom_password.p["admin-*** Creating...[0m[0m
-[0m[1mrandom_password.p["my-api-key"]: Creating...[0m[0m
-[0m[1mrandom_password.p["airflow-admin"]: Creating...[0m[0m
-[0m[1mrandom_password.p["pg-admin"]: Creating...[0m[0m
-[0m[1mrandom_password.p["la-client-*** Creating...[0m[0m
-[0m[1mrandom_password.p["rs-api-key"]: Creating...[0m[0m
-[0m[1mrandom_password.p["sql-admin"]: Creating...[0m[0m
-[0m[1mrandom_password.p["admin-*** Creation complete after 0s [id=none][0m
-[0m[1mrandom_password.p["sql-admin"]: Creation complete after 0s [id=none][0m
-[0m[1mrandom_password.p["airflow-admin"]: Creation complete after 0s [id=none][0m
-[0m[1mrandom_password.p["my-api-key"]: Creation complete after 0s [id=none][0m
-[0m[1mrandom_password.p["la-client-*** Creation complete after 0s [id=none][0m
-[0m[1mrandom_password.p["rs-api-key"]: Creation complete after 0s [id=none][0m
-[0m[1mrandom_password.p["pg-admin"]: Creation complete after 0s [id=none][0m
-[0m[1mazurerm_user_assigned_identity.airflow: Creating...[0m[0m
-[0m[1mazurerm_user_assigned_identity.fuentes: Creating...[0m[0m
-[0m[1mazurerm_eventhub_namespace.main: Creating...[0m[0m
-[0m[1mazurerm_key_vault.main: Creating...[0m[0m
-[0m[1mazurerm_databricks_access_connector.main: Creating...[0m[0m
-[0m[1mazurerm_log_analytics_workspace.main: Creating...[0m[0m
-[0m[1mazurerm_storage_account.lake: Creating...[0m[0m
-[0m[1mdatabricks_secret_scope.main: Creating...[0m[0m
-[0m[1mdatabricks_group.g["pii_readers"]: Creating...[0m[0m
-[0m[1mdatabricks_sql_endpoint.main: Creating...[0m[0m
-[0m[1mazurerm_user_assigned_identity.fuentes: Creation complete after 2s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-rutasdelsu-fuentes][0m
-[0m[1mdatabricks_group.g["data_engineers"]: Creating...[0m[0m
-[0m[1mazurerm_user_assigned_identity.airflow: Creation complete after 3s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-rutasdelsu-airflow][0m
-[0m[1mdatabricks_group.g["finanzas_analistas"]: Creating...[0m[0m
-[0m[1mdatabricks_secret_scope.main: Creation complete after 7s [id=rutas-del-sur][0m
-[0m[1mdatabricks_group.g["directorio"]: Creating...[0m[0m
-[0m[1mdatabricks_group.g["pii_readers"]: Creation complete after 8s [id=2126959048875429][0m
-[0m[1mdatabricks_group.g["comercial_analistas"]: Creating...[0m[0m
-[0m[1mdatabricks_group.g["data_engineers"]: Creation complete after 6s [id=2122630426365317][0m
-[0m[1mdatabricks_group.g["operaciones_analistas"]: Creating...[0m[0m
-[0m[1mdatabricks_group.g["finanzas_analistas"]: Creation complete after 5s [id=2125071789120456][0m
-[0m[1mdatabricks_group.g["compras_aprobadores"]: Creating...[0m[0m
-[0m[1mdatabricks_group.g["directorio"]: Creation complete after 2s [id=2123254887584906][0m
-[0m[1mazurerm_role_assignment.fuentes_pull: Creating...[0m[0m
-[0m[1mdatabricks_group.g["compras_aprobadores"]: Creation complete after 2s [id=2123518083788236][0m
-[0m[1mazurerm_role_assignment.airflow_pull: Creating...[0m[0m
-[0m[1mdatabricks_group.g["comercial_analistas"]: Creation complete after 2s [id=2121421246228163][0m
-[0m[1mdatabricks_group.g["operaciones_analistas"]: Creation complete after 2s [id=2127757492316095][0m
-[0m[1mdatabricks_service_principal.airflow: Creating...[0m[0m
-[0m[1mazurerm_key_vault.main: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_eventhub_namespace.main: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_databricks_access_connector.main: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_log_analytics_workspace.main: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_storage_account.lake: Still creating... [10s elapsed][0m[0m
-[0m[1mdatabricks_sql_endpoint.main: Still creating... [10s elapsed][0m[0m
-[0m[1mdatabricks_service_principal.airflow: Creation complete after 1s [id=144140485151594][0m
-[0m[1mdatabricks_group_member.airflow_de: Creating...[0m[0m
-[0m[1mdatabricks_group_member.airflow_de: Creation complete after 1s [id=2122630426365317|144140485151594][0m
-[0m[1mdatabricks_sql_endpoint.main: Creation complete after 13s [id=dda6778a8a3fe1fb][0m
-[0m[1mdatabricks_permissions.warehouse: Creating...[0m[0m
-[0m[1mazurerm_databricks_access_connector.main: Creation complete after 13s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/accessConnectors/ac-rutasdelsu][0m
-[0m[1mdatabricks_permissions.warehouse: Creation complete after 1s [id=/sql/warehouses/dda6778a8a3fe1fb][0m
-[0m[1mazurerm_role_assignment.fuentes_pull: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_role_assignment.airflow_pull: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_key_vault.main: Still creating... [20s elapsed][0m[0m
-[0m[1mazurerm_eventhub_namespace.main: Still creating... [20s elapsed][0m[0m
-[0m[1mazurerm_log_analytics_workspace.main: Still creating... [20s elapsed][0m[0m
-[0m[1mazurerm_storage_account.lake: Still creating... [20s elapsed][0m[0m
-[0m[1mazurerm_role_assignment.fuentes_pull: Still creating... [20s elapsed][0m[0m
-[0m[1mazurerm_role_assignment.airflow_pull: Still creating... [20s elapsed][0m[0m
-[0m[1mazurerm_key_vault.main: Still creating... [30s elapsed][0m[0m
-[0m[1mazurerm_eventhub_namespace.main: Still creating... [30s elapsed][0m[0m
-[0m[1mazurerm_log_analytics_workspace.main: Still creating... [30s elapsed][0m[0m
-[0m[1mazurerm_storage_account.lake: Still creating... [30s elapsed][0m[0m
-[0m[1mazurerm_role_assignment.fuentes_pull: Creation complete after 24s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/4e36fbba-9855-9177-dfee-b1a6d31d98d7][0m
-[0m[1mazurerm_eventhub_namespace.main: Creation complete after 36s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e][0m
-[0m[1mazurerm_eventhub.gps: Creating...[0m[0m
-[0m[1mazurerm_role_assignment.airflow_pull: Creation complete after 27s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/00c56130-e88d-38cb-22f0-e61868e8b249][0m
-[0m[1mazurerm_eventhub.gps: Creation complete after 4s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e/eventhubs/gps][0m
-[0m[1mazurerm_eventhub_authorization_rule.gps_listen: Creating...[0m[0m
-[0m[1mazurerm_eventhub_authorization_rule.gps_send: Creating...[0m[0m
-[0m[1mazurerm_key_vault.main: Still creating... [40s elapsed][0m[0m
-[0m[1mazurerm_log_analytics_workspace.main: Still creating... [40s elapsed][0m[0m
-[0m[1mazurerm_storage_account.lake: Still creating... [40s elapsed][0m[0m
-[0m[1mazurerm_eventhub_authorization_rule.gps_send: Creation complete after 3s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e/eventhubs/gps/authorizationRules/app-choferes-send][0m
-[0m[1mazurerm_log_analytics_workspace.main: Creation complete after 44s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.OperationalInsights/workspaces/log-rutasdelsu][0m
-[0m[1mazurerm_container_app_environment.main: Creating...[0m[0m
-[0m[1mazurerm_eventhub_authorization_rule.gps_listen: Creation complete after 6s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e/eventhubs/gps/authorizationRules/databricks-listen][0m
-[0m[1mazurerm_key_vault.main: Still creating... [50s elapsed][0m[0m
-[0m[1mazurerm_storage_account.lake: Still creating... [50s elapsed][0m[0m
-[0m[1mazurerm_container_app_environment.main: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_key_vault.main: Still creating... [1m0s elapsed][0m[0m
-[0m[1mazurerm_storage_account.lake: Still creating... [1m0s elapsed][0m[0m
-[0m[1mazurerm_container_app_environment.main: Still creating... [20s elapsed][0m[0m
-[0m[1mazurerm_key_vault.main: Still creating... [1m10s elapsed][0m[0m
-[0m[1mazurerm_storage_account.lake: Still creating... [1m10s elapsed][0m[0m
-[0m[1mazurerm_container_app_environment.main: Still creating... [30s elapsed][0m[0m
-[0m[1mazurerm_storage_account.lake: Creation complete after 1m14s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e][0m
-[0m[1mazurerm_storage_container.c["lakehouse"]: Creating...[0m[0m
-[0m[1mazurerm_role_assignment.deployer_storage: Creating...[0m[0m
-[0m[1mazurerm_storage_container.c["sftp"]: Creating...[0m[0m
-[0m[1mazurerm_role_assignment.connector_storage: Creating...[0m[0m
-[0m[1mazurerm_storage_container.c["documentos"]: Creating...[0m[0m
-[0m[1mazurerm_key_vault.main: Still creating... [1m20s elapsed][0m[0m
-[0m[1mazurerm_container_app_environment.main: Still creating... [40s elapsed][0m[0m
-[0m[1mazurerm_storage_container.c["lakehouse"]: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_role_assignment.deployer_storage: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_storage_container.c["documentos"]: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_role_assignment.connector_storage: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_storage_container.c["sftp"]: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_storage_container.c["lakehouse"]: Creation complete after 11s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/blobServices/default/containers/lakehouse][0m
-[0m[1mazurerm_storage_container.c["sftp"]: Creation complete after 11s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/blobServices/default/containers/sftp][0m
-[0m[1mazurerm_storage_account_local_user.sftp["correolitoral"]: Creating...[0m[0m
-[0m[1mazurerm_storage_account_local_user.sftp["transportesnorte"]: Creating...[0m[0m
-[0m[1mazurerm_storage_account_local_user.sftp["expresopampa"]: Creating...[0m[0m
-[0m[1mazurerm_storage_container.c["documentos"]: Creation complete after 11s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/blobServices/default/containers/documentos][0m
-[0m[1mazurerm_storage_account_local_user.sftp["correolitoral"]: Creation complete after 1s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/localUsers/correolitoral][0m
-[0m[1mazurerm_storage_account_local_user.sftp["transportesnorte"]: Creation complete after 2s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/localUsers/transportesnorte][0m
-[0m[1mazurerm_storage_account_local_user.sftp["expresopampa"]: Creation complete after 3s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/localUsers/expresopampa][0m
-[0m[1mazurerm_key_vault.main: Still creating... [1m30s elapsed][0m[0m
-[0m[1mazurerm_container_app_environment.main: Still creating... [50s elapsed][0m[0m
-[0m[1mazurerm_role_assignment.deployer_storage: Still creating... [20s elapsed][0m[0m
-[0m[1mazurerm_role_assignment.connector_storage: Still creating... [20s elapsed][0m[0m
-[0m[1mazurerm_role_assignment.deployer_storage: Creation complete after 25s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/f788bf96-fdbb-b4a8-b5f1-eebefb552c43][0m
-[0m[1mazurerm_role_assignment.connector_storage: Creation complete after 25s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/139e3ac2-8df9-ebb2-7034-dc353fa5bb30][0m
-[0m[1mdatabricks_storage_credential.lake: Creating...[0m[0m
-[0m[1mazurerm_key_vault.main: Still creating... [1m40s elapsed][0m[0m
-[0m[1mdatabricks_storage_credential.lake: Creation complete after 2s [id=rutas-del-sur-lake][0m
-[0m[1mdatabricks_external_location.lake: Creating...[0m[0m
-[0m[1mdatabricks_external_location.documentos: Creating...[0m[0m
-[0m[1mdatabricks_external_location.documentos: Creation complete after 1s [id=rutas-del-sur-documentos][0m
-[0m[1mdatabricks_external_location.lake: Creation complete after 1s [id=rutas-del-sur-lake][0m
-[0m[1mdatabricks_catalog.dominio["operaciones"]: Creating...[0m[0m
-[0m[1mdatabricks_catalog.dominio["comercial"]: Creating...[0m[0m
-[0m[1mdatabricks_catalog.dominio["finanzas"]: Creating...[0m[0m
-[0m[1mazurerm_container_app_environment.main: Still creating... [1m0s elapsed][0m[0m
-[0m[1mdatabricks_catalog.dominio["finanzas"]: Creation complete after 6s [id=rds_finanzas_dev][0m
-[0m[1mdatabricks_catalog.dominio["operaciones"]: Creation complete after 6s [id=rds_operaciones_dev][0m
-[0m[1mdatabricks_catalog.dominio["comercial"]: Creation complete after 6s [id=rds_comercial_dev][0m
-[0m[1mdatabricks_schema.s["operaciones.silver"]: Creating...[0m[0m
-[0m[1mdatabricks_schema.s["operaciones.raw"]: Creating...[0m[0m
-[0m[1mdatabricks_schema.s["operaciones.gold"]: Creating...[0m[0m
-[0m[1mdatabricks_schema.s["finanzas.agentes"]: Creating...[0m[0m
-[0m[1mdatabricks_grants.catalogo["comercial"]: Creating...[0m[0m
-[0m[1mdatabricks_schema.s["finanzas.raw"]: Creating...[0m[0m
-[0m[1mdatabricks_grants.catalogo["finanzas"]: Creating...[0m[0m
-[0m[1mdatabricks_grants.catalogo["operaciones"]: Creating...[0m[0m
-[0m[1mdatabricks_schema.s["finanzas.agentes"]: Creation complete after 0s [id=rds_finanzas_dev.agentes][0m
-[0m[1mdatabricks_schema.s["finanzas.silver"]: Creating...[0m[0m
-[0m[1mdatabricks_schema.s["operaciones.raw"]: Creation complete after 0s [id=rds_operaciones_dev.raw][0m
-[0m[1mdatabricks_schema.s["comercial.gold"]: Creating...[0m[0m
-[0m[1mdatabricks_schema.s["finanzas.raw"]: Creation complete after 0s [id=rds_finanzas_dev.raw][0m
-[0m[1mdatabricks_schema.s["finanzas.gold"]: Creating...[0m[0m
-[0m[1mdatabricks_schema.s["operaciones.gold"]: Creation complete after 0s [id=rds_operaciones_dev.gold][0m
-[0m[1mdatabricks_schema.s["comercial.silver"]: Creating...[0m[0m
-[0m[1mdatabricks_schema.s["operaciones.silver"]: Creation complete after 0s [id=rds_operaciones_dev.silver][0m
-[0m[1mdatabricks_schema.s["operaciones.ops"]: Creating...[0m[0m
-[0m[1mdatabricks_grants.catalogo["comercial"]: Creation complete after 1s [id=catalog/rds_comercial_dev][0m
-[0m[1mdatabricks_schema.s["operaciones.bronze"]: Creating...[0m[0m
-[0m[1mdatabricks_grants.catalogo["finanzas"]: Creation complete after 1s [id=catalog/rds_finanzas_dev][0m
-[0m[1mdatabricks_volume.landing: Creating...[0m[0m
-[0m[1mdatabricks_schema.s["finanzas.gold"]: Creation complete after 1s [id=rds_finanzas_dev.gold][0m
-[0m[1mdatabricks_volume.documentos: Creating...[0m[0m
-[0m[1mdatabricks_schema.s["comercial.gold"]: Creation complete after 1s [id=rds_comercial_dev.gold][0m
-[0m[1mdatabricks_schema.s["finanzas.silver"]: Creation complete after 1s [id=rds_finanzas_dev.silver][0m
-[0m[1mdatabricks_grants.catalogo["operaciones"]: Creation complete after 1s [id=catalog/rds_operaciones_dev][0m
-[0m[1mdatabricks_schema.s["comercial.silver"]: Creation complete after 1s [id=rds_comercial_dev.silver][0m
-[0m[1mdatabricks_schema.s["operaciones.ops"]: Creation complete after 1s [id=rds_operaciones_dev.ops][0m
-[0m[1mdatabricks_schema.s["operaciones.bronze"]: Creation complete after 1s [id=rds_operaciones_dev.bronze][0m
-[0m[1mdatabricks_volume.landing: Creation complete after 1s [id=rds_operaciones_dev.raw.landing][0m
-[0m[1mazurerm_key_vault.main: Still creating... [1m50s elapsed][0m[0m
-[0m[1mdatabricks_volume.documentos: Creation complete after 1s [id=rds_finanzas_dev.raw.documentos][0m
-[0m[1mazurerm_container_app_environment.main: Still creating... [1m10s elapsed][0m[0m
-[0m[1mazurerm_key_vault.main: Still creating... [2m0s elapsed][0m[0m
-[0m[1mazurerm_container_app_environment.main: Still creating... [1m20s elapsed][0m[0m
-[0m[1mazurerm_key_vault.main: Still creating... [2m10s elapsed][0m[0m
-[0m[1mazurerm_container_app_environment.main: Still creating... [1m30s elapsed][0m[0m
-[0m[1mazurerm_key_vault.main: Still creating... [2m20s elapsed][0m[0m
-[0m[1mazurerm_container_app_environment.main: Still creating... [1m40s elapsed][0m[0m
-[0m[1mazurerm_key_vault.main: Creation complete after 2m29s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.KeyVault/vaults/kv-rutasdelsu-a1f1e][0m
-[0m[1mazurerm_role_assignment.kv_deployer: Creating...[0m[0m
-[0m[1mazurerm_role_assignment.airflow_kv: Creating...[0m[0m
-[0m[1mazurerm_container_app_environment.main: Creation complete after 1m50s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/managedEnvironments/cae-rutasdelsu][0m
-[0m[1mazurerm_container_app.fuentes[0]: Creating...[0m[0m
-[0m[1mazurerm_role_assignment.airflow_kv: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_role_assignment.kv_deployer: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_container_app.fuentes[0]: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_role_assignment.airflow_kv: Still creating... [20s elapsed][0m[0m
-[0m[1mazurerm_role_assignment.kv_deployer: Still creating... [20s elapsed][0m[0m
-[0m[1mazurerm_container_app.fuentes[0]: Creation complete after 18s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-fuentes][0m
-[0m[1mdatabricks_secret.s["eventhub-gps-listen"]: Creating...[0m[0m
-[0m[1mdatabricks_secret.s["eventhub-gps-listen"]: Creation complete after 1s [id=rutas-del-sur|||eventhub-gps-listen][0m
-[0m[1mazurerm_role_assignment.kv_deployer: Creation complete after 25s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.KeyVault/vaults/kv-rutasdelsu-a1f1e/providers/Microsoft.Authorization/roleAssignments/ec75ff45-4889-c086-82f6-9d9dbe027650][0m
-[0m[1mtime_sleep.rbac: Creating...[0m[0m
-[0m[1mazurerm_role_assignment.airflow_kv: Creation complete after 25s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.KeyVault/vaults/kv-rutasdelsu-a1f1e/providers/Microsoft.Authorization/roleAssignments/90993b78-fd67-adee-62f5-62b19e746bcc][0m
-[0m[1mazurerm_container_app.airflow[0]: Creating...[0m[0m
-[0m[1mtime_sleep.rbac: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_container_app.airflow[0]: Still creating... [10s elapsed][0m[0m
-[0m[1mazurerm_container_app.airflow[0]: Creation complete after 17s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-airflow][0m
-[0m[1mtime_sleep.rbac: Still creating... [20s elapsed][0m[0m
-[0m[1mtime_sleep.rbac: Still creating... [30s elapsed][0m[0m
-[0m[1mtime_sleep.rbac: Still creating... [40s elapsed][0m[0m
-[0m[1mtime_sleep.rbac: Still creating... [50s elapsed][0m[0m
-[0m[1mtime_sleep.rbac: Still creating... [1m0s elapsed][0m[0m
-[0m[1mtime_sleep.rbac: Still creating... [1m10s elapsed][0m[0m
-[0m[1mtime_sleep.rbac: Still creating... [1m20s elapsed][0m[0m
-[0m[1mtime_sleep.rbac: Still creating... [1m30s elapsed][0m[0m
-[0m[1mtime_sleep.rbac: Creation complete after 1m30s [id=2026-12-01T13:31:43Z][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-databricks-host"]: Creating...[0m[0m
-[0m[1mazurerm_key_vault_secret.main["eventhub-gps-send"]: Creating...[0m[0m
-[0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-ep"]: Creating...[0m[0m
-[0m[1mazurerm_key_vault_secret.main["admin-*** Creating...[0m[0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-fuentes-url"]: Creating...[0m[0m
-[0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-tn"]: Creating...[0m[0m
-[0m[1mazurerm_key_vault_secret.main["eventhub-gps-listen"]: Creating...[0m[0m
-[0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-cl"]: Creating...[0m[0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-rs-api-key"]: Creating...[0m[0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-my-api-key"]: Creating...[0m[0m
-[0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-cl"]: Creation complete after 0s [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-connections-sftp-cl/312d6c7eb63e4dcb973686ca408945bd][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-la-client-id"]: Creating...[0m[0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-rs-api-key"]: Creation complete after 0s [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-rs-api-key/ef0f880659f54236a8a279836b3fb31e][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-la-*** Creating...[0m[0m
-[0m[1mazurerm_key_vault_secret.main["eventhub-gps-listen"]: Creation complete after 0s [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/eventhub-gps-listen/288e5703bfa5425d95edf4ab7eec07cf][0m
-[0m[1mazurerm_key_vault_secret.main["eventhub-gps-send"]: Creation complete after 0s [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/eventhub-gps-send/594777546b7345028462256345eaa5ca][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-tn"]: Creation complete after 1s [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-connections-sftp-tn/f8f99c4ff9b04f6fb1b7fe01eda91307][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-fuentes-url"]: Creation complete after 1s [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-fuentes-url/c87c0f370f534d7684bacff5b74ecc7d][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-databricks-host"]: Creation complete after 1s [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-databricks-host/0c37635fb8e146819658cc159bd4981e][0m
-[0m[1mazurerm_key_vault_secret.main["admin-*** Creation complete after 1s [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/admin-token/4f4dee3408774e91a56c501de535e343][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-la-client-id"]: Creation complete after 1s [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-la-client-id/b802eef92c524c61a28abe14ef7b8bff][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-my-api-key"]: Creation complete after 1s [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-my-api-key/a0ba0d4e9ff14546b709e131518de744][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-ep"]: Creation complete after 1s [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-connections-sftp-ep/42a8c1f8d9a3403ead7fd4a2b1084ed0][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-la-*** Creation complete after 1s [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-la-secret/5a50515432c14e2e97524e78eb4dfb35][0m
+[1mPlan:[0m 0 to add, 3 to change, 0 to destroy.
+[0m[0m[1mazurerm_container_app_environment.main: Modifying... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/managedEnvironments/cae-rutasdelsu][0m[0m
+[0m[1mazurerm_container_app_environment.main: Still modifying... [id=/subscriptions/a81df133-c577-453c-b037-...App/managedEnvironments/cae-rutasdelsu, 10s elapsed][0m[0m
+[0m[1mazurerm_container_app_environment.main: Modifications complete after 14s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/managedEnvironments/cae-rutasdelsu][0m
+[0m[1mazurerm_container_app.fuentes[0]: Modifying... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-fuentes][0m[0m
+[0m[1mazurerm_container_app.airflow[0]: Modifying... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-airflow][0m[0m
+[0m[1mazurerm_container_app.fuentes[0]: Still modifying... [id=/subscriptions/a81df133-c577-453c-b037-...pp/containerApps/ca-rutasdelsu-fuentes, 10s elapsed][0m[0m
+[0m[1mazurerm_container_app.airflow[0]: Still modifying... [id=/subscriptions/a81df133-c577-453c-b037-...pp/containerApps/ca-rutasdelsu-airflow, 10s elapsed][0m[0m
+[0m[1mazurerm_container_app.fuentes[0]: Modifications complete after 17s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-fuentes][0m
+[0m[1mazurerm_container_app.airflow[0]: Modifications complete after 17s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-airflow][0m
 [0m[1m[32m
-Apply complete! Resources: 80 added, 0 changed, 0 destroyed.
+Apply complete! Resources: 0 added, 3 changed, 0 destroyed.
 [0m[0m[1m[32m
 Outputs:
 
@@ -2463,170 +729,61 @@ CAT_FINANZAS=rds_finanzas_dev
 CAT_COMERCIAL=rds_comercial_dev
 
 === __run_5
-ERROR: AADSTS700024: Client assertion is not within its valid time range. Current time: 2026-12-01T13:31:49.4034660Z, assertion valid from 2026-12-01T13:18:55.0000000Z, expiry time of assertion 2026-12-01T13:23:55.0000000Z. Review the documentation at https://learn.microsoft.com/entra/identity-platform/certificate-credentials . Trace ID: 28d3d918-d8ca-4cca-942f-6ac6a6e62500 Correlation ID: 766201f3-c505-4eeb-99f7-4f5f48a0eb5a Timestamp: 2026-12-01 13:31:49Z
-::add-mask::
-DefaultAzureCredential failed to retrieve a *** the included credentials.
-Attempted credentials:
-	EnvironmentCredential: EnvironmentCredential authentication unavailable. Environment variables are not fully configured.
-Visit https://aka.ms/azsdk/python/identity/environmentcredential/troubleshoot to troubleshoot this issue.
-	WorkloadIdentityCredential: WorkloadIdentityCredential authentication unavailable. The workload options are not fully configured. See the troubleshooting guide for more information: https://aka.ms/azsdk/python/identity/workloadidentitycredential/troubleshoot. Missing required arguments: 'token_file_path'.
-	ManagedIdentityCredential: ManagedIdentityCredential authentication unavailable.
-	SharedTokenCacheCredential: SharedTokenCacheCredential authentication unavailable. No accounts were found in the cache.
-	VisualStudioCodeCredential: VisualStudioCodeCredential requires the 'azure-identity-broker' package to be installed. You must also ensure you have the Azure Resources extension installed and have signed in to Azure via Visual Studio Code.
-	AzureCliCredential: ERROR: AADSTS700024: Client assertion is not within its valid time range. Current time: 2026-12-01T13:31:50.8182820Z, assertion valid from 2026-12-01T13:18:55.0000000Z, expiry time of assertion 2026-12-01T13:23:55.0000000Z. Review the documentation at https://learn.microsoft.com/entra/identity-platform/certificate-credentials . Trace ID: 1172709c-a961-49d0-9340-233bbb489800 Correlation ID: 4a725d2c-a541-4e48-b47b-c84161395c4c Timestamp: 2026-12-01 13:31:50Z
-Run the command below to authenticate interactively; additional arguments may be added as needed:
-az logout
-az login
+::add-mask::Endpoint=sb://ehns-rutasdelsu-a1f1e.servicebus.windows.net/;SharedAccessKeyName=app-choferes-send;***;EntityPath=gps
+SFTP transportesnorte: 271 archivos
+SFTP correolitoral: 271 archivos
+SFTP expresopampa: 271 archivos
+documentos: 90 PDF
+Event Hubs: 515 eventos GPS enviados (2 días)
+=== __run_6
+WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
+WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
+modo de fuentes: archivos
+system.access: access system schema can only be enabled by Databricks. Config: host=https://adb
+system.billing: billing system schema can only be enabled by Databricks. Config: host=https://ad
+system.lakeflow: lakeflow system schema can only be enabled by Databricks. Config: host=https://a
+system.query: query system schema can only be enabled by Databricks. Config: host=https://adb-
+::warning::sin usuario de capturas (HTTP Error 403: Forbidden): solo evidencias desde la API
+=== __run_7
+Recommendation: permissions section should explicitly include the current deployment identity '46b0bd35-a950-4cda-b804-95cffb86518e' or one of its groups
+If it is not included, CAN_MANAGE permissions are only applied if the present identity is used to deploy.
 
-	AzurePowerShellCredential: Please run "Connect-AzAccount" to set up account
-	AzureDeveloperCliCredential: Azure Developer CLI could not be found. Please visit https://aka.ms/azure-dev for installation instructions and then,once installed, authenticate to your Azure account using 'azd auth login'.
-	BrokerCredential: InteractiveBrowserBrokerCredential unavailable. The 'azure-identity-broker' package is required to use brokered authentication.
-To mitigate this issue, please refer to the troubleshooting guidelines here at https://aka.ms/azsdk/python/identity/defaultazurecredential/troubleshoot.
-DefaultAzureCredential failed to retrieve a *** the included credentials.
-Attempted credentials:
-	EnvironmentCredential: EnvironmentCredential authentication unavailable. Environment variables are not fully configured.
-Visit https://aka.ms/azsdk/python/identity/environmentcredential/troubleshoot to troubleshoot this issue.
-	WorkloadIdentityCredential: WorkloadIdentityCredential authentication unavailable. The workload options are not fully configured. See the troubleshooting guide for more information: https://aka.ms/azsdk/python/identity/workloadidentitycredential/troubleshoot. Missing required arguments: 'token_file_path'.
-	ManagedIdentityCredential: ManagedIdentityCredential authentication unavailable.
-	SharedTokenCacheCredential: SharedTokenCacheCredential authentication unavailable. No accounts were found in the cache.
-	VisualStudioCodeCredential: VisualStudioCodeCredential requires the 'azure-identity-broker' package to be installed. You must also ensure you have the Azure Resources extension installed and have signed in to Azure via Visual Studio Code.
-	AzureCliCredential: ERROR: AADSTS700024: Client assertion is not within its valid time range. Current time: 2026-12-01T13:32:11.8859635Z, assertion valid from 2026-12-01T13:18:55.0000000Z, expiry time of assertion 2026-12-01T13:23:55.0000000Z. Review the documentation at https://learn.microsoft.com/entra/identity-platform/certificate-credentials . Trace ID: 8db00290-3620-4a3c-9414-22d495028c00 Correlation ID: d057c058-8bfe-4798-a35a-3908946b7ea9 Timestamp: 2026-12-01 13:32:11Z
-Run the command below to authenticate interactively; additional arguments may be added as needed:
-az logout
-az login
+Consider using a adding a top-level permissions section such as the following:
 
-	AzurePowerShellCredential: Please run "Connect-AzAccount" to set up account
-	AzureDeveloperCliCredential: Azure Developer CLI could not be found. Please visit https://aka.ms/azure-dev for installation instructions and then,once installed, authenticate to your Azure account using 'azd auth login'.
-	BrokerCredential: InteractiveBrowserBrokerCredential unavailable. The 'azure-identity-broker' package is required to use brokered authentication.
-To mitigate this issue, please refer to the troubleshooting guidelines here at https://aka.ms/azsdk/python/identity/defaultazurecredential/troubleshoot.
-DefaultAzureCredential failed to retrieve a *** the included credentials.
-Attempted credentials:
-	EnvironmentCredential: EnvironmentCredential authentication unavailable. Environment variables are not fully configured.
-Visit https://aka.ms/azsdk/python/identity/environmentcredential/troubleshoot to troubleshoot this issue.
-	WorkloadIdentityCredential: WorkloadIdentityCredential authentication unavailable. The workload options are not fully configured. See the troubleshooting guide for more information: https://aka.ms/azsdk/python/identity/workloadidentitycredential/troubleshoot. Missing required arguments: 'token_file_path'.
-	ManagedIdentityCredential: ManagedIdentityCredential authentication unavailable.
-	SharedTokenCacheCredential: SharedTokenCacheCredential authentication unavailable. No accounts were found in the cache.
-	VisualStudioCodeCredential: VisualStudioCodeCredential requires the 'azure-identity-broker' package to be installed. You must also ensure you have the Azure Resources extension installed and have signed in to Azure via Visual Studio Code.
-	AzureCliCredential: ERROR: AADSTS700024: Client assertion is not within its valid time range. Current time: 2026-12-01T13:32:38.7342489Z, assertion valid from 2026-12-01T13:18:55.0000000Z, expiry time of assertion 2026-12-01T13:23:55.0000000Z. Review the documentation at https://learn.microsoft.com/entra/identity-platform/certificate-credentials . Trace ID: 929151c6-9b65-480a-a597-846062386e00 Correlation ID: bed89a7a-a555-4daa-8d8c-7b66ff095135 Timestamp: 2026-12-01 13:32:38Z
-Run the command below to authenticate interactively; additional arguments may be added as needed:
-az logout
-az login
+  permissions:
+    - service_principal_name: 46b0bd35-a950-4cda-b804-95cffb86518e
+      level: CAN_MANAGE
 
-	AzurePowerShellCredential: Please run "Connect-AzAccount" to set up account
-	AzureDeveloperCliCredential: Azure Developer CLI could not be found. Please visit https://aka.ms/azure-dev for installation instructions and then,once installed, authenticate to your Azure account using 'azd auth login'.
-	BrokerCredential: InteractiveBrowserBrokerCredential unavailable. The 'azure-identity-broker' package is required to use brokered authentication.
-To mitigate this issue, please refer to the troubleshooting guidelines here at https://aka.ms/azsdk/python/identity/defaultazurecredential/troubleshoot.
-DefaultAzureCredential failed to retrieve a *** the included credentials.
-Attempted credentials:
-	EnvironmentCredential: EnvironmentCredential authentication unavailable. Environment variables are not fully configured.
-Visit https://aka.ms/azsdk/python/identity/environmentcredential/troubleshoot to troubleshoot this issue.
-	WorkloadIdentityCredential: WorkloadIdentityCredential authentication unavailable. The workload options are not fully configured. See the troubleshooting guide for more information: https://aka.ms/azsdk/python/identity/workloadidentitycredential/troubleshoot. Missing required arguments: 'token_file_path'.
-	ManagedIdentityCredential: ManagedIdentityCredential authentication unavailable.
-	SharedTokenCacheCredential: SharedTokenCacheCredential authentication unavailable. No accounts were found in the cache.
-	VisualStudioCodeCredential: VisualStudioCodeCredential requires the 'azure-identity-broker' package to be installed. You must also ensure you have the Azure Resources extension installed and have signed in to Azure via Visual Studio Code.
-	AzureCliCredential: ERROR: AADSTS700024: Client assertion is not within its valid time range. Current time: 2026-12-01T13:33:20.3787020Z, assertion valid from 2026-12-01T13:18:55.0000000Z, expiry time of assertion 2026-12-01T13:23:55.0000000Z. Review the documentation at https://learn.microsoft.com/entra/identity-platform/certificate-credentials . Trace ID: 6b8c55a9-c798-41a1-a2e3-168e2cd8a300 Correlation ID: 790ea058-13ad-40d2-a919-b611a0f20ac6 Timestamp: 2026-12-01 13:33:20Z
-Run the command below to authenticate interactively; additional arguments may be added as needed:
-az logout
-az login
+See https://docs.databricks.com/dev-tools/bundles/permissions.html to learn more about permission configuration.
+  in databricks.yml:33:7
 
-	AzurePowerShellCredential: Please run "Connect-AzAccount" to set up account
-	AzureDeveloperCliCredential: Azure Developer CLI could not be found. Please visit https://aka.ms/azure-dev for installation instructions and then,once installed, authenticate to your Azure account using 'azd auth login'.
-	BrokerCredential: InteractiveBrowserBrokerCredential unavailable. The 'azure-identity-broker' package is required to use brokered authentication.
-To mitigate this issue, please refer to the troubleshooting guidelines here at https://aka.ms/azsdk/python/identity/defaultazurecredential/troubleshoot.
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/simulador/sinks/storage.py", line 52, in <module>
-    portales()
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/simulador/sinks/storage.py", line 39, in portales
-    n = _subir("sftp", base, sorted(base.iterdir()), lambda p, u=usuario: f"{u}/salida/{p}")
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/simulador/sinks/storage.py", line 31, in _subir
-    cc.upload_blob(prefijo(f.relative_to(base).as_posix()), f.read_bytes(), overwrite=True)
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
-    return func(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/storage/blob/_container_client.py", line 1233, in upload_blob
-    blob.upload_blob(
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
-    return func(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/storage/blob/_blob_client.py", line 636, in upload_blob
-    return upload_block_blob(**options)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/storage/blob/_upload_helpers.py", line 204, in upload_block_blob
-    process_storage_error(error)
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/storage/blob/_shared/response_handlers.py", line 94, in process_storage_error
-    raise storage_error
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/storage/blob/_upload_helpers.py", line 102, in upload_block_blob
-    response = client.upload(
-               ^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
-    return func(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/storage/blob/_generated/operations/_block_blob_operations.py", line 909, in upload
-    pipeline_response: PipelineResponse = self._client._pipeline.run(  # pylint: disable=protected-access
-                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/core/pipeline/_base.py", line 242, in run
-    return first_node.send(pipeline_request)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/core/pipeline/_base.py", line 98, in send
-    response = self.next.send(request)
-               ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/core/pipeline/_base.py", line 98, in send
-    response = self.next.send(request)
-               ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/core/pipeline/_base.py", line 98, in send
-    response = self.next.send(request)
-               ^^^^^^^^^^^^^^^^^^^^^^^
-  [Previous line repeated 2 more times]
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/core/pipeline/policies/_redirect.py", line 205, in send
-    response = self.next.send(request)
-               ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/core/pipeline/_base.py", line 98, in send
-    response = self.next.send(request)
-               ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/storage/blob/_shared/policies.py", line 712, in send
-    raise err
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/storage/blob/_shared/policies.py", line 682, in send
-    response = self.next.send(request)
-               ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/core/pipeline/_base.py", line 98, in send
-    response = self.next.send(request)
-               ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/core/pipeline/_base.py", line 98, in send
-    response = self.next.send(request)
-               ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/core/pipeline/policies/_authentication.py", line 192, in send
-    self.on_request(request)
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/core/pipeline/policies/_authentication.py", line 167, in on_request
-    self._request_token(*self._scopes)
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/core/pipeline/policies/_authentication.py", line 142, in _request_*** = self._get_token(*scopes, **kwargs)
-                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/core/pipeline/policies/_authentication.py", line 132, in _get_*** cast(SupportsTokenInfo, self._credential).get_token_info(*scopes, options=options)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/identity/_credentials/default.py", line 379, in get_token_info
-    token_info = cast(SupportsTokenInfo, super()).get_token_info(*scopes, options=options)
-                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/.venv/lib/python3.12/site-packages/azure/identity/_credentials/chained.py", line 225, in get_token_info
-    raise ClientAuthenticationError(message=message)
-azure.core.exceptions.ClientAuthenticationError: DefaultAzureCredential failed to retrieve a *** the included credentials.
-Attempted credentials:
-	EnvironmentCredential: EnvironmentCredential authentication unavailable. Environment variables are not fully configured.
-Visit https://aka.ms/azsdk/python/identity/environmentcredential/troubleshoot to troubleshoot this issue.
-	WorkloadIdentityCredential: WorkloadIdentityCredential authentication unavailable. The workload options are not fully configured. See the troubleshooting guide for more information: https://aka.ms/azsdk/python/identity/workloadidentitycredential/troubleshoot. Missing required arguments: 'token_file_path'.
-	ManagedIdentityCredential: ManagedIdentityCredential authentication unavailable.
-	SharedTokenCacheCredential: SharedTokenCacheCredential authentication unavailable. No accounts were found in the cache.
-	VisualStudioCodeCredential: VisualStudioCodeCredential requires the 'azure-identity-broker' package to be installed. You must also ensure you have the Azure Resources extension installed and have signed in to Azure via Visual Studio Code.
-	AzureCliCredential: ERROR: AADSTS700024: Client assertion is not within its valid time range. Current time: 2026-12-01T13:33:20.3787020Z, assertion valid from 2026-12-01T13:18:55.0000000Z, expiry time of assertion 2026-12-01T13:23:55.0000000Z. Review the documentation at https://learn.microsoft.com/entra/identity-platform/certificate-credentials . Trace ID: 6b8c55a9-c798-41a1-a2e3-168e2cd8a300 Correlation ID: 790ea058-13ad-40d2-a919-b611a0f20ac6 Timestamp: 2026-12-01 13:33:20Z
-Run the command below to authenticate interactively; additional arguments may be added as needed:
-az logout
-az login
+Uploading bundle files to /Workspace/Users/46b0bd35-a950-4cda-b804-95cffb86518e/.bundle/rutas_del_sur/dev/files...
+Created dashboards.directorio
+Created jobs.rutas_dbt
+Created jobs.rutas_calidad
+Created jobs.rutas_ia_documentos
+Created dashboards.directorio.permissions
+Created jobs.rutas_dbt.permissions
+Created jobs.rutas_calidad.permissions
+Created jobs.rutas_ia_documentos.permissions
+Error: cannot create resources.pipelines.rutas_lakeflow: INVALID_PARAMETER_VALUE: Invalid email address specified to receive notifications: 46b0bd35-a950-4cda-b804-95cffb86518e (400 INVALID_PARAMETER_VALUE)
 
-	AzurePowerShellCredential: Please run "Connect-AzAccount" to set up account
-	AzureDeveloperCliCredential: Azure Developer CLI could not be found. Please visit https://aka.ms/azure-dev for installation instructions and then,once installed, authenticate to your Azure account using 'azd auth login'.
-	BrokerCredential: InteractiveBrowserBrokerCredential unavailable. The 'azure-identity-broker' package is required to use brokered authentication.
-To mitigate this issue, please refer to the troubleshooting guidelines here at https://aka.ms/azsdk/python/identity/defaultazurecredential/troubleshoot.
+Endpoint: POST https://adb-7405614218456154.14.azuredatabricks.net/api/2.0/pipelines
+HTTP Status: 400 Bad Request
+API error_code: INVALID_PARAMETER_VALUE
+API message: INVALID_PARAMETER_VALUE: Invalid email address specified to receive notifications: 46b0bd35-a950-4cda-b804-95cffb86518e
+
+Error: cannot create resources.jobs.rutas_lakeflow_refresh: dependency failed: resources.pipelines.rutas_lakeflow
+
+Error: cannot create resources.jobs.rutas_lakeflow_refresh.permissions: dependency failed: resources.pipelines.rutas_lakeflow
+
+Error: cannot create resources.pipelines.rutas_lakeflow.permissions: dependency failed: resources.pipelines.rutas_lakeflow
+
+Error: cannot create resources.jobs.rutas_bootstrap: dependency failed: resources.pipelines.rutas_lakeflow
+
+Error: cannot create resources.jobs.rutas_bootstrap.permissions: dependency failed: resources.pipelines.rutas_lakeflow
+
+Files: 245 uploaded, 0 deleted
 === __run_13
 WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
 WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
