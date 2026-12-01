@@ -6,38 +6,38 @@ Downloading cpython-3.12.16-linux-x86_64-gnu (download) (33.1MiB)
 Using CPython 3.12.16
 Creating virtual environment at: .venv
 Activate with: .venv/bin/activate
-Resolved 125 packages in 1.72s
+Resolved 125 packages in 672ms
    Building rutas-del-sur @ file:///home/runner/work/Ruta-del-sur-/Ruta-del-sur-
-Downloading pillow (6.8MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading aiohttp (1.8MiB)
+Downloading kiwisolver (1.4MiB)
+Downloading databricks-sdk (1.3MiB)
+Downloading tik***
+Downloading pymssql (3.1MiB)
+Downloading fonttools (6.4MiB)
+Downloading cryptography (4.5MiB)
 Downloading botocore (16.5MiB)
-Downloading scikit-learn (8.7MiB)
+Downloading psycopg-binary (3.7MiB)
+Downloading sqlalchemy (4.5MiB)
 Downloading scipy (33.7MiB)
 Downloading pyarrow (52.5MiB)
-Downloading mlflow (12.0MiB)
-Downloading pandas (11.5MiB)
-Downloading numpy (15.0MiB)
-Downloading matplotlib (9.4MiB)
-Downloading psycopg-binary (3.7MiB)
-Downloading mlflow-skinny (4.2MiB)
-Downloading sqlalchemy (4.5MiB)
-Downloading cryptography (4.5MiB)
-Downloading fonttools (6.4MiB)
-Downloading reportlab (1.9MiB)
-Downloading pydantic-core (2.2MiB)
-Downloading databricks-sdk (1.3MiB)
-Downloading aiohttp (1.8MiB)
 Downloading pynacl (1.3MiB)
-Downloading tik***
-Downloading kiwisolver (1.4MiB)
+Downloading pillow (6.8MiB)
+Downloading numpy (15.0MiB)
+Downloading pandas (11.5MiB)
+Downloading scikit-learn (8.7MiB)
+Downloading matplotlib (9.4MiB)
+Downloading mlflow-skinny (4.2MiB)
+Downloading mlflow (12.0MiB)
 Downloading mlflow-tracing (2.0MiB)
-Downloading pymssql (3.1MiB)
+Downloading reportlab (1.9MiB)
  Downloaded tik*** databricks-sdk
- Downloaded pynacl
  Downloaded kiwisolver
+ Downloaded pynacl
  Downloaded aiohttp
  Downloaded reportlab
- Downloaded mlflow-tracing
  Downloaded pydantic-core
+ Downloaded mlflow-tracing
  Downloaded pymssql
  Downloaded psycopg-binary
  Downloaded mlflow-skinny
@@ -47,15 +47,15 @@ Downloading pymssql (3.1MiB)
  Downloaded pillow
  Downloaded scikit-learn
  Downloaded matplotlib
- Downloaded mlflow
- Downloaded pandas
  Downloaded numpy
+ Downloaded pandas
+ Downloaded mlflow
  Downloaded botocore
  Downloaded scipy
-      Built rutas-del-sur @ file:///home/runner/work/Ruta-del-sur-/Ruta-del-sur-
  Downloaded pyarrow
-Prepared 125 packages in 1.65s
-Installed 125 packages in 457ms
+      Built rutas-del-sur @ file:///home/runner/work/Ruta-del-sur-/Ruta-del-sur-
+Prepared 125 packages in 1.66s
+Installed 125 packages in 472ms
  + aiohappyeyeballs==2.7.1
  + aiohttp==3.14.5
  + aiosignal==1.4.0
@@ -182,17 +182,17 @@ Installed 125 packages in 457ms
  + yarl==1.25.1
  + zipp==4.1.2
 
-added 2 packages in 1s
+added 2 packages in 2s
 Installing dependencies...
 Switching to root user to install dependencies...
 Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
 Get:6 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease [3964 B]
-Get:7 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [192 kB]
-Get:8 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [178 kB]
 Hit:2 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
 Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
 Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
 Get:5 http://azure.archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:7 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [178 kB]
+Get:8 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [192 kB]
 Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [932 kB]
 Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [207 kB]
 Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [404 kB]
@@ -205,7 +205,7 @@ Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3
 Get:18 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [75.0 kB]
 Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted amd64v3 Packages [618 kB]
 Get:20 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [128 kB]
-Fetched 5216 kB in 1s (10.2 MB/s)
+Fetched 5216 kB in 0s (10.8 MB/s)
 Reading package lists...
 Reading package lists...
 Building dependency tree...
@@ -284,7 +284,7 @@ Get:9 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-encodi
 Get:10 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-utils amd64 1:7.7+7build1 [97.3 kB]
 Get:11 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-cyrillic all 1:1.0.5+nmu1build1 [384 kB]
 Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-scalable all 1:1.0.3-1.3build1 [304 kB]
-Fetched 22.3 MB in 0s (45.7 MB/s)
+Fetched 22.3 MB in 0s (65.9 MB/s)
 Selecting previously unselected package fonts-ipafont-gothic.
 (Reading database ... 
 (Reading database ... 5%
@@ -407,8 +407,8 @@ Downloading Chromium Headless Shell 131.0.6778.33 (playwright build v1148) from 
 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 100.9 MiB
 Chromium Headless Shell 131.0.6778.33 (playwright build v1148) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1148
 === __run_3
-simulación: 157,970 órdenes · 154,503 entregas · 869,628 eventos GPS · 80 facturas · 1,777 reclamos (16s) — escenario ciego
-→ /home/runner/work/Ruta-del-sur-/Ruta-del-sur-/data/sim (56s)
+simulación: 157,970 órdenes · 154,503 entregas · 869,628 eventos GPS · 80 facturas · 1,777 reclamos (14s) — escenario ciego
+→ /home/runner/work/Ruta-del-sur-/Ruta-del-sur-/data/sim (51s)
 === __run_4
 ==> Storage del estado (rg-rutasdelsur-tfstate / strutasdelsutfa1f1e)
 [0m[1mInitializing the backend...[0m
@@ -416,11 +416,13 @@ simulación: 157,970 órdenes · 154,503 entregas · 869,628 eventos GPS · 80 f
 Successfully configured the backend "azurerm"! Terraform will automatically
 use this backend unless the backend configuration changes.[0m
 [0m[1mInitializing provider plugins...[0m
+- Reusing previous version of databricks/databricks from the dependency lock file
 - Reusing previous version of hashicorp/helm from the dependency lock file
 - Reusing previous version of hashicorp/time from the dependency lock file
 - Reusing previous version of hashicorp/azurerm from the dependency lock file
 - Reusing previous version of hashicorp/random from the dependency lock file
-- Reusing previous version of databricks/databricks from the dependency lock file
+- Installing hashicorp/helm v2.17.0...
+- Installed hashicorp/helm v2.17.0 (signed by HashiCorp)
 - Installing hashicorp/time v0.14.2...
 - Installed hashicorp/time v0.14.2 (signed by HashiCorp)
 - Installing hashicorp/azurerm v4.81.0...
@@ -429,8 +431,6 @@ use this backend unless the backend configuration changes.[0m
 - Installed hashicorp/random v3.9.1 (signed by HashiCorp)
 - Installing databricks/databricks v1.145.0...
 - Installed databricks/databricks v1.145.0 (self-signed, key ID [0m[1m92A95A66446BCE3F[0m[0m)
-- Installing hashicorp/helm v2.17.0...
-- Installed hashicorp/helm v2.17.0 (signed by HashiCorp)
 Partner and community providers are signed by their developers.
 If you'd like to know more about provider signing, you can read about it here:
 https://www.terraform.io/docs/cli/plugins/signing.html
@@ -506,95 +506,95 @@ sql_server = ""
 storage_account = "strutasdelsua1f1e"
 warehouse_id = "dda6778a8a3fe1fb"
 Login Succeeded
-sha256:f9a668f441f9d29dc1715c52c80e495ee8789d4459b188702b718e7b918e9f23
-acrrutasdelsua1f1e.azurecr.io/rutas-fuentes:19aa30d
-sha256:863dc778f324991d0fc5befaf148faebf729f9136e3138c941ac6b4ae8d4e465
-acrrutasdelsua1f1e.azurecr.io/rutas-airflow:19aa30d
-[0m[1mrandom_password.p["my-api-key"]: Refreshing state... [id=none][0m
-[0m[1mrandom_password.p["sql-admin"]: Refreshing state... [id=none][0m
+sha256:40ee0ba4dce352b1f24a307520b1fe4ec00e3aa6dc5f066e18d9bcc9c0472201
+acrrutasdelsua1f1e.azurecr.io/rutas-fuentes:1465a63
+sha256:672afcd33db63ecf58f453b81c89e3a1a491c22de94ca02cc98fc94f4fd9aa68
+acrrutasdelsua1f1e.azurecr.io/rutas-airflow:1465a63
+[0m[1mrandom_password.p["la-client-*** Refreshing state... [id=none][0m
 [0m[1mrandom_password.p["rs-api-key"]: Refreshing state... [id=none][0m
 [0m[1mrandom_password.p["airflow-admin"]: Refreshing state... [id=none][0m
-[0m[1mrandom_password.p["pg-admin"]: Refreshing state... [id=none][0m
-[0m[1mrandom_password.p["la-client-*** Refreshing state... [id=none][0m
+[0m[1mrandom_password.p["sql-admin"]: Refreshing state... [id=none][0m
 [0m[1mrandom_password.p["admin-*** Refreshing state... [id=none][0m
+[0m[1mrandom_password.p["my-api-key"]: Refreshing state... [id=none][0m
+[0m[1mrandom_password.p["pg-admin"]: Refreshing state... [id=none][0m
 [0m[1mdata.azurerm_client_config.current: Reading...[0m[0m
 [0m[1mazurerm_resource_group.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur][0m
 [0m[1mdata.azurerm_client_config.current: Read complete after 0s [id=Y2xpZW50Q29uZmlncy9jbGllbnRJZD00NmIwYmQzNS1hOTUwLTRjZGEtYjgwNC05NWNmZmI4NjUxOGU7b2JqZWN0SWQ9MjQ2NmEyYTAtMTdkZS00MWUyLWJhNTktZTUwMjljZDljYjk0O3N1YnNjcmlwdGlvbklkPWE4MWRmMTMzLWM1NzctNDUzYy1iMDM3LWM3NTAzYTE2MWYwNjt0ZW5hbnRJZD1jNjUxNDdhOC1mNTQwLTQxNTItYmFkYi02ZWU2NThlNmY4OTc=][0m
-[0m[1mazurerm_databricks_access_connector.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/accessConnectors/ac-rutasdelsu][0m
-[0m[1mazurerm_container_registry.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e][0m
-[0m[1mazurerm_log_analytics_workspace.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.OperationalInsights/workspaces/log-rutasdelsu][0m
-[0m[1mazurerm_user_assigned_identity.airflow: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-rutasdelsu-airflow][0m
-[0m[1mazurerm_user_assigned_identity.fuentes: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-rutasdelsu-fuentes][0m
-[0m[1mazurerm_databricks_workspace.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/workspaces/dbw-rutasdelsur][0m
-[0m[1mazurerm_key_vault.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.KeyVault/vaults/kv-rutasdelsu-a1f1e][0m
 [0m[1mazurerm_eventhub_namespace.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e][0m
+[0m[1mazurerm_user_assigned_identity.airflow: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-rutasdelsu-airflow][0m
+[0m[1mazurerm_container_registry.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e][0m
 [0m[1mazurerm_storage_account.lake: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e][0m
-[0m[1mazurerm_container_app_environment.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/managedEnvironments/cae-rutasdelsu][0m
-[0m[1mazurerm_role_assignment.fuentes_pull: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/4e36fbba-9855-9177-dfee-b1a6d31d98d7][0m
+[0m[1mazurerm_key_vault.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.KeyVault/vaults/kv-rutasdelsu-a1f1e][0m
+[0m[1mazurerm_databricks_workspace.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/workspaces/dbw-rutasdelsur][0m
+[0m[1mazurerm_log_analytics_workspace.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.OperationalInsights/workspaces/log-rutasdelsu][0m
+[0m[1mazurerm_user_assigned_identity.fuentes: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-rutasdelsu-fuentes][0m
+[0m[1mazurerm_databricks_access_connector.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Databricks/accessConnectors/ac-rutasdelsu][0m
 [0m[1mdatabricks_secret_scope.main: Refreshing state... [id=rutas-del-sur][0m
-[0m[1mdatabricks_group.g["data_engineers"]: Refreshing state... [id=2122630426365317][0m
+[0m[1mdatabricks_group.g["pii_readers"]: Refreshing state... [id=2126959048875429][0m
 [0m[1mdatabricks_group.g["compras_aprobadores"]: Refreshing state... [id=2123518083788236][0m
 [0m[1mdatabricks_sql_endpoint.main: Refreshing state... [id=dda6778a8a3fe1fb][0m
+[0m[1mdatabricks_service_principal.airflow: Refreshing state... [id=144140485151594][0m
+[0m[1mdatabricks_group.g["comercial_analistas"]: Refreshing state... [id=2121421246228163][0m
 [0m[1mdatabricks_group.g["directorio"]: Refreshing state... [id=2123254887584906][0m
+[0m[1mdatabricks_group.g["data_engineers"]: Refreshing state... [id=2122630426365317][0m
 [0m[1mdatabricks_group.g["finanzas_analistas"]: Refreshing state... [id=2125071789120456][0m
 [0m[1mdatabricks_group.g["operaciones_analistas"]: Refreshing state... [id=2127757492316095][0m
-[0m[1mdatabricks_group.g["pii_readers"]: Refreshing state... [id=2126959048875429][0m
-[0m[1mdatabricks_group.g["comercial_analistas"]: Refreshing state... [id=2121421246228163][0m
-[0m[1mazurerm_role_assignment.kv_deployer: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.KeyVault/vaults/kv-rutasdelsu-a1f1e/providers/Microsoft.Authorization/roleAssignments/ec75ff45-4889-c086-82f6-9d9dbe027650][0m
-[0m[1mazurerm_eventhub.gps: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e/eventhubs/gps][0m
-[0m[1mazurerm_container_app.fuentes[0]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-fuentes][0m
-[0m[1mazurerm_role_assignment.airflow_kv: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.KeyVault/vaults/kv-rutasdelsu-a1f1e/providers/Microsoft.Authorization/roleAssignments/90993b78-fd67-adee-62f5-62b19e746bcc][0m
+[0m[1mazurerm_role_assignment.fuentes_pull: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/4e36fbba-9855-9177-dfee-b1a6d31d98d7][0m
 [0m[1mazurerm_role_assignment.airflow_pull: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.ContainerRegistry/registries/acrrutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/00c56130-e88d-38cb-22f0-e61868e8b249][0m
-[0m[1mdatabricks_service_principal.airflow: Refreshing state... [id=144140485151594][0m
-[0m[1mazurerm_role_assignment.connector_storage: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/139e3ac2-8df9-ebb2-7034-dc353fa5bb30][0m
+[0m[1mazurerm_container_app_environment.main: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/managedEnvironments/cae-rutasdelsu][0m
+[0m[1mazurerm_role_assignment.kv_deployer: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.KeyVault/vaults/kv-rutasdelsu-a1f1e/providers/Microsoft.Authorization/roleAssignments/ec75ff45-4889-c086-82f6-9d9dbe027650][0m
+[0m[1mazurerm_role_assignment.airflow_kv: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.KeyVault/vaults/kv-rutasdelsu-a1f1e/providers/Microsoft.Authorization/roleAssignments/90993b78-fd67-adee-62f5-62b19e746bcc][0m
+[0m[1mazurerm_eventhub.gps: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e/eventhubs/gps][0m
+[0m[1mdatabricks_group_member.airflow_de: Refreshing state... [id=2122630426365317|144140485151594][0m
+[0m[1mdatabricks_permissions.warehouse: Refreshing state... [id=/sql/warehouses/dda6778a8a3fe1fb][0m
 [0m[1mazurerm_role_assignment.deployer_storage: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/f788bf96-fdbb-b4a8-b5f1-eebefb552c43][0m
 [0m[1mazurerm_storage_container.c["documentos"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/blobServices/default/containers/documentos][0m
+[0m[1mazurerm_role_assignment.connector_storage: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/providers/Microsoft.Authorization/roleAssignments/139e3ac2-8df9-ebb2-7034-dc353fa5bb30][0m
 [0m[1mazurerm_storage_container.c["lakehouse"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/blobServices/default/containers/lakehouse][0m
 [0m[1mazurerm_storage_container.c["sftp"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/blobServices/default/containers/sftp][0m
-[0m[1mdatabricks_permissions.warehouse: Refreshing state... [id=/sql/warehouses/dda6778a8a3fe1fb][0m
-[0m[1mdatabricks_group_member.airflow_de: Refreshing state... [id=2122630426365317|144140485151594][0m
 [0m[1mazurerm_eventhub_authorization_rule.gps_listen: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e/eventhubs/gps/authorizationRules/databricks-listen][0m
 [0m[1mazurerm_eventhub_authorization_rule.gps_send: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.EventHub/namespaces/ehns-rutasdelsu-a1f1e/eventhubs/gps/authorizationRules/app-choferes-send][0m
-[0m[1mazurerm_storage_account_local_user.sftp["correolitoral"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/localUsers/correolitoral][0m
+[0m[1mazurerm_container_app.fuentes[0]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-fuentes][0m
 [0m[1mazurerm_storage_account_local_user.sftp["expresopampa"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/localUsers/expresopampa][0m
+[0m[1mazurerm_storage_account_local_user.sftp["correolitoral"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/localUsers/correolitoral][0m
 [0m[1mazurerm_storage_account_local_user.sftp["transportesnorte"]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.Storage/storageAccounts/strutasdelsua1f1e/localUsers/transportesnorte][0m
 [0m[1mdatabricks_storage_credential.lake: Refreshing state... [id=rutas-del-sur-lake][0m
-[0m[1mtime_sleep.rbac: Refreshing state... [id=2026-12-01T13:31:43Z][0m
-[0m[1mdatabricks_external_location.lake: Refreshing state... [id=rutas-del-sur-lake][0m
 [0m[1mdatabricks_external_location.documentos: Refreshing state... [id=rutas-del-sur-documentos][0m
+[0m[1mdatabricks_external_location.lake: Refreshing state... [id=rutas-del-sur-lake][0m
+[0m[1mtime_sleep.rbac: Refreshing state... [id=2026-12-01T13:31:43Z][0m
+[0m[1mdatabricks_catalog.dominio["comercial"]: Refreshing state... [id=rds_comercial_dev][0m
 [0m[1mdatabricks_catalog.dominio["finanzas"]: Refreshing state... [id=rds_finanzas_dev][0m
 [0m[1mdatabricks_catalog.dominio["operaciones"]: Refreshing state... [id=rds_operaciones_dev][0m
-[0m[1mdatabricks_catalog.dominio["comercial"]: Refreshing state... [id=rds_comercial_dev][0m
-[0m[1mdatabricks_grants.catalogo["comercial"]: Refreshing state... [id=catalog/rds_comercial_dev][0m
 [0m[1mdatabricks_grants.catalogo["operaciones"]: Refreshing state... [id=catalog/rds_operaciones_dev][0m
-[0m[1mdatabricks_schema.s["operaciones.raw"]: Refreshing state... [id=rds_operaciones_dev.raw][0m
 [0m[1mdatabricks_grants.catalogo["finanzas"]: Refreshing state... [id=catalog/rds_finanzas_dev][0m
-[0m[1mdatabricks_schema.s["operaciones.bronze"]: Refreshing state... [id=rds_operaciones_dev.bronze][0m
-[0m[1mdatabricks_schema.s["finanzas.agentes"]: Refreshing state... [id=rds_finanzas_dev.agentes][0m
+[0m[1mdatabricks_grants.catalogo["comercial"]: Refreshing state... [id=catalog/rds_comercial_dev][0m
 [0m[1mazurerm_container_app.airflow[0]: Refreshing state... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-airflow][0m
-[0m[1mdatabricks_schema.s["finanzas.gold"]: Refreshing state... [id=rds_finanzas_dev.gold][0m
-[0m[1mdatabricks_schema.s["operaciones.gold"]: Refreshing state... [id=rds_operaciones_dev.gold][0m
-[0m[1mdatabricks_schema.s["operaciones.ops"]: Refreshing state... [id=rds_operaciones_dev.ops][0m
-[0m[1mdatabricks_schema.s["finanzas.raw"]: Refreshing state... [id=rds_finanzas_dev.raw][0m
 [0m[1mdatabricks_schema.s["comercial.silver"]: Refreshing state... [id=rds_comercial_dev.silver][0m
+[0m[1mdatabricks_schema.s["finanzas.agentes"]: Refreshing state... [id=rds_finanzas_dev.agentes][0m
+[0m[1mdatabricks_schema.s["operaciones.gold"]: Refreshing state... [id=rds_operaciones_dev.gold][0m
+[0m[1mdatabricks_schema.s["operaciones.bronze"]: Refreshing state... [id=rds_operaciones_dev.bronze][0m
+[0m[1mdatabricks_schema.s["finanzas.gold"]: Refreshing state... [id=rds_finanzas_dev.gold][0m
+[0m[1mdatabricks_schema.s["operaciones.ops"]: Refreshing state... [id=rds_operaciones_dev.ops][0m
+[0m[1mdatabricks_schema.s["operaciones.raw"]: Refreshing state... [id=rds_operaciones_dev.raw][0m
+[0m[1mdatabricks_schema.s["comercial.gold"]: Refreshing state... [id=rds_comercial_dev.gold][0m
+[0m[1mdatabricks_schema.s["finanzas.raw"]: Refreshing state... [id=rds_finanzas_dev.raw][0m
 [0m[1mdatabricks_schema.s["operaciones.silver"]: Refreshing state... [id=rds_operaciones_dev.silver][0m
 [0m[1mdatabricks_schema.s["finanzas.silver"]: Refreshing state... [id=rds_finanzas_dev.silver][0m
-[0m[1mdatabricks_schema.s["comercial.gold"]: Refreshing state... [id=rds_comercial_dev.gold][0m
 [0m[1mdatabricks_volume.documentos: Refreshing state... [id=rds_finanzas_dev.raw.documentos][0m
 [0m[1mdatabricks_volume.landing: Refreshing state... [id=rds_operaciones_dev.raw.landing][0m
+[0m[1mazurerm_key_vault_secret.main["eventhub-gps-send"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/eventhub-gps-send/594777546b7345028462256345eaa5ca][0m
 [0m[1mdatabricks_secret.s["eventhub-gps-listen"]: Refreshing state... [id=rutas-del-sur|||eventhub-gps-listen][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-cl"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-connections-sftp-cl/312d6c7eb63e4dcb973686ca408945bd][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-la-client-id"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-la-client-id/b802eef92c524c61a28abe14ef7b8bff][0m
+[0m[1mazurerm_key_vault_secret.main["eventhub-gps-listen"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/eventhub-gps-listen/288e5703bfa5425d95edf4ab7eec07cf][0m
 [0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-tn"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-connections-sftp-tn/f8f99c4ff9b04f6fb1b7fe01eda91307][0m
+[0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-ep"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-connections-sftp-ep/42a8c1f8d9a3403ead7fd4a2b1084ed0][0m
+[0m[1mazurerm_key_vault_secret.main["airflow-variables-la-client-id"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-la-client-id/b802eef92c524c61a28abe14ef7b8bff][0m
+[0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-cl"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-connections-sftp-cl/312d6c7eb63e4dcb973686ca408945bd][0m
+[0m[1mazurerm_key_vault_secret.main["airflow-variables-databricks-host"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-databricks-host/0c37635fb8e146819658cc159bd4981e][0m
+[0m[1mazurerm_key_vault_secret.main["airflow-variables-la-*** Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-la-secret/5a50515432c14e2e97524e78eb4dfb35][0m
+[0m[1mazurerm_key_vault_secret.main["airflow-variables-my-api-key"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-my-api-key/a0ba0d4e9ff14546b709e131518de744][0m
+[0m[1mazurerm_key_vault_secret.main["admin-*** Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/admin-token/4f4dee3408774e91a56c501de535e343][0m
 [0m[1mazurerm_key_vault_secret.main["airflow-variables-rs-api-key"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-rs-api-key/ef0f880659f54236a8a279836b3fb31e][0m
 [0m[1mazurerm_key_vault_secret.main["airflow-variables-fuentes-url"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-fuentes-url/c87c0f370f534d7684bacff5b74ecc7d][0m
-[0m[1mazurerm_key_vault_secret.main["admin-*** Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/admin-token/4f4dee3408774e91a56c501de535e343][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-la-*** Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-la-secret/5a50515432c14e2e97524e78eb4dfb35][0m
-[0m[1mazurerm_key_vault_secret.main["eventhub-gps-send"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/eventhub-gps-send/594777546b7345028462256345eaa5ca][0m
-[0m[1mazurerm_key_vault_secret.main["eventhub-gps-listen"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/eventhub-gps-listen/288e5703bfa5425d95edf4ab7eec07cf][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-connections-sftp-ep"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-connections-sftp-ep/42a8c1f8d9a3403ead7fd4a2b1084ed0][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-my-api-key"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-my-api-key/a0ba0d4e9ff14546b709e131518de744][0m
-[0m[1mazurerm_key_vault_secret.main["airflow-variables-databricks-host"]: Refreshing state... [id=https://kv-rutasdelsu-a1f1e.vault.azure.net/secrets/airflow-variables-databricks-host/0c37635fb8e146819658cc159bd4981e][0m
 
 Terraform used the selected providers to generate the following execution
 plan. Resource actions are indicated with the following symbols:
@@ -617,7 +617,7 @@ Terraform will perform the following actions:
             [90m# (6 unchanged attributes hidden)[0m[0m
 
           [33m~[0m[0m container {
-              [33m~[0m[0m image             = "acrrutasdelsua1f1e.azurecr.io/rutas-airflow:d0ef949" [33m->[0m[0m "acrrutasdelsua1f1e.azurecr.io/rutas-airflow:19aa30d"
+              [33m~[0m[0m image             = "acrrutasdelsua1f1e.azurecr.io/rutas-airflow:19aa30d" [33m->[0m[0m "acrrutasdelsua1f1e.azurecr.io/rutas-airflow:1465a63"
                 name              = "airflow"
                 [90m# (5 unchanged attributes hidden)[0m[0m
 
@@ -643,7 +643,7 @@ Terraform will perform the following actions:
             [90m# (6 unchanged attributes hidden)[0m[0m
 
           [33m~[0m[0m container {
-              [33m~[0m[0m image             = "acrrutasdelsua1f1e.azurecr.io/rutas-fuentes:d0ef949" [33m->[0m[0m "acrrutasdelsua1f1e.azurecr.io/rutas-fuentes:19aa30d"
+              [33m~[0m[0m image             = "acrrutasdelsua1f1e.azurecr.io/rutas-fuentes:19aa30d" [33m->[0m[0m "acrrutasdelsua1f1e.azurecr.io/rutas-fuentes:1465a63"
                 name              = "fuentes"
                 [90m# (5 unchanged attributes hidden)[0m[0m
 
@@ -675,13 +675,13 @@ Terraform will perform the following actions:
 [1mPlan:[0m 0 to add, 3 to change, 0 to destroy.
 [0m[0m[1mazurerm_container_app_environment.main: Modifying... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/managedEnvironments/cae-rutasdelsu][0m[0m
 [0m[1mazurerm_container_app_environment.main: Still modifying... [id=/subscriptions/a81df133-c577-453c-b037-...App/managedEnvironments/cae-rutasdelsu, 10s elapsed][0m[0m
-[0m[1mazurerm_container_app_environment.main: Modifications complete after 14s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/managedEnvironments/cae-rutasdelsu][0m
-[0m[1mazurerm_container_app.fuentes[0]: Modifying... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-fuentes][0m[0m
+[0m[1mazurerm_container_app_environment.main: Modifications complete after 15s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/managedEnvironments/cae-rutasdelsu][0m
 [0m[1mazurerm_container_app.airflow[0]: Modifying... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-airflow][0m[0m
-[0m[1mazurerm_container_app.fuentes[0]: Still modifying... [id=/subscriptions/a81df133-c577-453c-b037-...pp/containerApps/ca-rutasdelsu-fuentes, 10s elapsed][0m[0m
+[0m[1mazurerm_container_app.fuentes[0]: Modifying... [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-fuentes][0m[0m
 [0m[1mazurerm_container_app.airflow[0]: Still modifying... [id=/subscriptions/a81df133-c577-453c-b037-...pp/containerApps/ca-rutasdelsu-airflow, 10s elapsed][0m[0m
-[0m[1mazurerm_container_app.fuentes[0]: Modifications complete after 17s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-fuentes][0m
-[0m[1mazurerm_container_app.airflow[0]: Modifications complete after 17s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-airflow][0m
+[0m[1mazurerm_container_app.fuentes[0]: Still modifying... [id=/subscriptions/a81df133-c577-453c-b037-...pp/containerApps/ca-rutasdelsu-fuentes, 10s elapsed][0m[0m
+[0m[1mazurerm_container_app.airflow[0]: Modifications complete after 19s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-airflow][0m
+[0m[1mazurerm_container_app.fuentes[0]: Modifications complete after 19s [id=/subscriptions/a81df133-c577-453c-b037-c7503a161f06/resourceGroups/rg-rutasdelsur/providers/Microsoft.App/containerApps/ca-rutasdelsu-fuentes][0m
 [0m[1m[32m
 Apply complete! Resources: 0 added, 3 changed, 0 destroyed.
 [0m[0m[1m[32m
@@ -758,33 +758,1287 @@ See https://docs.databricks.com/dev-tools/bundles/permissions.html to learn more
   in databricks.yml:33:7
 
 Uploading bundle files to /Workspace/Users/46b0bd35-a950-4cda-b804-95cffb86518e/.bundle/rutas_del_sur/dev/files...
-Created dashboards.directorio
-Created jobs.rutas_dbt
-Created jobs.rutas_calidad
-Created jobs.rutas_ia_documentos
-Created dashboards.directorio.permissions
-Created jobs.rutas_dbt.permissions
-Created jobs.rutas_calidad.permissions
-Created jobs.rutas_ia_documentos.permissions
-Error: cannot create resources.pipelines.rutas_lakeflow: INVALID_PARAMETER_VALUE: Invalid email address specified to receive notifications: 46b0bd35-a950-4cda-b804-95cffb86518e (400 INVALID_PARAMETER_VALUE)
-
-Endpoint: POST https://adb-7405614218456154.14.azuredatabricks.net/api/2.0/pipelines
-HTTP Status: 400 Bad Request
-API error_code: INVALID_PARAMETER_VALUE
-API message: INVALID_PARAMETER_VALUE: Invalid email address specified to receive notifications: 46b0bd35-a950-4cda-b804-95cffb86518e
-
-Error: cannot create resources.jobs.rutas_lakeflow_refresh: dependency failed: resources.pipelines.rutas_lakeflow
-
-Error: cannot create resources.jobs.rutas_lakeflow_refresh.permissions: dependency failed: resources.pipelines.rutas_lakeflow
-
-Error: cannot create resources.pipelines.rutas_lakeflow.permissions: dependency failed: resources.pipelines.rutas_lakeflow
-
-Error: cannot create resources.jobs.rutas_bootstrap: dependency failed: resources.pipelines.rutas_lakeflow
-
-Error: cannot create resources.jobs.rutas_bootstrap.permissions: dependency failed: resources.pipelines.rutas_lakeflow
-
+Created pipelines.rutas_lakeflow
+Created jobs.rutas_lakeflow_refresh
+Created pipelines.rutas_lakeflow.permissions
+Created jobs.rutas_bootstrap
+Created jobs.rutas_lakeflow_refresh.permissions
+Created jobs.rutas_bootstrap.permissions
 Files: 245 uploaded, 0 deleted
+Resources: 6 created, 0 changed, 0 deleted, 8 unchanged
+=== __run_8
+WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
+WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
+448 archivos → /Volumes/rds_operaciones_dev/raw/landing
+=== __run_9
+ERROR: (SecretNotFound) A *** (name/id) airflow-admin-pass was not found in this key vault. If you recently deleted this *** may be able to recover it using the correct recovery command. For help resolving this issue, please see https://go.microsoft.com/fwlink/?linkid=2125182
+Code: SecretNotFound
+Message: A *** (name/id) airflow-admin-pass was not found in this key vault. If you recently deleted this *** may be able to recover it using the correct recovery command. For help resolving this issue, please see https://go.microsoft.com/fwlink/?linkid=2125182
+Traceback (most recent call last):
+  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/scripts/plataforma/airflow_api.py", line 134, in <module>
+    backfill(Airflow(os.environ["AIRFLOW_URL"], clave()), desde, a.hasta, a.esperar, a.portales.split(","))
+                                                ^^^^^^^
+  File "/home/runner/work/Ruta-del-sur-/Ruta-del-sur-/scripts/plataforma/airflow_api.py", line 86, in clave
+    v = subprocess.check_output(["az", "keyvault", "secret", "show", "--vault-name", os.environ["KEY_VAULT"], "-n", "airflow-admin-pass",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['az', 'keyvault', 'secret', 'show', '--vault-name', 'kv-rutasdelsu-a1f1e', '-n', 'airflow-admin-pass', '--query', 'value', '-o', 'tsv']' returned non-zero exit status 3.
+::warning::Airflow con fallas (sigue el bootstrap)
+=== __run_10
+Recommendation: permissions section should explicitly include the current deployment identity '46b0bd35-a950-4cda-b804-95cffb86518e' or one of its groups
+If it is not included, CAN_MANAGE permissions are only applied if the present identity is used to deploy.
+
+Consider using a adding a top-level permissions section such as the following:
+
+  permissions:
+    - service_principal_name: 46b0bd35-a950-4cda-b804-95cffb86518e
+      level: CAN_MANAGE
+
+See https://docs.databricks.com/dev-tools/bundles/permissions.html to learn more about permission configuration.
+  in databricks.yml:33:7
+
+Run URL: https://adb-7405614218456154.14.azuredatabricks.net/jobs/586145351541152/runs/1075040658487985?o=7405614218456154
+
+2026-12-01 13:55:11 "rutas_bootstrap" RUNNING
+2026-12-01 14:33:19 "rutas_bootstrap" INTERNAL_ERROR FAILED Task pronostico failed with message: Workload failed, see run output for details. This caused all downstream tasks to get skipped.
+Task pronostico FAILED:
+[UNSUPPORTED_FEATURE.AI_FUNCTION_PREVIEW] The feature is not supported: AI function ai_forecast is in preview and currently disabled in this environment. SQLSTATE: 0A000
+[0;31m---------------------------------------------------------------------------[0m
+[0;31mAnalysisException[0m                         Traceback (most recent call last)
+File [0;32m~/.ipykernel/7745/command--1-4217947879:8[0m
+[1;32m      5[0m [38;5;28;01mdel[39;00m sys
+[1;32m      7[0m [38;5;28;01mwith[39;00m [38;5;28mopen[39m(filename, [38;5;124m"[39m[38;5;124mrb[39m[38;5;124m"[39m) [38;5;28;01mas[39;00m f:
+[0;32m----> 8[0m   exec([38;5;28mcompile[39m(f[38;5;241m.[39mread(), filename, [38;5;124m'[39m[38;5;124mexec[39m[38;5;124m'[39m))
+
+File [0;32m/Workspace/Users/46b0bd35-a950-4cda-b804-95cffb86518e/.bundle/rutas_del_sur/dev/files/src/jobs/run_sql.py:60[0m
+[1;32m     56[0m     [38;5;28mprint[39m([38;5;124mf[39m[38;5;124m"[39m[38;5;124mlisto ([39m[38;5;132;01m{[39;00merrores[38;5;132;01m}[39;00m[38;5;124m sentencias opcionales no aplicadas)[39m[38;5;124m"[39m)
+[1;32m     59[0m [38;5;28;01mif[39;00m [38;5;18m__name__[39m [38;5;241m==[39m [38;5;124m"[39m[38;5;124m__main__[39m[38;5;124m"[39m:
+[0;32m---> 60[0m     main()
+
+File [0;32m/Workspace/Users/46b0bd35-a950-4cda-b804-95cffb86518e/.bundle/rutas_del_sur/dev/files/src/jobs/run_sql.py:50[0m, in [0;36mmain[0;34m()[0m
+[1;32m     48[0m [38;5;28mprint[39m([38;5;124mf[39m[38;5;124m"[39m[38;5;124m-- [[39m[38;5;132;01m{[39;00mi[38;5;132;01m}[39;00m[38;5;124m] [39m[38;5;132;01m{[39;00ms[38;5;241m.[39msplitlines()[[38;5;241m0[39m][:[38;5;241m110[39m][38;5;132;01m}[39;00m[38;5;124m"[39m)
+[1;32m     49[0m [38;5;28;01mtry[39;00m:
+[0;32m---> 50[0m     spark[38;5;241m.[39msql(s)
+[1;32m     51[0m [38;5;28;01mexcept[39;00m [38;5;167;01mException[39;00m [38;5;28;01mas[39;00m e:  [38;5;66;03m# noqa: BLE001[39;00m
+[1;32m     52[0m     [38;5;28;01mif[39;00m [38;5;129;01mnot[39;00m opcional:
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/session.py:821[0m, in [0;36mSparkSession.sql[0;34m(self, sqlQuery, args, **kwargs)[0m
+[1;32m    818[0m         _views[38;5;241m.[39mappend(SubqueryAlias(df[38;5;241m.[39m_plan, name))
+[1;32m    820[0m cmd [38;5;241m=[39m SQL(sqlQuery, _args, _named_args, _views)
+[0;32m--> 821[0m data, properties, ei [38;5;241m=[39m [38;5;28mself[39m[38;5;241m.[39mclient[38;5;241m.[39mexecute_command(cmd[38;5;241m.[39mcommand([38;5;28mself[39m[38;5;241m.[39m_client))
+[1;32m    822[0m [38;5;28;01mif[39;00m [38;5;124m"[39m[38;5;124msql_command_result[39m[38;5;124m"[39m [38;5;129;01min[39;00m properties:
+[1;32m    823[0m     df [38;5;241m=[39m DataFrame(CachedRelation(properties[[38;5;124m"[39m[38;5;124msql_command_result[39m[38;5;124m"[39m]), [38;5;28mself[39m)
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:1494[0m, in [0;36mSparkConnectClient.execute_command[0;34m(self, command, observations, extra_request_metadata)[0m
+[1;32m   1492[0m     req[38;5;241m.[39muser_context[38;5;241m.[39muser_id [38;5;241m=[39m [38;5;28mself[39m[38;5;241m.[39m_user_id
+[1;32m   1493[0m req[38;5;241m.[39mplan[38;5;241m.[39mcommand[38;5;241m.[39mCopyFrom(command)
+[0;32m-> 1494[0m data, _, metrics, observed_metrics, properties [38;5;241m=[39m [38;5;28mself[39m[38;5;241m.[39m_execute_and_fetch(
+[1;32m   1495[0m     req, observations [38;5;129;01mor[39;00m {}, extra_request_metadata
+[1;32m   1496[0m )
+[1;32m   1497[0m [38;5;66;03m# Create a query execution object.[39;00m
+[1;32m   1498[0m ei [38;5;241m=[39m ExecutionInfo(metrics, observed_metrics)
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:1965[0m, in [0;36mSparkConnectClient._execute_and_fetch[0;34m(self, req, observations, extra_request_metadata, self_destruct)[0m
+[1;32m   1962[0m properties: Dict[[38;5;28mstr[39m, Any] [38;5;241m=[39m {}
+[1;32m   1964[0m [38;5;28;01mwith[39;00m Progress(handlers[38;5;241m=[39m[38;5;28mself[39m[38;5;241m.[39m_progress_handlers, operation_id[38;5;241m=[39mreq[38;5;241m.[39moperation_id) [38;5;28;01mas[39;00m progress:
+[0;32m-> 1965[0m     [38;5;28;01mfor[39;00m response [38;5;129;01min[39;00m [38;5;28mself[39m[38;5;241m.[39m_execute_and_fetch_as_iterator(
+[1;32m   1966[0m         req, observations, extra_request_metadata [38;5;129;01mor[39;00m [], progress[38;5;241m=[39mprogress
+[1;32m   1967[0m     ):
+[1;32m   1968[0m         [38;5;28;01mif[39;00m [38;5;28misinstance[39m(response, StructType):
+[1;32m   1969[0m             schema [38;5;241m=[39m response
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:1941[0m, in [0;36mSparkConnectClient._execute_and_fetch_as_iterator[0;34m(self, req, observations, extra_request_metadata, progress)[0m
+[1;32m   1939[0m     [38;5;28;01mraise[39;00m kb
+[1;32m   1940[0m [38;5;28;01mexcept[39;00m [38;5;167;01mException[39;00m [38;5;28;01mas[39;00m error:
+[0;32m-> 1941[0m     [38;5;28mself[39m[38;5;241m.[39m_handle_error(error)
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:2261[0m, in [0;36mSparkConnectClient._handle_error[0;34m(self, error)[0m
+[1;32m   2259[0m [38;5;28mself[39m[38;5;241m.[39mthread_local[38;5;241m.[39minside_error_handling [38;5;241m=[39m [38;5;28;01mTrue[39;00m
+[1;32m   2260[0m [38;5;28;01mif[39;00m [38;5;28misinstance[39m(error, grpc[38;5;241m.[39mRpcError):
+[0;32m-> 2261[0m     [38;5;28mself[39m[38;5;241m.[39m_handle_rpc_error(error)
+[1;32m   2262[0m [38;5;28;01melif[39;00m [38;5;28misinstance[39m(error, [38;5;167;01mValueError[39;00m):
+[1;32m   2263[0m     [38;5;28;01mif[39;00m [38;5;124m"[39m[38;5;124mCannot invoke RPC[39m[38;5;124m"[39m [38;5;129;01min[39;00m [38;5;28mstr[39m(error) [38;5;129;01mand[39;00m [38;5;124m"[39m[38;5;124mclosed[39m[38;5;124m"[39m [38;5;129;01min[39;00m [38;5;28mstr[39m(error):
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:2344[0m, in [0;36mSparkConnectClient._handle_rpc_error[0;34m(self, rpc_error)[0m
+[1;32m   2340[0m             logger[38;5;241m.[39mdebug([38;5;124mf[39m[38;5;124m"[39m[38;5;124mReceived ErrorInfo: [39m[38;5;132;01m{[39;00minfo[38;5;132;01m}[39;00m[38;5;124m"[39m)
+[1;32m   2342[0m             [38;5;28mself[39m[38;5;241m.[39m_handle_rpc_error_with_error_info(info, status[38;5;241m.[39mmessage, status_code)  [38;5;66;03m# EDGE[39;00m
+[0;32m-> 2344[0m             [38;5;28;01mraise[39;00m convert_exception(
+[1;32m   2345[0m                 info,
+[1;32m   2346[0m                 status[38;5;241m.[39mmessage,
+[1;32m   2347[0m                 [38;5;28mself[39m[38;5;241m.[39m_fetch_enriched_error(info),
+[1;32m   2348[0m                 [38;5;28mself[39m[38;5;241m.[39m_display_server_stack_trace(),
+[1;32m   2349[0m             ) [38;5;28;01mfrom[39;00m [38;5;28;01mNone[39;00m
+[1;32m   2351[0m     [38;5;28;01mraise[39;00m SparkConnectGrpcException(
+[1;32m   2352[0m         message[38;5;241m=[39mstatus[38;5;241m.[39mmessage,
+[1;32m   2353[0m         sql_state[38;5;241m=[39mErrorCode[38;5;241m.[39mCLIENT_UNEXPECTED_MISSING_SQL_STATE,  [38;5;66;03m# EDGE[39;00m
+[1;32m   2354[0m     ) [38;5;28;01mfrom[39;00m [38;5;28;01mNone[39;00m
+[1;32m   2355[0m [38;5;28;01melse[39;00m:
+
+[0;31mAnalysisException[0m: [UNSUPPORTED_FEATURE.AI_FUNCTION_PREVIEW] The feature is not supported: AI function ai_forecast is in preview and currently disabled in this environment. SQLSTATE: 0A000; line 6 pos 16
+
+JVM stacktrace:
+org.apache.spark.sql.AnalysisException
+	at org.apache.spark.sql.errors.QueryCompilationErrors$.aiFunctionPreviewUnavailable(QueryCompilationErrors.scala:7202)
+	at org.apache.spark.sql.execution.python.UserDefinedPythonFunction$.normalizeAiForecastArgs(UserDefinedPythonFunction.scala:591)
+	at org.apache.spark.sql.execution.python.UserDefinedPythonTableFunction.builder(UserDefinedPythonFunction.scala:291)
+	at com.databricks.sql.api.python.BuiltinPythonFunctions$.$anonfun$pythonTableFunction$1(BuiltinPythonFunctions.scala:98)
+	at org.apache.spark.sql.catalyst.analysis.SimpleFunctionRegistryBase.lookupFunction(FunctionRegistry.scala:324)
+	at org.apache.spark.sql.catalyst.analysis.SimpleFunctionRegistryBase.lookupFunction$(FunctionRegistry.scala:316)
+	at org.apache.spark.sql.catalyst.analysis.SimpleTableFunctionRegistry.lookupFunction(FunctionRegistry.scala:1816)
+	at org.apache.spark.sql.catalyst.catalog.SessionCatalogImpl.resolveTableFunctionByIdentifier(SessionCatalog.scala:4327)
+	at org.apache.spark.sql.catalyst.catalog.DelegatingSessionCatalog.resolveTableFunctionByIdentifier(DelegatingSessionCatalog.scala:725)
+	at org.apache.spark.sql.catalyst.catalog.DelegatingSessionCatalog.resolveTableFunctionByIdentifier$(DelegatingSessionCatalog.scala:722)
+	at com.databricks.sql.managedcatalog.ManagedCatalogSessionCatalog.resolveTableFunctionByIdentifier(ManagedCatalogSessionCatalog.scala:136)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.resolveTableFunctionCandidate(FunctionResolution.scala:465)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.$anonfun$resolveTableFunctionAlongPath$1(FunctionResolution.scala:884)
+	at scala.collection.Iterator$$anon$9.next(Iterator.scala:594)
+	at scala.collection.IterableOnceOps.collectFirst(IterableOnce.scala:1279)
+	at scala.collection.IterableOnceOps.collectFirst$(IterableOnce.scala:1271)
+	at scala.collection.AbstractIterator.collectFirst(Iterator.scala:1313)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.resolveTableFunctionAlongPath(FunctionResolution.scala:892)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.resolveTableFunction(FunctionResolution.scala:550)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.resolveTableValuedFunction(FunctionResolution.scala:814)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$$anonfun$apply$23.$anonfun$applyOrElse$136(Analyzer.scala:3785)
+	at org.apache.spark.sql.catalyst.analysis.package$.withPosition(package.scala:110)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$$anonfun$apply$23.applyOrElse(Analyzer.scala:3782)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$$anonfun$apply$23.applyOrElse(Analyzer.scala:3750)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$3(AnalysisHelper.scala:148)
+	at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:151)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:148)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren(TreeNode.scala:1695)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren$(TreeNode.scala:1694)
+	at org.apache.spark.sql.catalyst.plans.logical.Project.mapChildren(basicLogicalOperators.scala:97)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren(TreeNode.scala:1695)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren$(TreeNode.scala:1694)
+	at org.apache.spark.sql.catalyst.plans.logical.SubqueryAlias.mapChildren(basicLogicalOperators.scala:3207)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren(TreeNode.scala:1695)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren$(TreeNode.scala:1694)
+	at org.apache.spark.sql.catalyst.plans.logical.CTERelationDef.mapChildren(cteOperators.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.mapChildren(TreeNode.scala:980)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.mapChildren(TreeNode.scala:980)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$.apply(Analyzer.scala:3750)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$.apply(Analyzer.scala:3745)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$18(RuleExecutor.scala:571)
+	at org.apache.spark.sql.catalyst.rules.RecoverableRuleExecutionHelper.processRule(RuleExecutor.scala:757)
+	at org.apache.spark.sql.catalyst.rules.RecoverableRuleExecutionHelper.processRule$(RuleExecutor.scala:724)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.processRule(RuleExecutor.scala:155)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$17(RuleExecutor.scala:571)
+	at com.databricks.spark.util.MemoryTracker$.withThreadAllocatedBytes(MemoryTracker.scala:74)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.measureRule(QueryPlanningTracker.scala:616)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$16(RuleExecutor.scala:569)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$15(RuleExecutor.scala:568)
+	at scala.collection.LinearSeqOps.foldLeft(LinearSeq.scala:183)
+	at scala.collection.LinearSeqOps.foldLeft$(LinearSeq.scala:179)
+	at scala.collection.immutable.List.foldLeft(List.scala:79)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$14(RuleExecutor.scala:560)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.executeBatch$1(RuleExecutor.scala:524)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$24(RuleExecutor.scala:696)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$24$adapted(RuleExecutor.scala:696)
+	at scala.collection.immutable.List.foreach(List.scala:323)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1(RuleExecutor.scala:696)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.execute(RuleExecutor.scala:390)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.super$execute(Analyzer.scala:1079)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeSameContext$2(Analyzer.scala:1079)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.runWithSessionConf(Analyzer.scala:1050)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeSameContext$1(Analyzer.scala:1079)
+	at com.databricks.sql.unity.SAMSnapshotHelper$.visitPlansDuringAnalysis(SAMSnapshotHelper.scala:72)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.executeSameContext(Analyzer.scala:1078)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$execute$1(Analyzer.scala:1035)
+	at org.apache.spark.sql.catalyst.analysis.AnalysisContext$.withNewAnalysisContext(Analyzer.scala:729)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:1035)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:880)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$executeAndTrack$1(RuleExecutor.scala:378)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.withTracker(QueryPlanningTracker.scala:329)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.executeAndTrack(RuleExecutor.scala:378)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.resolveInFixedPoint(HybridAnalyzer.scala:594)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.$anonfun$apply$1(HybridAnalyzer.scala:132)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.withTrackedAnalyzerBridgeState(HybridAnalyzer.scala:219)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.apply(HybridAnalyzer.scala:122)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$5(Analyzer.scala:977)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.runWithSessionConf(Analyzer.scala:1050)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$4(Analyzer.scala:977)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.markInAnalyzer(AnalysisHelper.scala:448)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$3(Analyzer.scala:975)
+	at org.apache.spark.sql.catalyst.analysis.AnalysisContext$.withMapsWriteIntentComparisonScope(Analyzer.scala:743)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$2(Analyzer.scala:974)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.withExecuteAndCheckAnalysisContext(Analyzer.scala:992)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$1(Analyzer.scala:973)
+	at com.databricks.sql.unity.SAMSnapshotHelper$.visitPlansDuringAnalysis(SAMSnapshotHelper.scala:72)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.executeAndCheck(Analyzer.scala:968)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$8(QueryExecution.scala:1230)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.measureRule(QueryPlanningTracker.scala:621)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.recordLatency(QueryPlanningTracker.scala:630)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$7(QueryExecution.scala:1225)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker.measurePhase(QueryPlanningTracker.scala:1475)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$11(QueryExecution.scala:2204)
+	at org.apache.spark.sql.execution.SQLExecution$.withPreExecutionPhaseTransition(SQLExecution.scala:2317)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withExecutionPhase$1(SQLExecution.scala:548)
+	at com.databricks.util.TracingSpanUtils$.withTracing(TracingSpanUtils.scala:251)
+	at com.databricks.spark.util.DatabricksTracingHelper.withSpan(DatabricksSparkTracingHelper.scala:290)
+	at com.databricks.spark.util.DBRTracing$.withSpan(DBRTracing.scala:87)
+	at org.apache.spark.sql.execution.SQLExecution$.withExecutionPhase(SQLExecution.scala:527)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$7(QueryExecution.scala:2204)
+	at org.apache.spark.sql.execution.QueryExecution$.withInternalError(QueryExecution.scala:3190)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$5(QueryExecution.scala:2177)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$4(QueryExecution.scala:2174)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$3(QueryExecution.scala:2174)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$2(QueryExecution.scala:2173)
+	at com.databricks.sql.history.ultron.PredictionBackendBatching$.$anonfun$withBatchedUpdates$1(ObservationBuffer.scala:502)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at com.databricks.sql.history.ultron.PredictionBackendBatching$.withBatchedUpdates(ObservationBuffer.scala:502)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$withQueryExecutionId$3(QueryExecution.scala:2153)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.execution.QueryExecution.localBlock$1(QueryExecution.scala:2152)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$withQueryExecutionId$5(QueryExecution.scala:2164)
+	at com.databricks.unity.UCSManager$.withTemporaryScope(UCSManager.scala:168)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$withQueryExecutionId$4(QueryExecution.scala:2163)
+	at org.apache.spark.sql.execution.QueryExecution$.$anonfun$runWithWrappers$2(QueryExecution.scala:3469)
+	at org.apache.spark.sql.execution.QueryExecution$.org$apache$spark$sql$execution$QueryExecution$$runWithWrappers(QueryExecution.scala:3468)
+	at org.apache.spark.sql.execution.QueryExecution.withQueryExecutionId(QueryExecution.scala:2164)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$1(QueryExecution.scala:2172)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:880)
+	at org.apache.spark.sql.execution.QueryExecution.executePhase(QueryExecution.scala:2171)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$6(QueryExecution.scala:1219)
+	at com.databricks.sql.util.MemoryTrackerHelper.withMemoryTracking(MemoryTrackerHelper.scala:111)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$3(QueryExecution.scala:1218)
+	at org.apache.spark.sql.execution.SQLExecution$.withEventV2LifecycleProperties(SQLExecution.scala:1136)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$2(QueryExecution.scala:1180)
+	at org.apache.spark.sql.execution.QueryExecution.withOriginalEventV2Lifecycle(QueryExecution.scala:349)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$1(QueryExecution.scala:1178)
+	at scala.util.Try$.apply(Try.scala:217)
+	at org.apache.spark.util.Utils$.doTryWithCallerStacktrace(Utils.scala:1808)
+	at org.apache.spark.util.Utils$.getTryWithCallerStacktrace(Utils.scala:1858)
+	at org.apache.spark.util.LazyTry.get(LazyTry.scala:78)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$analyzed$1(QueryExecution.scala:1397)
+	at org.apache.spark.sql.execution.QueryExecution.withAbortTransactionOnFailure(QueryExecution.scala:2627)
+	at org.apache.spark.sql.execution.QueryExecution.analyzed(QueryExecution.scala:1397)
+	at org.apache.spark.sql.execution.QueryExecution.assertAnalyzed(QueryExecution.scala:1072)
+	at org.apache.spark.sql.classic.Dataset$.$anonfun$ofRows$3(Dataset.scala:173)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:880)
+	at org.apache.spark.sql.classic.SparkSession.$anonfun$withActiveAndFrameProfiler$1(SparkSession.scala:1366)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.classic.SparkSession.withActiveAndFrameProfiler(SparkSession.scala:1366)
+	at org.apache.spark.sql.classic.Dataset$.ofRows(Dataset.scala:165)
+	at org.apache.spark.sql.classic.SparkSession.$anonfun$sql$6(SparkSession.scala:1037)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:880)
+	at org.apache.spark.sql.classic.SparkSession.sql(SparkSession.scala:1002)
+	at org.apache.spark.sql.connect.planner.SparkConnectPlanner.executeSQL(SparkConnectPlanner.scala:4860)
+	at org.apache.spark.sql.connect.planner.SparkConnectPlanner.$anonfun$handleSqlCommand$4(SparkConnectPlanner.scala:4600)
+	at org.apache.spark.sql.connect.execution.SparkConnectPlanningRetry$.compile(SparkConnectPlanningRetry.scala:92)
+	at org.apache.spark.sql.connect.execution.SparkConnectPlanningRetry$.compileDataFrame(SparkConnectPlanningRetry.scala:143)
+	at org.apache.spark.sql.connect.planner.SparkConnectPlanner.handleSqlCommand(SparkConnectPlanner.scala:4600)
+	at org.apache.spark.sql.connect.planner.SparkConnectPlanner.process(SparkConnectPlanner.scala:4140)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$handleCommand$1(ExecuteThreadRunner.scala:574)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.sql.execution.SQLExecution$.withPreExecutionPhaseWatch(SQLExecution.scala:2326)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.withPreExecutionPhaseWatch(ExecuteThreadRunner.scala:553)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.handleCommand(ExecuteThreadRunner.scala:574)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$executeInternal$15(ExecuteThreadRunner.scala:442)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.connect.execution.SparkConnectUdfRejectionScope$.withExecutionSideEffectScope(SparkConnectUdfRejectionScope.scala:31)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$executeInternal$1(ExecuteThreadRunner.scala:441)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$executeInternal$1$adapted(ExecuteThreadRunner.scala:348)
+	at org.apache.spark.sql.connect.service.SessionHolder.$anonfun$withSession$2(SessionHolder.scala:1001)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:880)
+	at org.apache.spark.sql.connect.service.SessionHolder.$anonfun$withSession$1(SessionHolder.scala:1001)
+	at org.apache.spark.JobArtifactSet$.withActiveJobArtifactState(JobArtifactSet.scala:97)
+	at org.apache.spark.sql.artifact.ArtifactManager.$anonfun$withResources$1(ArtifactManager.scala:169)
+	at org.apache.spark.sql.artifact.ArtifactManager.withClassLoaderIfNeeded(ArtifactManager.scala:163)
+	at org.apache.spark.sql.artifact.ArtifactManager.withResources(ArtifactManager.scala:168)
+	at org.apache.spark.sql.connect.service.SessionHolder.withSession(SessionHolder.scala:1000)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.executeInternal(ExecuteThreadRunner.scala:348)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$execute$1(ExecuteThreadRunner.scala:204)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.spark.connect.service.UtilizationMetrics.recordActiveQueries(UtilizationMetrics.scala:102)
+	at com.databricks.spark.connect.service.UtilizationMetrics.recordActiveQueries$(UtilizationMetrics.scala:99)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.recordActiveQueries(ExecuteThreadRunner.scala:63)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.org$apache$spark$sql$connect$execution$ExecuteThreadRunner$$execute(ExecuteThreadRunner.scala:196)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner$ExecutionThread.$anonfun$run$3(ExecuteThreadRunner.scala:647)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.spark.util.DBRTracing$.withSpanFromParent(DBRTracing.scala:70)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner$ExecutionThread.$anonfun$run$2(ExecuteThreadRunner.scala:647)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.unity.UCSEphemeralState$Handle.runWith(UCSEphemeralState.scala:51)
+	at com.databricks.unity.HandleImpl.runWith(UCSHandle.scala:138)
+	at com.databricks.unity.HandleImpl.$anonfun$runWithAndClose$1(UCSHandle.scala:147)
+	at scala.util.Using$.resource(Using.scala:296)
+	at com.databricks.unity.HandleImpl.runWithAndClose(UCSHandle.scala:146)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner$ExecutionThread.run(ExecuteThreadRunner.scala:646)
+
+Error: Task pronostico failed!
+Error:
+[UNSUPPORTED_FEATURE.AI_FUNCTION_PREVIEW] The feature is not supported: AI function ai_forecast is in preview and currently disabled in this environment. SQLSTATE: 0A000
+Trace:
+[0;31m---------------------------------------------------------------------------[0m
+[0;31mAnalysisException[0m                         Traceback (most recent call last)
+File [0;32m~/.ipykernel/7745/command--1-4217947879:8[0m
+[1;32m      5[0m [38;5;28;01mdel[39;00m sys
+[1;32m      7[0m [38;5;28;01mwith[39;00m [38;5;28mopen[39m(filename, [38;5;124m"[39m[38;5;124mrb[39m[38;5;124m"[39m) [38;5;28;01mas[39;00m f:
+[0;32m----> 8[0m   exec([38;5;28mcompile[39m(f[38;5;241m.[39mread(), filename, [38;5;124m'[39m[38;5;124mexec[39m[38;5;124m'[39m))
+
+File [0;32m/Workspace/Users/46b0bd35-a950-4cda-b804-95cffb86518e/.bundle/rutas_del_sur/dev/files/src/jobs/run_sql.py:60[0m
+[1;32m     56[0m     [38;5;28mprint[39m([38;5;124mf[39m[38;5;124m"[39m[38;5;124mlisto ([39m[38;5;132;01m{[39;00merrores[38;5;132;01m}[39;00m[38;5;124m sentencias opcionales no aplicadas)[39m[38;5;124m"[39m)
+[1;32m     59[0m [38;5;28;01mif[39;00m [38;5;18m__name__[39m [38;5;241m==[39m [38;5;124m"[39m[38;5;124m__main__[39m[38;5;124m"[39m:
+[0;32m---> 60[0m     main()
+
+File [0;32m/Workspace/Users/46b0bd35-a950-4cda-b804-95cffb86518e/.bundle/rutas_del_sur/dev/files/src/jobs/run_sql.py:50[0m, in [0;36mmain[0;34m()[0m
+[1;32m     48[0m [38;5;28mprint[39m([38;5;124mf[39m[38;5;124m"[39m[38;5;124m-- [[39m[38;5;132;01m{[39;00mi[38;5;132;01m}[39;00m[38;5;124m] [39m[38;5;132;01m{[39;00ms[38;5;241m.[39msplitlines()[[38;5;241m0[39m][:[38;5;241m110[39m][38;5;132;01m}[39;00m[38;5;124m"[39m)
+[1;32m     49[0m [38;5;28;01mtry[39;00m:
+[0;32m---> 50[0m     spark[38;5;241m.[39msql(s)
+[1;32m     51[0m [38;5;28;01mexcept[39;00m [38;5;167;01mException[39;00m [38;5;28;01mas[39;00m e:  [38;5;66;03m# noqa: BLE001[39;00m
+[1;32m     52[0m     [38;5;28;01mif[39;00m [38;5;129;01mnot[39;00m opcional:
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/session.py:821[0m, in [0;36mSparkSession.sql[0;34m(self, sqlQuery, args, **kwargs)[0m
+[1;32m    818[0m         _views[38;5;241m.[39mappend(SubqueryAlias(df[38;5;241m.[39m_plan, name))
+[1;32m    820[0m cmd [38;5;241m=[39m SQL(sqlQuery, _args, _named_args, _views)
+[0;32m--> 821[0m data, properties, ei [38;5;241m=[39m [38;5;28mself[39m[38;5;241m.[39mclient[38;5;241m.[39mexecute_command(cmd[38;5;241m.[39mcommand([38;5;28mself[39m[38;5;241m.[39m_client))
+[1;32m    822[0m [38;5;28;01mif[39;00m [38;5;124m"[39m[38;5;124msql_command_result[39m[38;5;124m"[39m [38;5;129;01min[39;00m properties:
+[1;32m    823[0m     df [38;5;241m=[39m DataFrame(CachedRelation(properties[[38;5;124m"[39m[38;5;124msql_command_result[39m[38;5;124m"[39m]), [38;5;28mself[39m)
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:1494[0m, in [0;36mSparkConnectClient.execute_command[0;34m(self, command, observations, extra_request_metadata)[0m
+[1;32m   1492[0m     req[38;5;241m.[39muser_context[38;5;241m.[39muser_id [38;5;241m=[39m [38;5;28mself[39m[38;5;241m.[39m_user_id
+[1;32m   1493[0m req[38;5;241m.[39mplan[38;5;241m.[39mcommand[38;5;241m.[39mCopyFrom(command)
+[0;32m-> 1494[0m data, _, metrics, observed_metrics, properties [38;5;241m=[39m [38;5;28mself[39m[38;5;241m.[39m_execute_and_fetch(
+[1;32m   1495[0m     req, observations [38;5;129;01mor[39;00m {}, extra_request_metadata
+[1;32m   1496[0m )
+[1;32m   1497[0m [38;5;66;03m# Create a query execution object.[39;00m
+[1;32m   1498[0m ei [38;5;241m=[39m ExecutionInfo(metrics, observed_metrics)
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:1965[0m, in [0;36mSparkConnectClient._execute_and_fetch[0;34m(self, req, observations, extra_request_metadata, self_destruct)[0m
+[1;32m   1962[0m properties: Dict[[38;5;28mstr[39m, Any] [38;5;241m=[39m {}
+[1;32m   1964[0m [38;5;28;01mwith[39;00m Progress(handlers[38;5;241m=[39m[38;5;28mself[39m[38;5;241m.[39m_progress_handlers, operation_id[38;5;241m=[39mreq[38;5;241m.[39moperation_id) [38;5;28;01mas[39;00m progress:
+[0;32m-> 1965[0m     [38;5;28;01mfor[39;00m response [38;5;129;01min[39;00m [38;5;28mself[39m[38;5;241m.[39m_execute_and_fetch_as_iterator(
+[1;32m   1966[0m         req, observations, extra_request_metadata [38;5;129;01mor[39;00m [], progress[38;5;241m=[39mprogress
+[1;32m   1967[0m     ):
+[1;32m   1968[0m         [38;5;28;01mif[39;00m [38;5;28misinstance[39m(response, StructType):
+[1;32m   1969[0m             schema [38;5;241m=[39m response
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:1941[0m, in [0;36mSparkConnectClient._execute_and_fetch_as_iterator[0;34m(self, req, observations, extra_request_metadata, progress)[0m
+[1;32m   1939[0m     [38;5;28;01mraise[39;00m kb
+[1;32m   1940[0m [38;5;28;01mexcept[39;00m [38;5;167;01mException[39;00m [38;5;28;01mas[39;00m error:
+[0;32m-> 1941[0m     [38;5;28mself[39m[38;5;241m.[39m_handle_error(error)
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:2261[0m, in [0;36mSparkConnectClient._handle_error[0;34m(self, error)[0m
+[1;32m   2259[0m [38;5;28mself[39m[38;5;241m.[39mthread_local[38;5;241m.[39minside_error_handling [38;5;241m=[39m [38;5;28;01mTrue[39;00m
+[1;32m   2260[0m [38;5;28;01mif[39;00m [38;5;28misinstance[39m(error, grpc[38;5;241m.[39mRpcError):
+[0;32m-> 2261[0m     [38;5;28mself[39m[38;5;241m.[39m_handle_rpc_error(error)
+[1;32m   2262[0m [38;5;28;01melif[39;00m [38;5;28misinstance[39m(error, [38;5;167;01mValueError[39;00m):
+[1;32m   2263[0m     [38;5;28;01mif[39;00m [38;5;124m"[39m[38;5;124mCannot invoke RPC[39m[38;5;124m"[39m [38;5;129;01min[39;00m [38;5;28mstr[39m(error) [38;5;129;01mand[39;00m [38;5;124m"[39m[38;5;124mclosed[39m[38;5;124m"[39m [38;5;129;01min[39;00m [38;5;28mstr[39m(error):
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:2344[0m, in [0;36mSparkConnectClient._handle_rpc_error[0;34m(self, rpc_error)[0m
+[1;32m   2340[0m             logger[38;5;241m.[39mdebug([38;5;124mf[39m[38;5;124m"[39m[38;5;124mReceived ErrorInfo: [39m[38;5;132;01m{[39;00minfo[38;5;132;01m}[39;00m[38;5;124m"[39m)
+[1;32m   2342[0m             [38;5;28mself[39m[38;5;241m.[39m_handle_rpc_error_with_error_info(info, status[38;5;241m.[39mmessage, status_code)  [38;5;66;03m# EDGE[39;00m
+[0;32m-> 2344[0m             [38;5;28;01mraise[39;00m convert_exception(
+[1;32m   2345[0m                 info,
+[1;32m   2346[0m                 status[38;5;241m.[39mmessage,
+[1;32m   2347[0m                 [38;5;28mself[39m[38;5;241m.[39m_fetch_enriched_error(info),
+[1;32m   2348[0m                 [38;5;28mself[39m[38;5;241m.[39m_display_server_stack_trace(),
+[1;32m   2349[0m             ) [38;5;28;01mfrom[39;00m [38;5;28;01mNone[39;00m
+[1;32m   2351[0m     [38;5;28;01mraise[39;00m SparkConnectGrpcException(
+[1;32m   2352[0m         message[38;5;241m=[39mstatus[38;5;241m.[39mmessage,
+[1;32m   2353[0m         sql_state[38;5;241m=[39mErrorCode[38;5;241m.[39mCLIENT_UNEXPECTED_MISSING_SQL_STATE,  [38;5;66;03m# EDGE[39;00m
+[1;32m   2354[0m     ) [38;5;28;01mfrom[39;00m [38;5;28;01mNone[39;00m
+[1;32m   2355[0m [38;5;28;01melse[39;00m:
+
+[0;31mAnalysisException[0m: [UNSUPPORTED_FEATURE.AI_FUNCTION_PREVIEW] The feature is not supported: AI function ai_forecast is in preview and currently disabled in this environment. SQLSTATE: 0A000; line 6 pos 16
+
+JVM stacktrace:
+org.apache.spark.sql.AnalysisException
+	at org.apache.spark.sql.errors.QueryCompilationErrors$.aiFunctionPreviewUnavailable(QueryCompilationErrors.scala:7202)
+	at org.apache.spark.sql.execution.python.UserDefinedPythonFunction$.normalizeAiForecastArgs(UserDefinedPythonFunction.scala:591)
+	at org.apache.spark.sql.execution.python.UserDefinedPythonTableFunction.builder(UserDefinedPythonFunction.scala:291)
+	at com.databricks.sql.api.python.BuiltinPythonFunctions$.$anonfun$pythonTableFunction$1(BuiltinPythonFunctions.scala:98)
+	at org.apache.spark.sql.catalyst.analysis.SimpleFunctionRegistryBase.lookupFunction(FunctionRegistry.scala:324)
+	at org.apache.spark.sql.catalyst.analysis.SimpleFunctionRegistryBase.lookupFunction$(FunctionRegistry.scala:316)
+	at org.apache.spark.sql.catalyst.analysis.SimpleTableFunctionRegistry.lookupFunction(FunctionRegistry.scala:1816)
+	at org.apache.spark.sql.catalyst.catalog.SessionCatalogImpl.resolveTableFunctionByIdentifier(SessionCatalog.scala:4327)
+	at org.apache.spark.sql.catalyst.catalog.DelegatingSessionCatalog.resolveTableFunctionByIdentifier(DelegatingSessionCatalog.scala:725)
+	at org.apache.spark.sql.catalyst.catalog.DelegatingSessionCatalog.resolveTableFunctionByIdentifier$(DelegatingSessionCatalog.scala:722)
+	at com.databricks.sql.managedcatalog.ManagedCatalogSessionCatalog.resolveTableFunctionByIdentifier(ManagedCatalogSessionCatalog.scala:136)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.resolveTableFunctionCandidate(FunctionResolution.scala:465)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.$anonfun$resolveTableFunctionAlongPath$1(FunctionResolution.scala:884)
+	at scala.collection.Iterator$$anon$9.next(Iterator.scala:594)
+	at scala.collection.IterableOnceOps.collectFirst(IterableOnce.scala:1279)
+	at scala.collection.IterableOnceOps.collectFirst$(IterableOnce.scala:1271)
+	at scala.collection.AbstractIterator.collectFirst(Iterator.scala:1313)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.resolveTableFunctionAlongPath(FunctionResolution.scala:892)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.resolveTableFunction(FunctionResolution.scala:550)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.resolveTableValuedFunction(FunctionResolution.scala:814)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$$anonfun$apply$23.$anonfun$applyOrElse$136(Analyzer.scala:3785)
+	at org.apache.spark.sql.catalyst.analysis.package$.withPosition(package.scala:110)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$$anonfun$apply$23.applyOrElse(Analyzer.scala:3782)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$$anonfun$apply$23.applyOrElse(Analyzer.scala:3750)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$3(AnalysisHelper.scala:148)
+	at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:151)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:148)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren(TreeNode.scala:1695)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren$(TreeNode.scala:1694)
+	at org.apache.spark.sql.catalyst.plans.logical.Project.mapChildren(basicLogicalOperators.scala:97)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren(TreeNode.scala:1695)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren$(TreeNode.scala:1694)
+	at org.apache.spark.sql.catalyst.plans.logical.SubqueryAlias.mapChildren(basicLogicalOperators.scala:3207)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren(TreeNode.scala:1695)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren$(TreeNode.scala:1694)
+	at org.apache.spark.sql.catalyst.plans.logical.CTERelationDef.mapChildren(cteOperators.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.mapChildren(TreeNode.scala:980)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.mapChildren(TreeNode.scala:980)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$.apply(Analyzer.scala:3750)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$.apply(Analyzer.scala:3745)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$18(RuleExecutor.scala:571)
+	at org.apache.spark.sql.catalyst.rules.RecoverableRuleExecutionHelper.processRule(RuleExecutor.scala:757)
+	at org.apache.spark.sql.catalyst.rules.RecoverableRuleExecutionHelper.processRule$(RuleExecutor.scala:724)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.processRule(RuleExecutor.scala:155)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$17(RuleExecutor.scala:571)
+	at com.databricks.spark.util.MemoryTracker$.withThreadAllocatedBytes(MemoryTracker.scala:74)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.measureRule(QueryPlanningTracker.scala:616)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$16(RuleExecutor.scala:569)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$15(RuleExecutor.scala:568)
+	at scala.collection.LinearSeqOps.foldLeft(LinearSeq.scala:183)
+	at scala.collection.LinearSeqOps.foldLeft$(LinearSeq.scala:179)
+	at scala.collection.immutable.List.foldLeft(List.scala:79)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$14(RuleExecutor.scala:560)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.executeBatch$1(RuleExecutor.scala:524)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$24(RuleExecutor.scala:696)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$24$adapted(RuleExecutor.scala:696)
+	at scala.collection.immutable.List.foreach(List.scala:323)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1(RuleExecutor.scala:696)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.execute(RuleExecutor.scala:390)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.super$execute(Analyzer.scala:1079)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeSameContext$2(Analyzer.scala:1079)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.runWithSessionConf(Analyzer.scala:1050)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeSameContext$1(Analyzer.scala:1079)
+	at com.databricks.sql.unity.SAMSnapshotHelper$.visitPlansDuringAnalysis(SAMSnapshotHelper.scala:72)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.executeSameContext(Analyzer.scala:1078)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$execute$1(Analyzer.scala:1035)
+	at org.apache.spark.sql.catalyst.analysis.AnalysisContext$.withNewAnalysisContext(Analyzer.scala:729)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:1035)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:880)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$executeAndTrack$1(RuleExecutor.scala:378)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.withTracker(QueryPlanningTracker.scala:329)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.executeAndTrack(RuleExecutor.scala:378)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.resolveInFixedPoint(HybridAnalyzer.scala:594)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.$anonfun$apply$1(HybridAnalyzer.scala:132)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.withTrackedAnalyzerBridgeState(HybridAnalyzer.scala:219)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.apply(HybridAnalyzer.scala:122)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$5(Analyzer.scala:977)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.runWithSessionConf(Analyzer.scala:1050)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$4(Analyzer.scala:977)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.markInAnalyzer(AnalysisHelper.scala:448)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$3(Analyzer.scala:975)
+	at org.apache.spark.sql.catalyst.analysis.AnalysisContext$.withMapsWriteIntentComparisonScope(Analyzer.scala:743)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$2(Analyzer.scala:974)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.withExecuteAndCheckAnalysisContext(Analyzer.scala:992)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$1(Analyzer.scala:973)
+	at com.databricks.sql.unity.SAMSnapshotHelper$.visitPlansDuringAnalysis(SAMSnapshotHelper.scala:72)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.executeAndCheck(Analyzer.scala:968)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$8(QueryExecution.scala:1230)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.measureRule(QueryPlanningTracker.scala:621)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.recordLatency(QueryPlanningTracker.scala:630)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$7(QueryExecution.scala:1225)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker.measurePhase(QueryPlanningTracker.scala:1475)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$11(QueryExecution.scala:2204)
+	at org.apache.spark.sql.execution.SQLExecution$.withPreExecutionPhaseTransition(SQLExecution.scala:2317)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withExecutionPhase$1(SQLExecution.scala:548)
+	at com.databricks.util.TracingSpanUtils$.withTracing(TracingSpanUtils.scala:251)
+	at com.databricks.spark.util.DatabricksTracingHelper.withSpan(DatabricksSparkTracingHelper.scala:290)
+	at com.databricks.spark.util.DBRTracing$.withSpan(DBRTracing.scala:87)
+	at org.apache.spark.sql.execution.SQLExecution$.withExecutionPhase(SQLExecution.scala:527)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$7(QueryExecution.scala:2204)
+	at org.apache.spark.sql.execution.QueryExecution$.withInternalError(QueryExecution.scala:3190)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$5(QueryExecution.scala:2177)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$4(QueryExecution.scala:2174)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$3(QueryExecution.scala:2174)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$2(QueryExecution.scala:2173)
+	at com.databricks.sql.history.ultron.PredictionBackendBatching$.$anonfun$withBatchedUpdates$1(ObservationBuffer.scala:502)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at com.databricks.sql.history.ultron.PredictionBackendBatching$.withBatchedUpdates(ObservationBuffer.scala:502)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$withQueryExecutionId$3(QueryExecution.scala:2153)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.execution.QueryExecution.localBlock$1(QueryExecution.scala:2152)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$withQueryExecutionId$5(QueryExecution.scala:2164)
+	at com.databricks.unity.UCSManager$.withTemporaryScope(UCSManager.scala:168)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$withQueryExecutionId$4(QueryExecution.scala:2163)
+	at org.apache.spark.sql.execution.QueryExecution$.$anonfun$runWithWrappers$2(QueryExecution.scala:3469)
+	at org.apache.spark.sql.execution.QueryExecution$.org$apache$spark$sql$execution$QueryExecution$$runWithWrappers(QueryExecution.scala:3468)
+	at org.apache.spark.sql.execution.QueryExecution.withQueryExecutionId(QueryExecution.scala:2164)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$1(QueryExecution.scala:2172)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:880)
+	at org.apache.spark.sql.execution.QueryExecution.executePhase(QueryExecution.scala:2171)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$6(QueryExecution.scala:1219)
+	at com.databricks.sql.util.MemoryTrackerHelper.withMemoryTracking(MemoryTrackerHelper.scala:111)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$3(QueryExecution.scala:1218)
+	at org.apache.spark.sql.execution.SQLExecution$.withEventV2LifecycleProperties(SQLExecution.scala:1136)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$2(QueryExecution.scala:1180)
+	at org.apache.spark.sql.execution.QueryExecution.withOriginalEventV2Lifecycle(QueryExecution.scala:349)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$1(QueryExecution.scala:1178)
+	at scala.util.Try$.apply(Try.scala:217)
+	at org.apache.spark.util.Utils$.doTryWithCallerStacktrace(Utils.scala:1808)
+	at org.apache.spark.util.Utils$.getTryWithCallerStacktrace(Utils.scala:1858)
+	at org.apache.spark.util.LazyTry.get(LazyTry.scala:78)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$analyzed$1(QueryExecution.scala:1397)
+	at org.apache.spark.sql.execution.QueryExecution.withAbortTransactionOnFailure(QueryExecution.scala:2627)
+	at org.apache.spark.sql.execution.QueryExecution.analyzed(QueryExecution.scala:1397)
+	at org.apache.spark.sql.execution.QueryExecution.assertAnalyzed(QueryExecution.scala:1072)
+	at org.apache.spark.sql.classic.Dataset$.$anonfun$ofRows$3(Dataset.scala:173)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:880)
+	at org.apache.spark.sql.classic.SparkSession.$anonfun$withActiveAndFrameProfiler$1(SparkSession.scala:1366)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.classic.SparkSession.withActiveAndFrameProfiler(SparkSession.scala:1366)
+	at org.apache.spark.sql.classic.Dataset$.ofRows(Dataset.scala:165)
+	at org.apache.spark.sql.classic.SparkSession.$anonfun$sql$6(SparkSession.scala:1037)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:880)
+	at org.apache.spark.sql.classic.SparkSession.sql(SparkSession.scala:1002)
+	at org.apache.spark.sql.connect.planner.SparkConnectPlanner.executeSQL(SparkConnectPlanner.scala:4860)
+	at org.apache.spark.sql.connect.planner.SparkConnectPlanner.$anonfun$handleSqlCommand$4(SparkConnectPlanner.scala:4600)
+	at org.apache.spark.sql.connect.execution.SparkConnectPlanningRetry$.compile(SparkConnectPlanningRetry.scala:92)
+	at org.apache.spark.sql.connect.execution.SparkConnectPlanningRetry$.compileDataFrame(SparkConnectPlanningRetry.scala:143)
+	at org.apache.spark.sql.connect.planner.SparkConnectPlanner.handleSqlCommand(SparkConnectPlanner.scala:4600)
+	at org.apache.spark.sql.connect.planner.SparkConnectPlanner.process(SparkConnectPlanner.scala:4140)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$handleCommand$1(ExecuteThreadRunner.scala:574)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.sql.execution.SQLExecution$.withPreExecutionPhaseWatch(SQLExecution.scala:2326)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.withPreExecutionPhaseWatch(ExecuteThreadRunner.scala:553)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.handleCommand(ExecuteThreadRunner.scala:574)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$executeInternal$15(ExecuteThreadRunner.scala:442)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.connect.execution.SparkConnectUdfRejectionScope$.withExecutionSideEffectScope(SparkConnectUdfRejectionScope.scala:31)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$executeInternal$1(ExecuteThreadRunner.scala:441)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$executeInternal$1$adapted(ExecuteThreadRunner.scala:348)
+	at org.apache.spark.sql.connect.service.SessionHolder.$anonfun$withSession$2(SessionHolder.scala:1001)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:880)
+	at org.apache.spark.sql.connect.service.SessionHolder.$anonfun$withSession$1(SessionHolder.scala:1001)
+	at org.apache.spark.JobArtifactSet$.withActiveJobArtifactState(JobArtifactSet.scala:97)
+	at org.apache.spark.sql.artifact.ArtifactManager.$anonfun$withResources$1(ArtifactManager.scala:169)
+	at org.apache.spark.sql.artifact.ArtifactManager.withClassLoaderIfNeeded(ArtifactManager.scala:163)
+	at org.apache.spark.sql.artifact.ArtifactManager.withResources(ArtifactManager.scala:168)
+	at org.apache.spark.sql.connect.service.SessionHolder.withSession(SessionHolder.scala:1000)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.executeInternal(ExecuteThreadRunner.scala:348)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$execute$1(ExecuteThreadRunner.scala:204)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.spark.connect.service.UtilizationMetrics.recordActiveQueries(UtilizationMetrics.scala:102)
+	at com.databricks.spark.connect.service.UtilizationMetrics.recordActiveQueries$(UtilizationMetrics.scala:99)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.recordActiveQueries(ExecuteThreadRunner.scala:63)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.org$apache$spark$sql$connect$execution$ExecuteThreadRunner$$execute(ExecuteThreadRunner.scala:196)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner$ExecutionThread.$anonfun$run$3(ExecuteThreadRunner.scala:647)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.spark.util.DBRTracing$.withSpanFromParent(DBRTracing.scala:70)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner$ExecutionThread.$anonfun$run$2(ExecuteThreadRunner.scala:647)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.unity.UCSEphemeralState$Handle.runWith(UCSEphemeralState.scala:51)
+	at com.databricks.unity.HandleImpl.runWith(UCSHandle.scala:138)
+	at com.databricks.unity.HandleImpl.$anonfun$runWithAndClose$1(UCSHandle.scala:147)
+	at scala.util.Using$.resource(Using.scala:296)
+	at com.databricks.unity.HandleImpl.runWithAndClose(UCSHandle.scala:146)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner$ExecutionThread.run(ExecuteThreadRunner.scala:646)
+Task pronostico FAILED:
+[UNSUPPORTED_FEATURE.AI_FUNCTION_PREVIEW] The feature is not supported: AI function ai_forecast is in preview and currently disabled in this environment. SQLSTATE: 0A000
+[0;31m---------------------------------------------------------------------------[0m
+[0;31mAnalysisException[0m                         Traceback (most recent call last)
+File [0;32m~/.ipykernel/9790/command--1-4217947879:8[0m
+[1;32m      5[0m [38;5;28;01mdel[39;00m sys
+[1;32m      7[0m [38;5;28;01mwith[39;00m [38;5;28mopen[39m(filename, [38;5;124m"[39m[38;5;124mrb[39m[38;5;124m"[39m) [38;5;28;01mas[39;00m f:
+[0;32m----> 8[0m   exec([38;5;28mcompile[39m(f[38;5;241m.[39mread(), filename, [38;5;124m'[39m[38;5;124mexec[39m[38;5;124m'[39m))
+
+File [0;32m/Workspace/Users/46b0bd35-a950-4cda-b804-95cffb86518e/.bundle/rutas_del_sur/dev/files/src/jobs/run_sql.py:60[0m
+[1;32m     56[0m     [38;5;28mprint[39m([38;5;124mf[39m[38;5;124m"[39m[38;5;124mlisto ([39m[38;5;132;01m{[39;00merrores[38;5;132;01m}[39;00m[38;5;124m sentencias opcionales no aplicadas)[39m[38;5;124m"[39m)
+[1;32m     59[0m [38;5;28;01mif[39;00m [38;5;18m__name__[39m [38;5;241m==[39m [38;5;124m"[39m[38;5;124m__main__[39m[38;5;124m"[39m:
+[0;32m---> 60[0m     main()
+
+File [0;32m/Workspace/Users/46b0bd35-a950-4cda-b804-95cffb86518e/.bundle/rutas_del_sur/dev/files/src/jobs/run_sql.py:50[0m, in [0;36mmain[0;34m()[0m
+[1;32m     48[0m [38;5;28mprint[39m([38;5;124mf[39m[38;5;124m"[39m[38;5;124m-- [[39m[38;5;132;01m{[39;00mi[38;5;132;01m}[39;00m[38;5;124m] [39m[38;5;132;01m{[39;00ms[38;5;241m.[39msplitlines()[[38;5;241m0[39m][:[38;5;241m110[39m][38;5;132;01m}[39;00m[38;5;124m"[39m)
+[1;32m     49[0m [38;5;28;01mtry[39;00m:
+[0;32m---> 50[0m     spark[38;5;241m.[39msql(s)
+[1;32m     51[0m [38;5;28;01mexcept[39;00m [38;5;167;01mException[39;00m [38;5;28;01mas[39;00m e:  [38;5;66;03m# noqa: BLE001[39;00m
+[1;32m     52[0m     [38;5;28;01mif[39;00m [38;5;129;01mnot[39;00m opcional:
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/session.py:821[0m, in [0;36mSparkSession.sql[0;34m(self, sqlQuery, args, **kwargs)[0m
+[1;32m    818[0m         _views[38;5;241m.[39mappend(SubqueryAlias(df[38;5;241m.[39m_plan, name))
+[1;32m    820[0m cmd [38;5;241m=[39m SQL(sqlQuery, _args, _named_args, _views)
+[0;32m--> 821[0m data, properties, ei [38;5;241m=[39m [38;5;28mself[39m[38;5;241m.[39mclient[38;5;241m.[39mexecute_command(cmd[38;5;241m.[39mcommand([38;5;28mself[39m[38;5;241m.[39m_client))
+[1;32m    822[0m [38;5;28;01mif[39;00m [38;5;124m"[39m[38;5;124msql_command_result[39m[38;5;124m"[39m [38;5;129;01min[39;00m properties:
+[1;32m    823[0m     df [38;5;241m=[39m DataFrame(CachedRelation(properties[[38;5;124m"[39m[38;5;124msql_command_result[39m[38;5;124m"[39m]), [38;5;28mself[39m)
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:1494[0m, in [0;36mSparkConnectClient.execute_command[0;34m(self, command, observations, extra_request_metadata)[0m
+[1;32m   1492[0m     req[38;5;241m.[39muser_context[38;5;241m.[39muser_id [38;5;241m=[39m [38;5;28mself[39m[38;5;241m.[39m_user_id
+[1;32m   1493[0m req[38;5;241m.[39mplan[38;5;241m.[39mcommand[38;5;241m.[39mCopyFrom(command)
+[0;32m-> 1494[0m data, _, metrics, observed_metrics, properties [38;5;241m=[39m [38;5;28mself[39m[38;5;241m.[39m_execute_and_fetch(
+[1;32m   1495[0m     req, observations [38;5;129;01mor[39;00m {}, extra_request_metadata
+[1;32m   1496[0m )
+[1;32m   1497[0m [38;5;66;03m# Create a query execution object.[39;00m
+[1;32m   1498[0m ei [38;5;241m=[39m ExecutionInfo(metrics, observed_metrics)
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:1965[0m, in [0;36mSparkConnectClient._execute_and_fetch[0;34m(self, req, observations, extra_request_metadata, self_destruct)[0m
+[1;32m   1962[0m properties: Dict[[38;5;28mstr[39m, Any] [38;5;241m=[39m {}
+[1;32m   1964[0m [38;5;28;01mwith[39;00m Progress(handlers[38;5;241m=[39m[38;5;28mself[39m[38;5;241m.[39m_progress_handlers, operation_id[38;5;241m=[39mreq[38;5;241m.[39moperation_id) [38;5;28;01mas[39;00m progress:
+[0;32m-> 1965[0m     [38;5;28;01mfor[39;00m response [38;5;129;01min[39;00m [38;5;28mself[39m[38;5;241m.[39m_execute_and_fetch_as_iterator(
+[1;32m   1966[0m         req, observations, extra_request_metadata [38;5;129;01mor[39;00m [], progress[38;5;241m=[39mprogress
+[1;32m   1967[0m     ):
+[1;32m   1968[0m         [38;5;28;01mif[39;00m [38;5;28misinstance[39m(response, StructType):
+[1;32m   1969[0m             schema [38;5;241m=[39m response
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:1941[0m, in [0;36mSparkConnectClient._execute_and_fetch_as_iterator[0;34m(self, req, observations, extra_request_metadata, progress)[0m
+[1;32m   1939[0m     [38;5;28;01mraise[39;00m kb
+[1;32m   1940[0m [38;5;28;01mexcept[39;00m [38;5;167;01mException[39;00m [38;5;28;01mas[39;00m error:
+[0;32m-> 1941[0m     [38;5;28mself[39m[38;5;241m.[39m_handle_error(error)
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:2261[0m, in [0;36mSparkConnectClient._handle_error[0;34m(self, error)[0m
+[1;32m   2259[0m [38;5;28mself[39m[38;5;241m.[39mthread_local[38;5;241m.[39minside_error_handling [38;5;241m=[39m [38;5;28;01mTrue[39;00m
+[1;32m   2260[0m [38;5;28;01mif[39;00m [38;5;28misinstance[39m(error, grpc[38;5;241m.[39mRpcError):
+[0;32m-> 2261[0m     [38;5;28mself[39m[38;5;241m.[39m_handle_rpc_error(error)
+[1;32m   2262[0m [38;5;28;01melif[39;00m [38;5;28misinstance[39m(error, [38;5;167;01mValueError[39;00m):
+[1;32m   2263[0m     [38;5;28;01mif[39;00m [38;5;124m"[39m[38;5;124mCannot invoke RPC[39m[38;5;124m"[39m [38;5;129;01min[39;00m [38;5;28mstr[39m(error) [38;5;129;01mand[39;00m [38;5;124m"[39m[38;5;124mclosed[39m[38;5;124m"[39m [38;5;129;01min[39;00m [38;5;28mstr[39m(error):
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:2344[0m, in [0;36mSparkConnectClient._handle_rpc_error[0;34m(self, rpc_error)[0m
+[1;32m   2340[0m             logger[38;5;241m.[39mdebug([38;5;124mf[39m[38;5;124m"[39m[38;5;124mReceived ErrorInfo: [39m[38;5;132;01m{[39;00minfo[38;5;132;01m}[39;00m[38;5;124m"[39m)
+[1;32m   2342[0m             [38;5;28mself[39m[38;5;241m.[39m_handle_rpc_error_with_error_info(info, status[38;5;241m.[39mmessage, status_code)  [38;5;66;03m# EDGE[39;00m
+[0;32m-> 2344[0m             [38;5;28;01mraise[39;00m convert_exception(
+[1;32m   2345[0m                 info,
+[1;32m   2346[0m                 status[38;5;241m.[39mmessage,
+[1;32m   2347[0m                 [38;5;28mself[39m[38;5;241m.[39m_fetch_enriched_error(info),
+[1;32m   2348[0m                 [38;5;28mself[39m[38;5;241m.[39m_display_server_stack_trace(),
+[1;32m   2349[0m             ) [38;5;28;01mfrom[39;00m [38;5;28;01mNone[39;00m
+[1;32m   2351[0m     [38;5;28;01mraise[39;00m SparkConnectGrpcException(
+[1;32m   2352[0m         message[38;5;241m=[39mstatus[38;5;241m.[39mmessage,
+[1;32m   2353[0m         sql_state[38;5;241m=[39mErrorCode[38;5;241m.[39mCLIENT_UNEXPECTED_MISSING_SQL_STATE,  [38;5;66;03m# EDGE[39;00m
+[1;32m   2354[0m     ) [38;5;28;01mfrom[39;00m [38;5;28;01mNone[39;00m
+[1;32m   2355[0m [38;5;28;01melse[39;00m:
+
+[0;31mAnalysisException[0m: [UNSUPPORTED_FEATURE.AI_FUNCTION_PREVIEW] The feature is not supported: AI function ai_forecast is in preview and currently disabled in this environment. SQLSTATE: 0A000; line 6 pos 16
+
+JVM stacktrace:
+org.apache.spark.sql.AnalysisException
+	at org.apache.spark.sql.errors.QueryCompilationErrors$.aiFunctionPreviewUnavailable(QueryCompilationErrors.scala:7202)
+	at org.apache.spark.sql.execution.python.UserDefinedPythonFunction$.normalizeAiForecastArgs(UserDefinedPythonFunction.scala:591)
+	at org.apache.spark.sql.execution.python.UserDefinedPythonTableFunction.builder(UserDefinedPythonFunction.scala:291)
+	at com.databricks.sql.api.python.BuiltinPythonFunctions$.$anonfun$pythonTableFunction$1(BuiltinPythonFunctions.scala:98)
+	at org.apache.spark.sql.catalyst.analysis.SimpleFunctionRegistryBase.lookupFunction(FunctionRegistry.scala:324)
+	at org.apache.spark.sql.catalyst.analysis.SimpleFunctionRegistryBase.lookupFunction$(FunctionRegistry.scala:316)
+	at org.apache.spark.sql.catalyst.analysis.SimpleTableFunctionRegistry.lookupFunction(FunctionRegistry.scala:1816)
+	at org.apache.spark.sql.catalyst.catalog.SessionCatalogImpl.resolveTableFunctionByIdentifier(SessionCatalog.scala:4327)
+	at org.apache.spark.sql.catalyst.catalog.DelegatingSessionCatalog.resolveTableFunctionByIdentifier(DelegatingSessionCatalog.scala:725)
+	at org.apache.spark.sql.catalyst.catalog.DelegatingSessionCatalog.resolveTableFunctionByIdentifier$(DelegatingSessionCatalog.scala:722)
+	at com.databricks.sql.managedcatalog.ManagedCatalogSessionCatalog.resolveTableFunctionByIdentifier(ManagedCatalogSessionCatalog.scala:136)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.resolveTableFunctionCandidate(FunctionResolution.scala:465)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.$anonfun$resolveTableFunctionAlongPath$1(FunctionResolution.scala:884)
+	at scala.collection.Iterator$$anon$9.next(Iterator.scala:594)
+	at scala.collection.IterableOnceOps.collectFirst(IterableOnce.scala:1279)
+	at scala.collection.IterableOnceOps.collectFirst$(IterableOnce.scala:1271)
+	at scala.collection.AbstractIterator.collectFirst(Iterator.scala:1313)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.resolveTableFunctionAlongPath(FunctionResolution.scala:892)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.resolveTableFunction(FunctionResolution.scala:550)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.resolveTableValuedFunction(FunctionResolution.scala:814)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$$anonfun$apply$23.$anonfun$applyOrElse$136(Analyzer.scala:3785)
+	at org.apache.spark.sql.catalyst.analysis.package$.withPosition(package.scala:110)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$$anonfun$apply$23.applyOrElse(Analyzer.scala:3782)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$$anonfun$apply$23.applyOrElse(Analyzer.scala:3750)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$3(AnalysisHelper.scala:148)
+	at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:151)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:148)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren(TreeNode.scala:1695)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren$(TreeNode.scala:1694)
+	at org.apache.spark.sql.catalyst.plans.logical.Project.mapChildren(basicLogicalOperators.scala:97)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren(TreeNode.scala:1695)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren$(TreeNode.scala:1694)
+	at org.apache.spark.sql.catalyst.plans.logical.SubqueryAlias.mapChildren(basicLogicalOperators.scala:3207)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren(TreeNode.scala:1695)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren$(TreeNode.scala:1694)
+	at org.apache.spark.sql.catalyst.plans.logical.CTERelationDef.mapChildren(cteOperators.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.mapChildren(TreeNode.scala:980)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.mapChildren(TreeNode.scala:980)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$.apply(Analyzer.scala:3750)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$.apply(Analyzer.scala:3745)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$18(RuleExecutor.scala:571)
+	at org.apache.spark.sql.catalyst.rules.RecoverableRuleExecutionHelper.processRule(RuleExecutor.scala:757)
+	at org.apache.spark.sql.catalyst.rules.RecoverableRuleExecutionHelper.processRule$(RuleExecutor.scala:724)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.processRule(RuleExecutor.scala:155)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$17(RuleExecutor.scala:571)
+	at com.databricks.spark.util.MemoryTracker$.withThreadAllocatedBytes(MemoryTracker.scala:74)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.measureRule(QueryPlanningTracker.scala:616)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$16(RuleExecutor.scala:569)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$15(RuleExecutor.scala:568)
+	at scala.collection.LinearSeqOps.foldLeft(LinearSeq.scala:183)
+	at scala.collection.LinearSeqOps.foldLeft$(LinearSeq.scala:179)
+	at scala.collection.immutable.List.foldLeft(List.scala:79)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$14(RuleExecutor.scala:560)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.executeBatch$1(RuleExecutor.scala:524)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$24(RuleExecutor.scala:696)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$24$adapted(RuleExecutor.scala:696)
+	at scala.collection.immutable.List.foreach(List.scala:323)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1(RuleExecutor.scala:696)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.execute(RuleExecutor.scala:390)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.super$execute(Analyzer.scala:1079)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeSameContext$2(Analyzer.scala:1079)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.runWithSessionConf(Analyzer.scala:1050)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeSameContext$1(Analyzer.scala:1079)
+	at com.databricks.sql.unity.SAMSnapshotHelper$.visitPlansDuringAnalysis(SAMSnapshotHelper.scala:72)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.executeSameContext(Analyzer.scala:1078)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$execute$1(Analyzer.scala:1035)
+	at org.apache.spark.sql.catalyst.analysis.AnalysisContext$.withNewAnalysisContext(Analyzer.scala:729)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:1035)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:880)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$executeAndTrack$1(RuleExecutor.scala:378)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.withTracker(QueryPlanningTracker.scala:329)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.executeAndTrack(RuleExecutor.scala:378)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.resolveInFixedPoint(HybridAnalyzer.scala:594)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.$anonfun$apply$1(HybridAnalyzer.scala:132)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.withTrackedAnalyzerBridgeState(HybridAnalyzer.scala:219)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.apply(HybridAnalyzer.scala:122)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$5(Analyzer.scala:977)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.runWithSessionConf(Analyzer.scala:1050)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$4(Analyzer.scala:977)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.markInAnalyzer(AnalysisHelper.scala:448)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$3(Analyzer.scala:975)
+	at org.apache.spark.sql.catalyst.analysis.AnalysisContext$.withMapsWriteIntentComparisonScope(Analyzer.scala:743)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$2(Analyzer.scala:974)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.withExecuteAndCheckAnalysisContext(Analyzer.scala:992)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$1(Analyzer.scala:973)
+	at com.databricks.sql.unity.SAMSnapshotHelper$.visitPlansDuringAnalysis(SAMSnapshotHelper.scala:72)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.executeAndCheck(Analyzer.scala:968)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$8(QueryExecution.scala:1230)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.measureRule(QueryPlanningTracker.scala:621)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.recordLatency(QueryPlanningTracker.scala:630)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$7(QueryExecution.scala:1225)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker.measurePhase(QueryPlanningTracker.scala:1475)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$11(QueryExecution.scala:2204)
+	at org.apache.spark.sql.execution.SQLExecution$.withPreExecutionPhaseTransition(SQLExecution.scala:2317)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withExecutionPhase$1(SQLExecution.scala:548)
+	at com.databricks.util.TracingSpanUtils$.withTracing(TracingSpanUtils.scala:251)
+	at com.databricks.spark.util.DatabricksTracingHelper.withSpan(DatabricksSparkTracingHelper.scala:290)
+	at com.databricks.spark.util.DBRTracing$.withSpan(DBRTracing.scala:87)
+	at org.apache.spark.sql.execution.SQLExecution$.withExecutionPhase(SQLExecution.scala:527)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$7(QueryExecution.scala:2204)
+	at org.apache.spark.sql.execution.QueryExecution$.withInternalError(QueryExecution.scala:3190)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$5(QueryExecution.scala:2177)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$4(QueryExecution.scala:2174)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$3(QueryExecution.scala:2174)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$2(QueryExecution.scala:2173)
+	at com.databricks.sql.history.ultron.PredictionBackendBatching$.$anonfun$withBatchedUpdates$1(ObservationBuffer.scala:502)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at com.databricks.sql.history.ultron.PredictionBackendBatching$.withBatchedUpdates(ObservationBuffer.scala:502)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$withQueryExecutionId$3(QueryExecution.scala:2153)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.execution.QueryExecution.localBlock$1(QueryExecution.scala:2152)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$withQueryExecutionId$5(QueryExecution.scala:2164)
+	at com.databricks.unity.UCSManager$.withTemporaryScope(UCSManager.scala:168)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$withQueryExecutionId$4(QueryExecution.scala:2163)
+	at org.apache.spark.sql.execution.QueryExecution$.$anonfun$runWithWrappers$2(QueryExecution.scala:3469)
+	at org.apache.spark.sql.execution.QueryExecution$.org$apache$spark$sql$execution$QueryExecution$$runWithWrappers(QueryExecution.scala:3468)
+	at org.apache.spark.sql.execution.QueryExecution.withQueryExecutionId(QueryExecution.scala:2164)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$1(QueryExecution.scala:2172)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:880)
+	at org.apache.spark.sql.execution.QueryExecution.executePhase(QueryExecution.scala:2171)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$6(QueryExecution.scala:1219)
+	at com.databricks.sql.util.MemoryTrackerHelper.withMemoryTracking(MemoryTrackerHelper.scala:111)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$3(QueryExecution.scala:1218)
+	at org.apache.spark.sql.execution.SQLExecution$.withEventV2LifecycleProperties(SQLExecution.scala:1136)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$2(QueryExecution.scala:1180)
+	at org.apache.spark.sql.execution.QueryExecution.withOriginalEventV2Lifecycle(QueryExecution.scala:349)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$1(QueryExecution.scala:1178)
+	at scala.util.Try$.apply(Try.scala:217)
+	at org.apache.spark.util.Utils$.doTryWithCallerStacktrace(Utils.scala:1808)
+	at org.apache.spark.util.Utils$.getTryWithCallerStacktrace(Utils.scala:1858)
+	at org.apache.spark.util.LazyTry.get(LazyTry.scala:78)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$analyzed$1(QueryExecution.scala:1397)
+	at org.apache.spark.sql.execution.QueryExecution.withAbortTransactionOnFailure(QueryExecution.scala:2627)
+	at org.apache.spark.sql.execution.QueryExecution.analyzed(QueryExecution.scala:1397)
+	at org.apache.spark.sql.execution.QueryExecution.assertAnalyzed(QueryExecution.scala:1072)
+	at org.apache.spark.sql.classic.Dataset$.$anonfun$ofRows$3(Dataset.scala:173)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:880)
+	at org.apache.spark.sql.classic.SparkSession.$anonfun$withActiveAndFrameProfiler$1(SparkSession.scala:1366)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.classic.SparkSession.withActiveAndFrameProfiler(SparkSession.scala:1366)
+	at org.apache.spark.sql.classic.Dataset$.ofRows(Dataset.scala:165)
+	at org.apache.spark.sql.classic.SparkSession.$anonfun$sql$6(SparkSession.scala:1037)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:880)
+	at org.apache.spark.sql.classic.SparkSession.sql(SparkSession.scala:1002)
+	at org.apache.spark.sql.connect.planner.SparkConnectPlanner.executeSQL(SparkConnectPlanner.scala:4860)
+	at org.apache.spark.sql.connect.planner.SparkConnectPlanner.$anonfun$handleSqlCommand$4(SparkConnectPlanner.scala:4600)
+	at org.apache.spark.sql.connect.execution.SparkConnectPlanningRetry$.compile(SparkConnectPlanningRetry.scala:92)
+	at org.apache.spark.sql.connect.execution.SparkConnectPlanningRetry$.compileDataFrame(SparkConnectPlanningRetry.scala:143)
+	at org.apache.spark.sql.connect.planner.SparkConnectPlanner.handleSqlCommand(SparkConnectPlanner.scala:4600)
+	at org.apache.spark.sql.connect.planner.SparkConnectPlanner.process(SparkConnectPlanner.scala:4140)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$handleCommand$1(ExecuteThreadRunner.scala:574)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.sql.execution.SQLExecution$.withPreExecutionPhaseWatch(SQLExecution.scala:2326)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.withPreExecutionPhaseWatch(ExecuteThreadRunner.scala:553)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.handleCommand(ExecuteThreadRunner.scala:574)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$executeInternal$15(ExecuteThreadRunner.scala:442)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.connect.execution.SparkConnectUdfRejectionScope$.withExecutionSideEffectScope(SparkConnectUdfRejectionScope.scala:31)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$executeInternal$1(ExecuteThreadRunner.scala:441)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$executeInternal$1$adapted(ExecuteThreadRunner.scala:348)
+	at org.apache.spark.sql.connect.service.SessionHolder.$anonfun$withSession$2(SessionHolder.scala:1001)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:880)
+	at org.apache.spark.sql.connect.service.SessionHolder.$anonfun$withSession$1(SessionHolder.scala:1001)
+	at org.apache.spark.JobArtifactSet$.withActiveJobArtifactState(JobArtifactSet.scala:97)
+	at org.apache.spark.sql.artifact.ArtifactManager.$anonfun$withResources$1(ArtifactManager.scala:169)
+	at org.apache.spark.sql.artifact.ArtifactManager.withClassLoaderIfNeeded(ArtifactManager.scala:163)
+	at org.apache.spark.sql.artifact.ArtifactManager.withResources(ArtifactManager.scala:168)
+	at org.apache.spark.sql.connect.service.SessionHolder.withSession(SessionHolder.scala:1000)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.executeInternal(ExecuteThreadRunner.scala:348)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$execute$1(ExecuteThreadRunner.scala:204)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.spark.connect.service.UtilizationMetrics.recordActiveQueries(UtilizationMetrics.scala:102)
+	at com.databricks.spark.connect.service.UtilizationMetrics.recordActiveQueries$(UtilizationMetrics.scala:99)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.recordActiveQueries(ExecuteThreadRunner.scala:63)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.org$apache$spark$sql$connect$execution$ExecuteThreadRunner$$execute(ExecuteThreadRunner.scala:196)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner$ExecutionThread.$anonfun$run$3(ExecuteThreadRunner.scala:647)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.spark.util.DBRTracing$.withSpanFromParent(DBRTracing.scala:70)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner$ExecutionThread.$anonfun$run$2(ExecuteThreadRunner.scala:647)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.unity.UCSEphemeralState$Handle.runWith(UCSEphemeralState.scala:51)
+	at com.databricks.unity.HandleImpl.runWith(UCSHandle.scala:138)
+	at com.databricks.unity.HandleImpl.$anonfun$runWithAndClose$1(UCSHandle.scala:147)
+	at scala.util.Using$.resource(Using.scala:296)
+	at com.databricks.unity.HandleImpl.runWithAndClose(UCSHandle.scala:146)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner$ExecutionThread.run(ExecuteThreadRunner.scala:646)
+
+Error: Task pronostico failed!
+Error:
+[UNSUPPORTED_FEATURE.AI_FUNCTION_PREVIEW] The feature is not supported: AI function ai_forecast is in preview and currently disabled in this environment. SQLSTATE: 0A000
+Trace:
+[0;31m---------------------------------------------------------------------------[0m
+[0;31mAnalysisException[0m                         Traceback (most recent call last)
+File [0;32m~/.ipykernel/9790/command--1-4217947879:8[0m
+[1;32m      5[0m [38;5;28;01mdel[39;00m sys
+[1;32m      7[0m [38;5;28;01mwith[39;00m [38;5;28mopen[39m(filename, [38;5;124m"[39m[38;5;124mrb[39m[38;5;124m"[39m) [38;5;28;01mas[39;00m f:
+[0;32m----> 8[0m   exec([38;5;28mcompile[39m(f[38;5;241m.[39mread(), filename, [38;5;124m'[39m[38;5;124mexec[39m[38;5;124m'[39m))
+
+File [0;32m/Workspace/Users/46b0bd35-a950-4cda-b804-95cffb86518e/.bundle/rutas_del_sur/dev/files/src/jobs/run_sql.py:60[0m
+[1;32m     56[0m     [38;5;28mprint[39m([38;5;124mf[39m[38;5;124m"[39m[38;5;124mlisto ([39m[38;5;132;01m{[39;00merrores[38;5;132;01m}[39;00m[38;5;124m sentencias opcionales no aplicadas)[39m[38;5;124m"[39m)
+[1;32m     59[0m [38;5;28;01mif[39;00m [38;5;18m__name__[39m [38;5;241m==[39m [38;5;124m"[39m[38;5;124m__main__[39m[38;5;124m"[39m:
+[0;32m---> 60[0m     main()
+
+File [0;32m/Workspace/Users/46b0bd35-a950-4cda-b804-95cffb86518e/.bundle/rutas_del_sur/dev/files/src/jobs/run_sql.py:50[0m, in [0;36mmain[0;34m()[0m
+[1;32m     48[0m [38;5;28mprint[39m([38;5;124mf[39m[38;5;124m"[39m[38;5;124m-- [[39m[38;5;132;01m{[39;00mi[38;5;132;01m}[39;00m[38;5;124m] [39m[38;5;132;01m{[39;00ms[38;5;241m.[39msplitlines()[[38;5;241m0[39m][:[38;5;241m110[39m][38;5;132;01m}[39;00m[38;5;124m"[39m)
+[1;32m     49[0m [38;5;28;01mtry[39;00m:
+[0;32m---> 50[0m     spark[38;5;241m.[39msql(s)
+[1;32m     51[0m [38;5;28;01mexcept[39;00m [38;5;167;01mException[39;00m [38;5;28;01mas[39;00m e:  [38;5;66;03m# noqa: BLE001[39;00m
+[1;32m     52[0m     [38;5;28;01mif[39;00m [38;5;129;01mnot[39;00m opcional:
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/session.py:821[0m, in [0;36mSparkSession.sql[0;34m(self, sqlQuery, args, **kwargs)[0m
+[1;32m    818[0m         _views[38;5;241m.[39mappend(SubqueryAlias(df[38;5;241m.[39m_plan, name))
+[1;32m    820[0m cmd [38;5;241m=[39m SQL(sqlQuery, _args, _named_args, _views)
+[0;32m--> 821[0m data, properties, ei [38;5;241m=[39m [38;5;28mself[39m[38;5;241m.[39mclient[38;5;241m.[39mexecute_command(cmd[38;5;241m.[39mcommand([38;5;28mself[39m[38;5;241m.[39m_client))
+[1;32m    822[0m [38;5;28;01mif[39;00m [38;5;124m"[39m[38;5;124msql_command_result[39m[38;5;124m"[39m [38;5;129;01min[39;00m properties:
+[1;32m    823[0m     df [38;5;241m=[39m DataFrame(CachedRelation(properties[[38;5;124m"[39m[38;5;124msql_command_result[39m[38;5;124m"[39m]), [38;5;28mself[39m)
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:1494[0m, in [0;36mSparkConnectClient.execute_command[0;34m(self, command, observations, extra_request_metadata)[0m
+[1;32m   1492[0m     req[38;5;241m.[39muser_context[38;5;241m.[39muser_id [38;5;241m=[39m [38;5;28mself[39m[38;5;241m.[39m_user_id
+[1;32m   1493[0m req[38;5;241m.[39mplan[38;5;241m.[39mcommand[38;5;241m.[39mCopyFrom(command)
+[0;32m-> 1494[0m data, _, metrics, observed_metrics, properties [38;5;241m=[39m [38;5;28mself[39m[38;5;241m.[39m_execute_and_fetch(
+[1;32m   1495[0m     req, observations [38;5;129;01mor[39;00m {}, extra_request_metadata
+[1;32m   1496[0m )
+[1;32m   1497[0m [38;5;66;03m# Create a query execution object.[39;00m
+[1;32m   1498[0m ei [38;5;241m=[39m ExecutionInfo(metrics, observed_metrics)
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:1965[0m, in [0;36mSparkConnectClient._execute_and_fetch[0;34m(self, req, observations, extra_request_metadata, self_destruct)[0m
+[1;32m   1962[0m properties: Dict[[38;5;28mstr[39m, Any] [38;5;241m=[39m {}
+[1;32m   1964[0m [38;5;28;01mwith[39;00m Progress(handlers[38;5;241m=[39m[38;5;28mself[39m[38;5;241m.[39m_progress_handlers, operation_id[38;5;241m=[39mreq[38;5;241m.[39moperation_id) [38;5;28;01mas[39;00m progress:
+[0;32m-> 1965[0m     [38;5;28;01mfor[39;00m response [38;5;129;01min[39;00m [38;5;28mself[39m[38;5;241m.[39m_execute_and_fetch_as_iterator(
+[1;32m   1966[0m         req, observations, extra_request_metadata [38;5;129;01mor[39;00m [], progress[38;5;241m=[39mprogress
+[1;32m   1967[0m     ):
+[1;32m   1968[0m         [38;5;28;01mif[39;00m [38;5;28misinstance[39m(response, StructType):
+[1;32m   1969[0m             schema [38;5;241m=[39m response
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:1941[0m, in [0;36mSparkConnectClient._execute_and_fetch_as_iterator[0;34m(self, req, observations, extra_request_metadata, progress)[0m
+[1;32m   1939[0m     [38;5;28;01mraise[39;00m kb
+[1;32m   1940[0m [38;5;28;01mexcept[39;00m [38;5;167;01mException[39;00m [38;5;28;01mas[39;00m error:
+[0;32m-> 1941[0m     [38;5;28mself[39m[38;5;241m.[39m_handle_error(error)
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:2261[0m, in [0;36mSparkConnectClient._handle_error[0;34m(self, error)[0m
+[1;32m   2259[0m [38;5;28mself[39m[38;5;241m.[39mthread_local[38;5;241m.[39minside_error_handling [38;5;241m=[39m [38;5;28;01mTrue[39;00m
+[1;32m   2260[0m [38;5;28;01mif[39;00m [38;5;28misinstance[39m(error, grpc[38;5;241m.[39mRpcError):
+[0;32m-> 2261[0m     [38;5;28mself[39m[38;5;241m.[39m_handle_rpc_error(error)
+[1;32m   2262[0m [38;5;28;01melif[39;00m [38;5;28misinstance[39m(error, [38;5;167;01mValueError[39;00m):
+[1;32m   2263[0m     [38;5;28;01mif[39;00m [38;5;124m"[39m[38;5;124mCannot invoke RPC[39m[38;5;124m"[39m [38;5;129;01min[39;00m [38;5;28mstr[39m(error) [38;5;129;01mand[39;00m [38;5;124m"[39m[38;5;124mclosed[39m[38;5;124m"[39m [38;5;129;01min[39;00m [38;5;28mstr[39m(error):
+
+File [0;32m/databricks/python/lib/python3.12/site-packages/pyspark/sql/connect/client/core.py:2344[0m, in [0;36mSparkConnectClient._handle_rpc_error[0;34m(self, rpc_error)[0m
+[1;32m   2340[0m             logger[38;5;241m.[39mdebug([38;5;124mf[39m[38;5;124m"[39m[38;5;124mReceived ErrorInfo: [39m[38;5;132;01m{[39;00minfo[38;5;132;01m}[39;00m[38;5;124m"[39m)
+[1;32m   2342[0m             [38;5;28mself[39m[38;5;241m.[39m_handle_rpc_error_with_error_info(info, status[38;5;241m.[39mmessage, status_code)  [38;5;66;03m# EDGE[39;00m
+[0;32m-> 2344[0m             [38;5;28;01mraise[39;00m convert_exception(
+[1;32m   2345[0m                 info,
+[1;32m   2346[0m                 status[38;5;241m.[39mmessage,
+[1;32m   2347[0m                 [38;5;28mself[39m[38;5;241m.[39m_fetch_enriched_error(info),
+[1;32m   2348[0m                 [38;5;28mself[39m[38;5;241m.[39m_display_server_stack_trace(),
+[1;32m   2349[0m             ) [38;5;28;01mfrom[39;00m [38;5;28;01mNone[39;00m
+[1;32m   2351[0m     [38;5;28;01mraise[39;00m SparkConnectGrpcException(
+[1;32m   2352[0m         message[38;5;241m=[39mstatus[38;5;241m.[39mmessage,
+[1;32m   2353[0m         sql_state[38;5;241m=[39mErrorCode[38;5;241m.[39mCLIENT_UNEXPECTED_MISSING_SQL_STATE,  [38;5;66;03m# EDGE[39;00m
+[1;32m   2354[0m     ) [38;5;28;01mfrom[39;00m [38;5;28;01mNone[39;00m
+[1;32m   2355[0m [38;5;28;01melse[39;00m:
+
+[0;31mAnalysisException[0m: [UNSUPPORTED_FEATURE.AI_FUNCTION_PREVIEW] The feature is not supported: AI function ai_forecast is in preview and currently disabled in this environment. SQLSTATE: 0A000; line 6 pos 16
+
+JVM stacktrace:
+org.apache.spark.sql.AnalysisException
+	at org.apache.spark.sql.errors.QueryCompilationErrors$.aiFunctionPreviewUnavailable(QueryCompilationErrors.scala:7202)
+	at org.apache.spark.sql.execution.python.UserDefinedPythonFunction$.normalizeAiForecastArgs(UserDefinedPythonFunction.scala:591)
+	at org.apache.spark.sql.execution.python.UserDefinedPythonTableFunction.builder(UserDefinedPythonFunction.scala:291)
+	at com.databricks.sql.api.python.BuiltinPythonFunctions$.$anonfun$pythonTableFunction$1(BuiltinPythonFunctions.scala:98)
+	at org.apache.spark.sql.catalyst.analysis.SimpleFunctionRegistryBase.lookupFunction(FunctionRegistry.scala:324)
+	at org.apache.spark.sql.catalyst.analysis.SimpleFunctionRegistryBase.lookupFunction$(FunctionRegistry.scala:316)
+	at org.apache.spark.sql.catalyst.analysis.SimpleTableFunctionRegistry.lookupFunction(FunctionRegistry.scala:1816)
+	at org.apache.spark.sql.catalyst.catalog.SessionCatalogImpl.resolveTableFunctionByIdentifier(SessionCatalog.scala:4327)
+	at org.apache.spark.sql.catalyst.catalog.DelegatingSessionCatalog.resolveTableFunctionByIdentifier(DelegatingSessionCatalog.scala:725)
+	at org.apache.spark.sql.catalyst.catalog.DelegatingSessionCatalog.resolveTableFunctionByIdentifier$(DelegatingSessionCatalog.scala:722)
+	at com.databricks.sql.managedcatalog.ManagedCatalogSessionCatalog.resolveTableFunctionByIdentifier(ManagedCatalogSessionCatalog.scala:136)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.resolveTableFunctionCandidate(FunctionResolution.scala:465)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.$anonfun$resolveTableFunctionAlongPath$1(FunctionResolution.scala:884)
+	at scala.collection.Iterator$$anon$9.next(Iterator.scala:594)
+	at scala.collection.IterableOnceOps.collectFirst(IterableOnce.scala:1279)
+	at scala.collection.IterableOnceOps.collectFirst$(IterableOnce.scala:1271)
+	at scala.collection.AbstractIterator.collectFirst(Iterator.scala:1313)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.resolveTableFunctionAlongPath(FunctionResolution.scala:892)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.resolveTableFunction(FunctionResolution.scala:550)
+	at org.apache.spark.sql.catalyst.analysis.FunctionResolution.resolveTableValuedFunction(FunctionResolution.scala:814)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$$anonfun$apply$23.$anonfun$applyOrElse$136(Analyzer.scala:3785)
+	at org.apache.spark.sql.catalyst.analysis.package$.withPosition(package.scala:110)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$$anonfun$apply$23.applyOrElse(Analyzer.scala:3782)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$$anonfun$apply$23.applyOrElse(Analyzer.scala:3750)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$3(AnalysisHelper.scala:148)
+	at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:151)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:148)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren(TreeNode.scala:1695)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren$(TreeNode.scala:1694)
+	at org.apache.spark.sql.catalyst.plans.logical.Project.mapChildren(basicLogicalOperators.scala:97)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren(TreeNode.scala:1695)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren$(TreeNode.scala:1694)
+	at org.apache.spark.sql.catalyst.plans.logical.SubqueryAlias.mapChildren(basicLogicalOperators.scala:3207)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren(TreeNode.scala:1695)
+	at org.apache.spark.sql.catalyst.trees.UnaryLike.mapChildren$(TreeNode.scala:1694)
+	at org.apache.spark.sql.catalyst.plans.logical.CTERelationDef.mapChildren(cteOperators.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.mapChildren(TreeNode.scala:980)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$2(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.mapChildren(TreeNode.scala:980)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:145)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:441)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:144)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:140)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:50)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$.apply(Analyzer.scala:3750)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer$ResolveFunctions$.apply(Analyzer.scala:3745)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$18(RuleExecutor.scala:571)
+	at org.apache.spark.sql.catalyst.rules.RecoverableRuleExecutionHelper.processRule(RuleExecutor.scala:757)
+	at org.apache.spark.sql.catalyst.rules.RecoverableRuleExecutionHelper.processRule$(RuleExecutor.scala:724)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.processRule(RuleExecutor.scala:155)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$17(RuleExecutor.scala:571)
+	at com.databricks.spark.util.MemoryTracker$.withThreadAllocatedBytes(MemoryTracker.scala:74)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.measureRule(QueryPlanningTracker.scala:616)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$16(RuleExecutor.scala:569)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$15(RuleExecutor.scala:568)
+	at scala.collection.LinearSeqOps.foldLeft(LinearSeq.scala:183)
+	at scala.collection.LinearSeqOps.foldLeft$(LinearSeq.scala:179)
+	at scala.collection.immutable.List.foldLeft(List.scala:79)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$14(RuleExecutor.scala:560)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.executeBatch$1(RuleExecutor.scala:524)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$24(RuleExecutor.scala:696)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$24$adapted(RuleExecutor.scala:696)
+	at scala.collection.immutable.List.foreach(List.scala:323)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1(RuleExecutor.scala:696)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.execute(RuleExecutor.scala:390)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.super$execute(Analyzer.scala:1079)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeSameContext$2(Analyzer.scala:1079)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.runWithSessionConf(Analyzer.scala:1050)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeSameContext$1(Analyzer.scala:1079)
+	at com.databricks.sql.unity.SAMSnapshotHelper$.visitPlansDuringAnalysis(SAMSnapshotHelper.scala:72)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.executeSameContext(Analyzer.scala:1078)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$execute$1(Analyzer.scala:1035)
+	at org.apache.spark.sql.catalyst.analysis.AnalysisContext$.withNewAnalysisContext(Analyzer.scala:729)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:1035)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:880)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$executeAndTrack$1(RuleExecutor.scala:378)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.withTracker(QueryPlanningTracker.scala:329)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.executeAndTrack(RuleExecutor.scala:378)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.resolveInFixedPoint(HybridAnalyzer.scala:594)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.$anonfun$apply$1(HybridAnalyzer.scala:132)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.withTrackedAnalyzerBridgeState(HybridAnalyzer.scala:219)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.apply(HybridAnalyzer.scala:122)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$5(Analyzer.scala:977)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.runWithSessionConf(Analyzer.scala:1050)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$4(Analyzer.scala:977)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.markInAnalyzer(AnalysisHelper.scala:448)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$3(Analyzer.scala:975)
+	at org.apache.spark.sql.catalyst.analysis.AnalysisContext$.withMapsWriteIntentComparisonScope(Analyzer.scala:743)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$2(Analyzer.scala:974)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.withExecuteAndCheckAnalysisContext(Analyzer.scala:992)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$1(Analyzer.scala:973)
+	at com.databricks.sql.unity.SAMSnapshotHelper$.visitPlansDuringAnalysis(SAMSnapshotHelper.scala:72)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.executeAndCheck(Analyzer.scala:968)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$8(QueryExecution.scala:1230)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.measureRule(QueryPlanningTracker.scala:621)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.recordLatency(QueryPlanningTracker.scala:630)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$7(QueryExecution.scala:1225)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker.measurePhase(QueryPlanningTracker.scala:1475)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$11(QueryExecution.scala:2204)
+	at org.apache.spark.sql.execution.SQLExecution$.withPreExecutionPhaseTransition(SQLExecution.scala:2317)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withExecutionPhase$1(SQLExecution.scala:548)
+	at com.databricks.util.TracingSpanUtils$.withTracing(TracingSpanUtils.scala:251)
+	at com.databricks.spark.util.DatabricksTracingHelper.withSpan(DatabricksSparkTracingHelper.scala:290)
+	at com.databricks.spark.util.DBRTracing$.withSpan(DBRTracing.scala:87)
+	at org.apache.spark.sql.execution.SQLExecution$.withExecutionPhase(SQLExecution.scala:527)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$7(QueryExecution.scala:2204)
+	at org.apache.spark.sql.execution.QueryExecution$.withInternalError(QueryExecution.scala:3190)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$5(QueryExecution.scala:2177)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$4(QueryExecution.scala:2174)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$3(QueryExecution.scala:2174)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$2(QueryExecution.scala:2173)
+	at com.databricks.sql.history.ultron.PredictionBackendBatching$.$anonfun$withBatchedUpdates$1(ObservationBuffer.scala:502)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at com.databricks.sql.history.ultron.PredictionBackendBatching$.withBatchedUpdates(ObservationBuffer.scala:502)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$withQueryExecutionId$3(QueryExecution.scala:2153)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.execution.QueryExecution.localBlock$1(QueryExecution.scala:2152)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$withQueryExecutionId$5(QueryExecution.scala:2164)
+	at com.databricks.unity.UCSManager$.withTemporaryScope(UCSManager.scala:168)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$withQueryExecutionId$4(QueryExecution.scala:2163)
+	at org.apache.spark.sql.execution.QueryExecution$.$anonfun$runWithWrappers$2(QueryExecution.scala:3469)
+	at org.apache.spark.sql.execution.QueryExecution$.org$apache$spark$sql$execution$QueryExecution$$runWithWrappers(QueryExecution.scala:3468)
+	at org.apache.spark.sql.execution.QueryExecution.withQueryExecutionId(QueryExecution.scala:2164)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$1(QueryExecution.scala:2172)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:880)
+	at org.apache.spark.sql.execution.QueryExecution.executePhase(QueryExecution.scala:2171)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$6(QueryExecution.scala:1219)
+	at com.databricks.sql.util.MemoryTrackerHelper.withMemoryTracking(MemoryTrackerHelper.scala:111)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$3(QueryExecution.scala:1218)
+	at org.apache.spark.sql.execution.SQLExecution$.withEventV2LifecycleProperties(SQLExecution.scala:1136)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$2(QueryExecution.scala:1180)
+	at org.apache.spark.sql.execution.QueryExecution.withOriginalEventV2Lifecycle(QueryExecution.scala:349)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$1(QueryExecution.scala:1178)
+	at scala.util.Try$.apply(Try.scala:217)
+	at org.apache.spark.util.Utils$.doTryWithCallerStacktrace(Utils.scala:1808)
+	at org.apache.spark.util.Utils$.getTryWithCallerStacktrace(Utils.scala:1858)
+	at org.apache.spark.util.LazyTry.get(LazyTry.scala:78)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$analyzed$1(QueryExecution.scala:1397)
+	at org.apache.spark.sql.execution.QueryExecution.withAbortTransactionOnFailure(QueryExecution.scala:2627)
+	at org.apache.spark.sql.execution.QueryExecution.analyzed(QueryExecution.scala:1397)
+	at org.apache.spark.sql.execution.QueryExecution.assertAnalyzed(QueryExecution.scala:1072)
+	at org.apache.spark.sql.classic.Dataset$.$anonfun$ofRows$3(Dataset.scala:173)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:880)
+	at org.apache.spark.sql.classic.SparkSession.$anonfun$withActiveAndFrameProfiler$1(SparkSession.scala:1366)
+	at com.databricks.spark.util.FrameProfiler$.record(FrameProfiler.scala:115)
+	at org.apache.spark.sql.classic.SparkSession.withActiveAndFrameProfiler(SparkSession.scala:1366)
+	at org.apache.spark.sql.classic.Dataset$.ofRows(Dataset.scala:165)
+	at org.apache.spark.sql.classic.SparkSession.$anonfun$sql$6(SparkSession.scala:1037)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:880)
+	at org.apache.spark.sql.classic.SparkSession.sql(SparkSession.scala:1002)
+	at org.apache.spark.sql.connect.planner.SparkConnectPlanner.executeSQL(SparkConnectPlanner.scala:4860)
+	at org.apache.spark.sql.connect.planner.SparkConnectPlanner.$anonfun$handleSqlCommand$4(SparkConnectPlanner.scala:4600)
+	at org.apache.spark.sql.connect.execution.SparkConnectPlanningRetry$.compile(SparkConnectPlanningRetry.scala:92)
+	at org.apache.spark.sql.connect.execution.SparkConnectPlanningRetry$.compileDataFrame(SparkConnectPlanningRetry.scala:143)
+	at org.apache.spark.sql.connect.planner.SparkConnectPlanner.handleSqlCommand(SparkConnectPlanner.scala:4600)
+	at org.apache.spark.sql.connect.planner.SparkConnectPlanner.process(SparkConnectPlanner.scala:4140)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$handleCommand$1(ExecuteThreadRunner.scala:574)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.sql.execution.SQLExecution$.withPreExecutionPhaseWatch(SQLExecution.scala:2326)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.withPreExecutionPhaseWatch(ExecuteThreadRunner.scala:553)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.handleCommand(ExecuteThreadRunner.scala:574)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$executeInternal$15(ExecuteThreadRunner.scala:442)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.util.LexicalThreadLocal$Handle.runWith(LexicalThreadLocal.scala:63)
+	at org.apache.spark.sql.connect.execution.SparkConnectUdfRejectionScope$.withExecutionSideEffectScope(SparkConnectUdfRejectionScope.scala:31)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$executeInternal$1(ExecuteThreadRunner.scala:441)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$executeInternal$1$adapted(ExecuteThreadRunner.scala:348)
+	at org.apache.spark.sql.connect.service.SessionHolder.$anonfun$withSession$2(SessionHolder.scala:1001)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:880)
+	at org.apache.spark.sql.connect.service.SessionHolder.$anonfun$withSession$1(SessionHolder.scala:1001)
+	at org.apache.spark.JobArtifactSet$.withActiveJobArtifactState(JobArtifactSet.scala:97)
+	at org.apache.spark.sql.artifact.ArtifactManager.$anonfun$withResources$1(ArtifactManager.scala:169)
+	at org.apache.spark.sql.artifact.ArtifactManager.withClassLoaderIfNeeded(ArtifactManager.scala:163)
+	at org.apache.spark.sql.artifact.ArtifactManager.withResources(ArtifactManager.scala:168)
+	at org.apache.spark.sql.connect.service.SessionHolder.withSession(SessionHolder.scala:1000)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.executeInternal(ExecuteThreadRunner.scala:348)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.$anonfun$execute$1(ExecuteThreadRunner.scala:204)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.spark.connect.service.UtilizationMetrics.recordActiveQueries(UtilizationMetrics.scala:102)
+	at com.databricks.spark.connect.service.UtilizationMetrics.recordActiveQueries$(UtilizationMetrics.scala:99)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.recordActiveQueries(ExecuteThreadRunner.scala:63)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner.org$apache$spark$sql$connect$execution$ExecuteThreadRunner$$execute(ExecuteThreadRunner.scala:196)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner$ExecutionThread.$anonfun$run$3(ExecuteThreadRunner.scala:647)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.spark.util.DBRTracing$.withSpanFromParent(DBRTracing.scala:70)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner$ExecutionThread.$anonfun$run$2(ExecuteThreadRunner.scala:647)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at com.databricks.unity.UCSEphemeralState$Handle.runWith(UCSEphemeralState.scala:51)
+	at com.databricks.unity.HandleImpl.runWith(UCSHandle.scala:138)
+	at com.databricks.unity.HandleImpl.$anonfun$runWithAndClose$1(UCSHandle.scala:147)
+	at scala.util.Using$.resource(Using.scala:296)
+	at com.databricks.unity.HandleImpl.runWithAndClose(UCSHandle.scala:146)
+	at org.apache.spark.sql.connect.execution.ExecuteThreadRunner$ExecutionThread.run(ExecuteThreadRunner.scala:646)
+Error: failed to reach TERMINATED or SKIPPED, got INTERNAL_ERROR: Task pronostico failed with message: Workload failed, see run output for details. This caused all downstream tasks to get skipped.
 === __run_13
 WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
 WARNING:databricks.sdk:Failed to get *** subscription. Using resource only token.
+[job rutas_bootstrap · pronostico] FAILED: [UNSUPPORTED_FEATURE.AI_FUNCTION_PREVIEW] The feature is not supported: AI function ai_forecast is in preview and currently disabled in this environment. SQLSTATE: 0A000
+[job rutas_bootstrap · pronostico] FAILED: [UNSUPPORTED_FEATURE.AI_FUNCTION_PREVIEW] The feature is not supported: AI function ai_forecast is in preview and currently disabled in this environment. SQLSTATE: 0A000
 === __run_14
