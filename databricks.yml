@@ -49,6 +49,14 @@ targets:
     permissions:
       - group_name: data_engineers
         level: CAN_MANAGE
+    # Alertas por mail solo donde despliega una persona o se pasa notification_email: en dev despliega el service
+    # principal de GitHub y su userName es un UUID (la API rechaza el pipeline).
+    resources:
+      pipelines:
+        rutas_lakeflow:
+          notifications:
+            - email_recipients: ["${var.notification_email}"]
+              alerts: [on-update-failure, on-flow-failure]
 
   # Workspace de demostración sin Azure: mismas tablas, fuentes como archivos (sin Postgres/SQL Server/Event Hubs reales)
   demo:
@@ -60,3 +68,9 @@ targets:
       cat_comercial: rds_comercial_demo
       modo_fuentes: archivos
       gps_eventhubs: "false"
+    resources:
+      pipelines:
+        rutas_lakeflow:
+          notifications:
+            - email_recipients: ["${var.notification_email}"]
+              alerts: [on-update-failure, on-flow-failure]

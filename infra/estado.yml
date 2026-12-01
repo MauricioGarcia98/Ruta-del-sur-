@@ -13,3 +13,4 @@ accion: up
 # 2026-12-01T12:44Z: diagnóstico de regiones 2 (parser de Postgres corregido)
 # 2026-12-01T12:49Z: down (cortar costo de los recursos que dejaron los intentos fallidos)
 # 2026-12-01T13:40Z: up (renovación del token OIDC en cada paso; el anterior falló por AADSTS700024 tras Terraform)
+# 2026-12-01T14:25Z: up (alertas por mail del pipeline solo en prod/demo: el SP no tiene mail)

@@ -18,6 +18,3 @@ resources:
         eventhubs_namespace: ${var.eventhubs_namespace}
         gps_watermark: 6 hours
         spark.sql.session.timeZone: UTC
-      notifications:
-        - email_recipients: ["${var.notification_email}"]
-          alerts: [on-update-failure, on-flow-failure]
