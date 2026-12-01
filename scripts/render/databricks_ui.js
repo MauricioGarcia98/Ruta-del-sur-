@@ -58,6 +58,8 @@ let ultimoTitulo = '';
 
 async function enLogin(page) {
   // Pantallas que NO son el workspace: la de Databricks ("Continue with Microsoft Entra ID") o las de Microsoft.
+  // El portal de Azure menciona login.microsoftonline en su propio HTML: ahí solo cuenta la URL.
+  if (page.url().startsWith('https://portal.azure.com')) return false;
   const t = await page.content();
   return /Continue with Microsoft Entra ID|Sign in with Microsoft Entra ID|name="loginfmt"|name="passwd"|login\.microsoftonline/.test(t)
     || page.url().includes('login.microsoftonline');

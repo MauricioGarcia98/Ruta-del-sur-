@@ -156,7 +156,8 @@ jobs:
             || echo "::warning::la app o Lakebase no se pudieron desplegar (¿no disponible en la región?): sigue sin la app"
 
       - name: "10. Capturas reales (Azure, Airflow, Databricks, app)"
-        timeout-minutes: 45
+        timeout-minutes: 55
+        env: { CAPTURAS_MIN: "40" }
         # corre aunque haya fallado un paso anterior (con la plataforma levantada): las capturas muestran lo que hay
         if: "!cancelled() && env.AIRFLOW_URL != '' && (contains(fromJSON('[\"up\",\"capturas\"]'), steps.q.outputs.accion))"
         run: python scripts/plataforma/capturas.py

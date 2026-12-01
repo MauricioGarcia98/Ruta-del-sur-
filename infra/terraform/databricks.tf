@@ -159,6 +159,9 @@ resource "databricks_secret" "s" {
 resource "databricks_service_principal" "airflow" {
   application_id = azurerm_user_assigned_identity.airflow.client_id
   display_name   = "airflow-rutas-del-sur"
+  # sin esto la API del workspace responde PermissionDenied (lo mostró el diagnóstico de tareas del up)
+  workspace_access      = true
+  databricks_sql_access = true
 }
 
 resource "databricks_group_member" "airflow_de" {

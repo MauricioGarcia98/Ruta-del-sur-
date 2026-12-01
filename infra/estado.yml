@@ -20,3 +20,4 @@ accion: up
 # 2026-12-01T16:30Z: up (reintentos al instalar Chromium: timeouts de los mirrors de Ubuntu del runner)
 # 2026-12-01T20:00Z: up (capturas de Airflow apenas termina; diagnóstico de tareas; login del portal de Azure sin volver al workspace)
 # 2026-12-01T21:30Z: up (Airflow con 4 vCPU/8 GiB y límites; portal al final; salteo de la campaña de registro de MFA)
+# 2026-12-01T22:45Z: up (entitlements de Databricks para la identidad de Airflow; detección del portal de Azure)
