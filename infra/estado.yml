@@ -3,7 +3,7 @@
 #   capturas     solo volver a sacar capturas (con la plataforma levantada)
 #   diagnostico  imprimir los errores reales de pipelines, jobs y DAGs
 #   down         borrar todo (Azure queda en cero)
-accion: capturas
+accion: up
 # última orden: 2026-12-01T12:01Z (up confirmado por el usuario: levantar todo y sacar capturas)
 # reintento: 2026-12-01T12:03Z (arreglo del shell de los pasos)
 # reintento: 2026-12-01T12:12Z (AKS con B4s_v2; los pasos se frenan ante una falla)
@@ -15,3 +15,4 @@ accion: capturas
 # 2026-12-01T13:40Z: up (renovación del token OIDC en cada paso; el anterior falló por AADSTS700024 tras Terraform)
 # 2026-12-01T14:25Z: up (alertas por mail del pipeline solo en prod/demo: el SP no tiene mail)
 # 2026-12-01T14:10Z: capturas reales (permiso de Graph User.ReadWrite.All otorgado por el usuario): portal de Azure, Databricks, Airflow, GitHub
+# 2026-12-01T14:45Z: up (clave de Airflow en Key Vault; ai_forecast opcional porque es preview deshabilitada en el workspace)

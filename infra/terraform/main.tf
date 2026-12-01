@@ -82,6 +82,7 @@ locals {
     "eventhub-gps-listen"               = azurerm_eventhub_authorization_rule.gps_listen.primary_connection_string
     "eventhub-gps-send"                 = azurerm_eventhub_authorization_rule.gps_send.primary_connection_string
     "admin-token"                       = random_password.p["admin-token"].result
+    "airflow-admin-pass"                = random_password.p["airflow-admin"].result
   }
 }
 

@@ -3,6 +3,7 @@
 -- se entrena con datos hasta el 30-sep y se pronostica oct-nov, que ya pasaron, para medir el error antes de confiar.
 -- =====================================================================================================================
 
+-- @opcional: ai_forecast está en preview y puede venir deshabilitado en el workspace (Azure dev); no frena el bootstrap
 CREATE OR REPLACE TABLE ${cat_comercial}.gold.pronostico_backtest
 COMMENT 'Backtest de ai_forecast: entrenado hasta 2026-09-30, pronóstico vs. real de oct-nov por ciudad y día'
 AS WITH obs AS (
@@ -15,6 +16,7 @@ SELECT f.ciudad, f.fecha, round(f.entregas_forecast, 1) AS pronostico, round(f.e
        round(f.entregas_upper, 1) AS superior, coalesce(o.entregas, 0) AS real
 FROM f LEFT JOIN obs o ON o.ciudad = f.ciudad AND o.fecha = f.fecha;
 
+-- @opcional: ai_forecast está en preview y puede venir deshabilitado en el workspace (Azure dev); no frena el bootstrap
 CREATE OR REPLACE VIEW ${cat_comercial}.gold.pronostico_backtest_metricas
 COMMENT 'Error del pronóstico por ciudad: MAPE semanal y cobertura del intervalo del 90 %'
 AS WITH s AS (
@@ -25,6 +27,7 @@ c AS (SELECT ciudad, round(100 * avg(CASE WHEN real BETWEEN inferior AND superio
       FROM ${cat_comercial}.gold.pronostico_backtest GROUP BY ciudad)
 SELECT m.ciudad, m.mape_semanal_pct, c.cobertura_intervalo_pct FROM m JOIN c USING (ciudad);
 
+-- @opcional: ai_forecast está en preview y puede venir deshabilitado en el workspace (Azure dev); no frena el bootstrap
 CREATE OR REPLACE TABLE ${cat_comercial}.gold.pronostico_volumen
 COMMENT 'Pronóstico diario de entregas por ciudad hasta fin de año (ai_forecast con todo el histórico)'
 AS SELECT ciudad, fecha, round(entregas_forecast, 1) AS pronostico, round(entregas_lower, 1) AS inferior,
