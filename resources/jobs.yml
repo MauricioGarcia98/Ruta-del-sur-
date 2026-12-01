@@ -89,6 +89,12 @@ resources:
           spark_python_task:
             python_file: ../src/jobs/run_sql.py
             parameters: [--archivo, "${workspace.file_path}/src/sql/plataforma/funciones_metricas.sql", --var, "cat_operaciones=${var.cat_operaciones}", --var, "cat_finanzas=${var.cat_finanzas}"]
+        - task_key: pronostico
+          depends_on: [{ task_key: dbt }]
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/jobs/run_sql.py
+            parameters: [--archivo, "${workspace.file_path}/src/sql/plataforma/pronostico.sql", --var, "cat_operaciones=${var.cat_operaciones}", --var, "cat_comercial=${var.cat_comercial}"]
         - task_key: gobierno
           depends_on: [{ task_key: funciones_y_metricas }]
           environment_key: default

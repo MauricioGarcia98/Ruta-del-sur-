@@ -81,6 +81,7 @@ def generar(r: random.Random, o: dict, e: dict) -> dict:
     if canal == "whatsapp_audio":
         txt = "[audio transcripto] eh hola sí mirá te escribo porque " + txt.lower().replace("!", "").replace("¿", "")
     sarcasmo = any(s in txt for s in ("Excelente servicio", "Increíble lo rápidos"))
+    menciona = o["guia"].lower() in txt.lower()  # la etiqueta sale del texto final (antes podía marcar una guía ausente)
     return {"reclamo_id": f"RC-{r.getrandbits(36):011d}", "ts_utc": ts, "canal": canal,
             "cliente_id": o["cliente_id"], "texto": txt, "orden_id_real": o["orden_id"],
             "etiqueta_motivo": m, "etiqueta_motivos": motivos, "etiqueta_guia": o["guia"] if menciona else None,

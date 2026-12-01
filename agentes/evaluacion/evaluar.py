@@ -25,7 +25,8 @@ from agentes.comun import agente_reclamos, asistente_contratos, leer_ids, sql  #
 from agentes.evaluacion.benchmark_contratos import preguntas  # noqa: E402
 from agentes.reclamos.proponer import extraer_json  # noqa: E402
 
-UMBRALES = {"ka_clausula": 0.80, "ka_valores": 0.80, "reclamos_monto_2pct": 0.95, "reclamos_clausula": 0.90}
+UMBRALES = {"ka_clausula": 0.80, "ka_valores": 0.80, "reclamos_monto_2pct": 0.95, "reclamos_clausula": 0.90,
+            "clientes_motivo": 0.75, "clientes_guia": 0.95}
 
 
 def _norm(s: str) -> str:
@@ -82,7 +83,7 @@ def tasa(res, nombre: str) -> float:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--target", default="dev")
-    ap.add_argument("--solo", default="ka,reclamos,humanos")
+    ap.add_argument("--solo", default="ka,reclamos,clientes,humanos")
     ap.add_argument("--max-reclamos", type=int, default=16)
     ap.add_argument("--compuerta", action="store_true")
     a = ap.parse_args()
@@ -119,6 +120,29 @@ def main() -> None:
         out["reclamos_casos"] = len(data)
         print(f"Reclamos: monto < 2 % en {out['reclamos_monto_2pct']:.0%} · cláusula correcta {out['reclamos_clausula']:.0%}")
 
+    if "clientes" in a.solo:
+        # Clasificación de reclamos de clientes (ai_classify / regex) contra las etiquetas del simulador
+        import pandas as pd
+        cat = f"rds_comercial_{a.target}"
+        k = pd.DataFrame(sql(w, f"SELECT reclamo_id, motivo, guia_mencionada, sentimiento FROM {cat}.silver.reclamos_clasificados"),
+                         columns=["reclamo_id", "motivo", "guia", "sentimiento"])
+        v = pd.read_parquet(ROOT / "data/sim/verdad/reclamos_etiquetas.parquet")
+        j = v.merge(k, on="reclamo_id")
+        # Bug del simulador encontrado acá: marcaba "menciona la guía" en mensajes sin la guía. La etiqueta correcta sale
+        # del texto (corregido en simulador/reclamos.py; se recalcula para datos generados antes del arreglo).
+        txt = pd.read_parquet(ROOT / "data/sim/sistemas/reclamos/mensajes.parquet")[["reclamo_id", "texto"]]
+        j = j.merge(txt, on="reclamo_id")
+        j["etiqueta_guia"] = [g if isinstance(g, str) and g.lower() in t.lower() else None for g, t in zip(j.etiqueta_guia, j.texto, strict=True)]
+        out["clientes_casos"] = len(j)
+        out["clientes_motivo"] = float((j.motivo == j.etiqueta_motivo).mean())
+        out["clientes_motivo_en_etiquetas"] = float(j.apply(lambda r: r.motivo in list(r.etiqueta_motivos), axis=1).mean())
+        out["clientes_guia"] = float((j.guia.fillna("") == j.etiqueta_guia.fillna("")).mean())
+        neg = j.etiqueta_sentimiento == "negativo"
+        out["clientes_sentimiento_negativo"] = float(j[neg].sentimiento.isin(["negative", "negativo", "mixed"]).mean())
+        out["clientes_confusion"] = pd.crosstab(j.etiqueta_motivo, j.motivo).to_dict()
+        print(f"Reclamos de clientes ({len(j)}): motivo {out['clientes_motivo']:.0%} · guía {out['clientes_guia']:.0%} · "
+              f"negativos detectados {out['clientes_sentimiento_negativo']:.0%}")
+
     if "humanos" in a.solo:
         try:
             filas = sql(w, f"SELECT decision, count(*), sum(monto_propuesto), sum(coalesce(monto_aprobado, 0)) "
@@ -130,6 +154,8 @@ def main() -> None:
 
     dst = ROOT / "docs/evaluacion" / f"resultados_{a.target}.json"
     dst.parent.mkdir(parents=True, exist_ok=True)
+    previo = json.loads(dst.read_text()) if dst.exists() else {}
+    out = {**previo, **out}   # correr una sola sección no borra las demás
     dst.write_text(json.dumps(out, indent=1, ensure_ascii=False))
     fallas = [k for k, u in UMBRALES.items() if k in out and not out[k] >= u]
     print("✔ umbrales cumplidos" if not fallas else f"✘ por debajo del umbral: {fallas}")

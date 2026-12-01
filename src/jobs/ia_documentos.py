@@ -252,7 +252,7 @@ def reclamos(spark, a) -> None:
     spark.sql(f"""
       INSERT INTO {t}
       SELECT reclamo_id, motivos[0] AS motivo, motivos,
-             nullif(regexp_extract(texto, '(RDS[0-9A-F]{{10}})', 1), '') AS guia_mencionada,
+             nullif(upper(regexp_extract(texto, '(?i)(RDS[0-9A-F]{{10}})', 1)), '') AS guia_mencionada,  -- los audios transcriptos llegan en minúsculas
              ai_analyze_sentiment(texto) AS sentimiento,
              ai_classify(texto, '["sarcastico", "literal"]', map('version', '2.0'))::STRING LIKE '%sarcastico%' AS sarcasmo,
              current_timestamp()

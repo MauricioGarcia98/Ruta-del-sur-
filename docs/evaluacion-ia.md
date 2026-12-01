@@ -65,9 +65,36 @@ proyecto no las simula.
 
 ## 7. Clasificación de reclamos de clientes
 
-1.777 reclamos clasificados con `ai_classify` (multietiqueta) y `ai_analyze_sentiment`; la guía mencionada sale por regex
-(no hace falta IA para un patrón fijo). Evaluación contra las etiquetas del simulador: pendiente de sumar a
-`evaluar.py` como scorer (las etiquetas están en `data/sim/verdad/reclamos_etiquetas.parquet`).
+1.777 reclamos (WhatsApp, mail, audios transcriptos, sarcasmo, varios temas por mensaje) contra las etiquetas del simulador:
+
+| Métrica | Resultado | Umbral |
+|---|---:|---:|
+| Motivo principal (`ai_classify` multietiqueta) | **89 %** | 75 % |
+| Motivo dentro de los motivos del mensaje | 95 % | — |
+| Guía mencionada (regex, no IA) | 64 % → **100 %** | 95 % |
+| Reclamos negativos detectados (`ai_analyze_sentiment`) | 97 % | — |
+
+La confusión más frecuente: "otro" y "cobro" clasificados como "demora". Dos errores reales encontrados al medir:
+la regex distinguía mayúsculas y los **audios transcriptos llegan en minúsculas**; y el **simulador etiquetaba "menciona la
+guía"** en mensajes cuyo texto no la tenía (agregaba la guía mirando todas las plantillas del motivo y no la elegida).
+Los dos se corrigieron; la regex se re-aplicó con un `MERGE` sin volver a llamar al modelo.
+
+## 8. Pronóstico de volumen (`ai_forecast`)
+
+Backtest: entrenado con datos hasta el 30-sep, pronóstico de oct-nov (que ya pasaron) por ciudad
+(`comercial.gold.pronostico_backtest_metricas`).
+
+| Ciudad | Error semanal (MAPE) | Cobertura del intervalo del 90 % |
+|---|---:|---:|
+| AMBA | 20,2 % | 68,4 % |
+| Córdoba | 20,5 % | 70,2 % |
+| Mendoza | 17,1 % | 68,4 % |
+| Rosario | 13,1 % | 82,5 % |
+
+Lectura honesta: el error semanal ronda el 17 % y el intervalo es **demasiado angosto** (cubre 68–82 % en vez de 90 %),
+porque CyberMonday y Black Friday no están en el período de entrenamiento: el modelo no sabe que vienen. Para dimensionar
+transportistas en picos hace falta sumar el calendario de eventos de e-commerce como regresor (o un multiplicador por
+evento calibrado con Hot Sale). `pronostico_volumen` (hasta fin de año) queda en Genie con esa advertencia.
 
 ## Cómo correr
 

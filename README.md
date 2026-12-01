@@ -112,6 +112,8 @@ el caso 1 y cambié la herramienta para que no vuelva a pasar.
 | Penalidades (dbt + función de UC) | error total contra la verdad | **0,09 %**, ningún mes > 2 % |
 | Asistente de contratos (50 preguntas, incl. adendas) | cláusula correcta / valores correctos | **98 % / 100 %** |
 | Agente de reclamos (16 casos) | monto con error < 2 % / cláusula correcta | **100 % / 100 %** |
+| Reclamos de clientes (1.777) | motivo / guía / negativos detectados | **89 % / 100 % / 97 %** |
+| Pronóstico de volumen (`ai_forecast`, backtest oct-nov) | error semanal / cobertura del intervalo 90 % | 17 % / 68–82 % (intervalo angosto: no ve los eventos) |
 
 Detalle, incluido lo que salió mal: [docs/evaluacion-ia.md](docs/evaluacion-ia.md).
 
