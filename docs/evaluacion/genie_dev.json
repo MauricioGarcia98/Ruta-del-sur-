@@ -3,24 +3,24 @@
   "pregunta": "¿Cuál fue el porcentaje de entregas tarde en octubre de 2026?",
   "esperado": 6.42,
   "ok": true,
-  "respuesta": "## Entregas tarde — Octubre 2026\n\nEn octubre de 2026, el **6,42 %** de las entregas llegaron fuera de la promesa comercial al cliente.\n\n| Métrica | Valor |\n|---|---|\n| Entregas totales | 15.087 |\n| Entregas tarde | 969 |\n| **% tarde** | **6,42 %** |**% de entregas tarde — octubre 2026**\n\n| Mes | porcentaje_tarde | entregas | entregas_tarde |\n| --- | --- | --- | --- |\n| 2026-10 | 0.0642274806124478 | 15087 | 969 |De cada 100 entregas realizadas ese mes, aproximadamente **6,4 no cumplieron la promesa** acordada con el cliente."
+  "respuesta": "## Entregas tarde — Octubre 2026\n\nEn octubre de 2026, el **6,42%** de las entregas llegaron fuera de la promesa comercial al cliente.\n\n| Métrica | Valor |\n|---|---|\n| Entregas totales | 15.087 |\n| Entregas tarde | 969 |\n| **% tarde** | **6,42%** |**% de entregas tarde — octubre 2026**\n\n| Mes | porcentaje_tarde | entregas | entregas_tarde |\n| --- | --- | --- | --- |\n| 2026-10 | 0.0642274806124478 | 15087 | 969 |De cada 100 entregas, aproximadamente 6 no cumplieron con la promesa horaria acordada con el cliente.\\[[1](https://adb-7405614218456154.14.azuredatabricks.net/genie/rooms/01f1eda7169b1d8"
  },
  {
   "pregunta": "¿Cuál fue el costo por entrega en octubre de 2026?",
   "esperado": 7096.0,
   "ok": true,
-  "respuesta": "## Costo por entrega — Octubre 2026\n\nEl costo por entrega en octubre de 2026 fue de **$7.096,49**, levemente por encima del costo esperado según contrato de **$7.050,86** — una diferencia de **$45,63 por entrega (+0,6%)**.**Costo por entrega - Octubre 2026**\n\n| Mes | costo_por_entrega | costo_esperado | entregas | facturado_neto |\n| --- | --- | --- | --- | --- |\n| 2026-10 | 7096.491038642540 | 7050.861468814211 | 15087 | 107064760.30 |En total se procesaron **15.087 entregas**, con un facturado neto de **$107.064.760**. La pequeña sobrefacturación respecto al esperado sugiere algún efecto de t"
+  "respuesta": "## Costo por entrega — Octubre 2026\n\nEl costo por entrega en octubre de 2026 fue de **$7.096,49**, levemente por encima del costo esperado según contrato de $7.050,86 — una diferencia de **$45,63 por entrega (+0,6%)**.**Costo por entrega - Octubre 2026**\n\n| Mes | costo_por_entrega | costo_esperado | entregas | facturado_neto |\n| --- | --- | --- | --- | --- |\n| 2026-10 | 7096.491038642540 | 7050.861468814211 | 15087 | 107064760.30 |En total se procesaron **15.087 entregas**, con un facturado neto de $107.064.760. La pequeña sobrefacturación respecto al esperado sugiere algún efecto de tarifa o "
  },
  {
   "pregunta": "¿Cuántas entregas hubo en septiembre de 2026?",
   "esperado": 14693.0,
   "ok": true,
-  "respuesta": "En septiembre de 2026 se realizaron **14.693 entregas**. \\[[1](https://adb-7405614218456154.14.azuredatabricks.net/genie/rooms/01f1eda7169b1d8881bb7c81bd769c63/chats/01f1edaa2778162dbcd059890b1750d0?o=7405614218456154&gra_focus=pub_toolu_bdrk_01S1DokX1T5g69MBSFkR5DXK)\\]"
+  "respuesta": "## Entregas en septiembre de 2026\n\nEn septiembre de 2026 se realizaron **14.693 entregas** en total. \\[[1](https://adb-7405614218456154.14.azuredatabricks.net/genie/rooms/01f1eda7169b1d8881bb7c81bd769c63/chats/01f1edc73c0f1950a51fa77b6b8d2114?o=7405614218456154&gra_focus=pub_toolu_bdrk_015D3QQqcfRsGYGGXuhmCEzF)\\]"
  },
  {
   "pregunta": "¿Cuánto corresponde reclamarle en total a Rápido Sur por penalidades de octubre de 2026?",
   "esperado": 685465.0,
   "ok": true,
-  "respuesta": "## Penalidad a reclamar a Rápido Sur — Octubre 2026\n\nA Rápido Sur le corresponde un reclamo de **$685.464,93** por penalidades de octubre de 2026.**Penalidades de Rápido Sur - Octubre 2026**\n\n| transportista | mes | tipo | monto | clausula | documento | tope_aplicado | neto_correcto |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| RS | 2026-10 | monto_fijo | 685464.93 | 10.3 | Contrato RS-2024-077 | false | 16780707.31 |**Detalles clave:**\n- **Tipo:** Monto fijo (cláusula 10.3 del Contrato RS-2024-077)\n- **Tope aplicado:** No — la penalidad no alcanzó el límite contractual, por lo que se "
+  "respuesta": "## Penalidad a reclamar a Rápido Sur — Octubre 2026\n\nEl monto total a reclamar es **$685.464,93**, correspondiente a una única penalidad de monto fijo según la **cláusula 10.3** del contrato **RS-2024-077**.**Penalidades de Rápido Sur - Octubre 2026**\n\n| transportista | mes | tipo | monto | clausula | documento | tope_aplicado | monto_bruto | tope |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| RS | 2026-10 | monto_fijo | 685464.93 | 10.3 | Contrato RS-2024-077 | false | 685464.93 | 1678070.73 |El tope contractual era de $1.678.070,73 y **no fue necesario aplicarlo**, ya que el mon"
  }
 ]
