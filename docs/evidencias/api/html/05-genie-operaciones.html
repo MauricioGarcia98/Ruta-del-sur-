@@ -16,9 +16,9 @@ pre{background:#0f1720;color:#e6edf3;padding:12px;border-radius:6px;overflow:aut
 .pie{color:var(--mute);font-size:11px;margin-top:8px}.bar{height:12px;background:var(--acc);border-radius:3px}
 </style></head>
 <body><div class="top"><b>Databricks</b><span class="crumb">Genie › Rutas del Sur — Costo y cumplimiento</span></div><div class="wrap">
-<h1>Genie Agent — Rutas del Sur, costo y cumplimiento</h1><p class="sub">Sobre las Metric Views mv_sla y mv_costo (mismas definiciones que el dashboard). Respuestas en modo agente.</p><div class="card"><b>🗨 ¿Cómo evolucionó el costo por entrega mes a mes?</b><pre># Evolución del costo por entrega — enero a octubre 2026
+<h1>Genie Agent — Rutas del Sur, costo y cumplimiento</h1><p class="sub">Sobre las Metric Views mv_sla y mv_costo (mismas definiciones que el dashboard). Respuestas en modo agente.</p><div class="card"><b>🗨 ¿Cómo evolucionó el costo por entrega mes a mes?</b><pre>## Evolución del costo por entrega — enero a octubre 2026
 
-El costo por entrega creció **+34%** a lo largo del año, pasando de **$5.291** en enero a **$7.096** en octubre. La suba fue sostenida mes a mes, sin ningún período de corrección.**Costo por entrega mes a mes**
+El costo por entrega creció **+34%** a lo largo del año, pasando de **$5.291** en enero a **$7.096** en octubre. La suba fue sostenida mes a mes, con dos saltos especialmente marcados: **abril** (+12% respecto a marzo) y **septiembre** (+3% respecto a agosto, pero con la brecha facturado vs. esperado más amplia del período).**Costo por entrega mes a mes**
 
 | Mes | costo_por_entrega | costo_esperado | entregas | facturado_neto |
 | --- | --- | --- | --- | --- |
@@ -33,13 +33,11 @@ El costo por entrega creció **+34%** a lo largo del año, pasando de **$5.291**
 | 2026-09 | 7004.020707820050 | 6955.418713673178 | 14693 | 102910076.26 |
 | 2026-10 | 7096.491038642540 | 7050.861468814211 | 15087 | 107064760.30 |### Puntos destacados
 
-- **Salto de abril (+12%)**: el mayor incremento mensual del año. El costo pasó de $5.542 en marzo a $6.203 en abril, lo que sugiere un ajuste tarifario contractual en ese período.
-- **Brecha facturado vs. esperado**: en todos los meses el costo facturado supera al esperado según contrato. La brecha se amplió notablemente a partir de septiembre ($48,6 por entrega) y octubre ($45,6), señal de mayor sobrefacturación o efecto de mezcla de zonas en los últimos meses.
-- **Volumen**: las entregas crecieron de ~11.300 (febrero, mínimo) a ~15.700 (mayo, máximo), con cierta estabilización en torno a 14.000–15.000 desde julio en adelante.
+- **Salto de abril**: el costo pasó de $5.542 a $6.203 (+$661 por entrega), el mayor incremento mensual absoluto del año. Probablemente refleja un ajuste de tarifas contractual.
+- **Brecha facturado vs. esperado**: en todos los meses lo facturado supera levemente lo esperado según contrato. La brecha se amplió en **septiembre** ($7.004 facturado vs. $6.955 esperado, +$49) y **octubre** ($7.096 vs. $7.051, +$46), lo que puede indicar mayor sobrefacturación o reentregas en esos meses.
+- **Noviembre 2026** no aparece en los datos porque el mes está incompleto y aún no fue facturado.</pre></div><div class="card"><b>🗨 ¿Qué porcentaje de entregas llegó tarde cada mes y por qué causa?</b><pre># Porcentaje de entregas tarde por mes y causa
 
-&gt; **Nota:** noviembre 2026 no aparece en los datos porque el mes está incompleto y aún no fue facturado.</pre></div><div class="card"><b>🗨 ¿Qué porcentaje de entregas llegó tarde cada mes y por qué causa?</b><pre># Porcentaje de entregas tarde por mes y causa
-
-El porcentaje de entregas fuera de la promesa comercial osciló entre **4,1% (enero)** y **9,9% (noviembre)**, con un pico notable en mayo (7,4%) y una escalada pronunciada en el último bimestre. **Noviembre está incompleto** (mes en curso), por lo que su cifra del 9,9% no es definitiva.
+El porcentaje de entregas fuera de la promesa comercial osciló entre **4,1% (enero)** y **9,9% (noviembre)**, con un pico notable en mayo (7,4%) y una escalada pronunciada en el último bimestre. Noviembre está incompleto y aún no facturado, por lo que su cifra debe interpretarse con cautela.
 
 ## Evolución mensual del % tarde**% de entregas tarde por mes**
 
@@ -84,12 +82,11 @@ El porcentaje de entregas fuera de la promesa comercial osciló entre **4,1% (en
 | 2026-05 | clima | 75 | 75 |
 | 2026-05 | cliente_cambio_direccion | 47 | 47 |
 | 2026-05 | deposito | 31 | 31 |
-| 2026-06 | transportista | 354 | 354 |
-</pre></div><div class="card"><b>🗨 ¿Qué transportista tuvo peor cumplimiento del SLA en octubre?</b><pre>## Peor cumplimiento de SLA en octubre 2026: **RS (Rápido Sur)**
+| 2026-06 | transportista | 354 | 3</pre></div><div class="card"><b>🗨 ¿Qué transportista tuvo peor cumplimiento del SLA en octubre?</b><pre>## Peor cumplimiento de SLA en octubre 2026: **Rápido Sur (RS)**
 
-**Rápido Sur** registró el mayor porcentaje de entregas fuera de SLA en octubre, con un **13.5%** (308 de 2.289 entregas incumplidas), superando al resto de los transportistas.**Cumplimiento SLA por transportista - Octubre 2026**
+**RS** fue el transportista con mayor porcentaje de entregas fuera de SLA en octubre, con un **13,5%** (308 de 2.289 entregas incumplidas), superando al resto del panel.**Cumplimiento SLA por transportista - Octubre 2026**
 
-| Transportista | entregas | fuera_sla | pct_fuera_sla |
+| Transportista | entregas | fuera_de_sla | pct_fuera_sla |
 | --- | --- | --- | --- |
 | RS | 2289 | 308 | 0.1345565749235474 |
 | CL | 1003 | 128 | 0.12761714855433698 |
@@ -98,5 +95,5 @@ El porcentaje de entregas fuera de la promesa comercial osciló entre **4,1% (en
 | ED | 2267 | 241 | 0.10630789589766211 |
 | FC | 763 | 66 | 0.08650065530799476 |
 | EP | 1885 | 151 | 0.08010610079575597 |
-| LA | 1808 | 56 | 0.030973451327433628 |El podio de peor desempeño lo completan **CL (Correo Litoral)** con 12.8% y **MY (MotoYa)** con 12.8%, ambos muy cerca entre sí. En el extremo opuesto, **LA (Logística Andina)** fue el transportista con mejor cumplimiento, con apenas un 3.1% fuera de SLA.</pre></div>
-<p class="pie">Render de datos reales obtenidos de la API del workspace (no es una captura de la interfaz) · 2026-12-01 20:43 UTC</p></div></body></html>
+| LA | 1808 | 56 | 0.030973451327433628 |El podio de peor desempeño lo completan **CL (Correo Litoral)** con 12,8% y **MY (MotoYa)** con 12,8%, ambos muy cerca entre sí. En el extremo opuesto, **LA (Logística Andina)** fue el más cumplidor con apenas 3,1% fuera de SLA.</pre></div>
+<p class="pie">Render de datos reales obtenidos de la API del workspace (no es una captura de la interfaz) · 2026-12-01 22:10 UTC</p></div></body></html>
