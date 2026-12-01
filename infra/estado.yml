@@ -3,4 +3,5 @@
 #   capturas     solo volver a sacar capturas (con la plataforma levantada)
 #   diagnostico  imprimir los errores reales de pipelines, jobs y DAGs
 #   down         borrar todo (Azure queda en cero)
-accion: down
+accion: up
+# última orden: 2026-12-01T12:01Z (up confirmado por el usuario: levantar todo y sacar capturas)
