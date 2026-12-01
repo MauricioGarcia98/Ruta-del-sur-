@@ -17,3 +17,4 @@ accion: up
 # 2026-12-01T14:10Z: capturas reales (permiso de Graph User.ReadWrite.All otorgado por el usuario): portal de Azure, Databricks, Airflow, GitHub
 # 2026-12-01T14:45Z: up (clave de Airflow en Key Vault; ai_forecast opcional porque es preview deshabilitada en el workspace)
 # 2026-12-01T15:40Z: up (clave de Airflow rotada, Genie sin tablas inexistentes, backfill resiliente, capturas aunque falle un paso)
+# 2026-12-01T16:30Z: up (reintentos al instalar Chromium: timeouts de los mirrors de Ubuntu del runner)

@@ -76,7 +76,9 @@ jobs:
         run: |
           uv venv -p 3.12 && uv pip install -e '.[simulador,sinks,agentes]' azure-identity
           echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
-          npm install --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
+          npm install --no-save playwright@1.49.1
+          for i in 1 2 3; do timeout 600 npx playwright install --with-deps chromium && break; echo "::warning::instalación de Chromium falló (intento $i): reintento"; sudo apt-get update -o Acquire::Retries=3 -qq || true; sleep 20; done
+          npx playwright install chromium || echo "::warning::sin Chromium: no habrá capturas de la UI"
       - uses: azure/login@v2
         if: success() && (steps.q.outputs.accion != 'none')
         with:
