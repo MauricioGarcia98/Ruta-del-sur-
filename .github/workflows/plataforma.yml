@@ -23,16 +23,24 @@ permissions:
 
 concurrency: plataforma
 
+# Cada paso deja su salida en estado/plataforma.log; al final se filtran secretos y se commitea (docs/plataforma/),
+# para poder diagnosticar una corrida sin acceso a los logs de Actions.
+defaults:
+  run:
+    shell: bash -c 'set -o pipefail; mkdir -p "$GITHUB_WORKSPACE/estado"; echo "=== $GITHUB_ACTION" >> "$GITHUB_WORKSPACE/estado/plataforma.log"; bash --noprofile --norc -eo pipefail "$1" 2>&1 | tee -a "$GITHUB_WORKSPACE/estado/plataforma.log"' _ {0}
+
 jobs:
   plataforma:
     runs-on: ubuntu-latest
     environment: azure
     timeout-minutes: 300
     env:
-      AZURE_CLIENT_ID: ${{ vars.AZURE_CLIENT_ID }}
-      AZURE_TENANT_ID: ${{ vars.AZURE_TENANT_ID }}
-      AZURE_SUBSCRIPTION_ID: ${{ vars.AZURE_SUBSCRIPTION_ID }}
-      AZURE_DOMAIN: ${{ vars.AZURE_DOMAIN }}
+      # IDs de la identidad OIDC (no son secretos: sin el token que GitHub emite para este repo no sirven).
+      # Las variables del repo, si existen, tienen prioridad.
+      AZURE_CLIENT_ID: ${{ vars.AZURE_CLIENT_ID || '46b0bd35-a950-4cda-b804-95cffb86518e' }}
+      AZURE_TENANT_ID: ${{ vars.AZURE_TENANT_ID || 'c65147a8-f540-4152-badb-6ee658e6f897' }}
+      AZURE_SUBSCRIPTION_ID: ${{ vars.AZURE_SUBSCRIPTION_ID || 'a81df133-c577-453c-b037-c7503a161f06' }}
+      AZURE_DOMAIN: ${{ vars.AZURE_DOMAIN || 'nahu98garciagmail.onmicrosoft.com' }}
       BUDGET_EMAIL: ${{ vars.BUDGET_EMAIL }}
       NOTIFICATION_EMAIL: ${{ vars.BUDGET_EMAIL }}
       DATABRICKS_AUTH_TYPE: azure-cli
@@ -135,13 +143,25 @@ jobs:
         if: (failure() && steps.q.outputs.accion == 'up') || steps.q.outputs.accion == 'diagnostico'
         run: python scripts/plataforma/diagnostico.py || true
 
-      - name: Guardar evidencias en el repo
-        if: always() && contains(fromJSON('["up","capturas"]'), steps.q.outputs.accion)
+      - name: Guardar evidencias y el log (filtrado) en el repo
+        if: always() && steps.q.outputs.accion != 'none'
         run: |
+          mkdir -p docs/plataforma
+          python3 - <<'PY'
+          import re, pathlib
+          p = pathlib.Path("estado/plataforma.log")
+          t = p.read_text(errors="replace") if p.exists() else ""
+          pats = [r"SharedAccessKey=[^;\s\"']+", r"(postgres(?:ql)?://[^:\s]+:)[^@\s]+@", r"(?i)(password|passwd|secret|token|pwd)([\"'=:\s]+)[^\s\"',;]+",
+                  r"eyJ[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+", r"dapi[0-9a-f]{32}", r"Aa1![A-Za-z0-9]{20,}"]
+          for x in pats:
+              t = re.sub(x, lambda m: (m.group(1) if m.lastindex and m.lastindex >= 1 and x.startswith("(postgres") else "") + "***", t)
+          lineas = t.splitlines()
+          pathlib.Path("docs/plataforma/ultima_corrida.log").write_text("\n".join(lineas[-1500:]) + "\n")
+          PY
           git config user.name "rutas-del-sur-bot"; git config user.email "actions@users.noreply.github.com"
-          git add docs/capturas docs/evaluacion 2>/dev/null || true
+          git add docs/capturas docs/evaluacion docs/plataforma agentes/ids 2>/dev/null || true
           git diff --cached --quiet && exit 0
-          git commit -m "Capturas y evaluaciones desde Azure (${{ github.run_id }})"
+          git commit -m "Plataforma ${{ steps.q.outputs.accion }}: capturas, evaluaciones y log (${{ github.run_id }})"
           for i in 1 2 3; do git pull --rebase origin "${{ github.ref_name }}" && git push origin "HEAD:${{ github.ref_name }}" && break; sleep 5; done
 
       # ------------------------------------------------------------------ DOWN
