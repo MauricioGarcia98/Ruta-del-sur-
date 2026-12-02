@@ -1,0 +1,73 @@
+{
+ "target": "dev",
+ "fecha": "2026-12-01T23:46:08+00:00",
+ "umbrales": {
+  "ka_clausula": 0.8,
+  "ka_valores": 0.8,
+  "reclamos_monto_2pct": 0.95,
+  "reclamos_clausula": 0.9,
+  "clientes_motivo": 0.75,
+  "clientes_guia": 0.95
+ },
+ "ka_clausula": 0.94,
+ "ka_valores": 0.98,
+ "reclamos_monto_2pct": 1.0,
+ "reclamos_clausula": 1.0,
+ "reclamos_casos": 16,
+ "clientes_casos": 1777,
+ "clientes_motivo": 0.8930782217220034,
+ "clientes_motivo_en_etiquetas": 0.955543050084412,
+ "clientes_guia": 1.0,
+ "clientes_sentimiento_negativo": 0.9646070785842832,
+ "clientes_confusion": {
+  "chofer": {
+   "chofer": 132,
+   "cobro": 4,
+   "danio": 0,
+   "demora": 25,
+   "no_entregado": 4,
+   "otro": 11
+  },
+  "cobro": {
+   "chofer": 0,
+   "cobro": 82,
+   "danio": 0,
+   "demora": 18,
+   "no_entregado": 0,
+   "otro": 4
+  },
+  "danio": {
+   "chofer": 0,
+   "cobro": 0,
+   "danio": 201,
+   "demora": 11,
+   "no_entregado": 0,
+   "otro": 2
+  },
+  "demora": {
+   "chofer": 0,
+   "cobro": 27,
+   "danio": 0,
+   "demora": 866,
+   "no_entregado": 0,
+   "otro": 1
+  },
+  "no_entregado": {
+   "chofer": 0,
+   "cobro": 0,
+   "danio": 0,
+   "demora": 26,
+   "no_entregado": 219,
+   "otro": 5
+  },
+  "otro": {
+   "chofer": 0,
+   "cobro": 0,
+   "danio": 0,
+   "demora": 52,
+   "no_entregado": 0,
+   "otro": 87
+  }
+ },
+ "decisiones": "sin decisiones todavía (SELECT decision, count(*), sum(monto_propuesto), sum(coalesce(monto_aprobado, 0))"
+}

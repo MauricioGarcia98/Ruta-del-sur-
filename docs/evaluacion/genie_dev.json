@@ -3,24 +3,24 @@
   "pregunta": "¿Cuál fue el porcentaje de entregas tarde en octubre de 2026?",
   "esperado": 6.42,
   "ok": true,
-  "respuesta": "## Entregas tarde — Octubre 2026\n\nEn octubre de 2026, el **6,42%** de las entregas llegaron fuera de la promesa comercial al cliente, sobre un total de **15.087 entregas** procesadas. \\[[1](https://adb-7405614218456154.14.azuredatabricks.net/genie/rooms/01f1eda7169b1d8881bb7c81bd769c63/chats/01f1edd34f1811d79e0cf8209d756e90?o=7405614218456154&gra_focus=pub_toolu_bdrk_01NUuFZFmzF3Ee1cck6LVHZH)\\]\n\nEsto equivale a aproximadamente **969 entregas tardías** en el mes."
+  "respuesta": "## Porcentaje de entregas tarde — octubre 2026\n\nEn octubre de 2026, el **6.42%** de las entregas llegó tarde respecto a la promesa comercial, sobre un total de 15,087 entregas \\[[1](https://adb-7405614218456154.14.azuredatabricks.net/genie/rooms/01f1eda7169b1d8881bb7c81bd769c63/chats/01f1ede453a11e72aa381d20179de25b?o=7405614218456154&gra_focus=pub_toolu_bdrk_015HESzEZd6NLAEW5btPMnTv)\\]."
  },
  {
   "pregunta": "¿Cuál fue el costo por entrega en octubre de 2026?",
   "esperado": 7096.0,
   "ok": true,
-  "respuesta": "## Costo por entrega — Octubre 2026\n\nEl costo por entrega en octubre de 2026 fue de **$7.096,49**, levemente por encima del costo esperado según contrato de $7.050,86 — una diferencia de **$45,63 por entrega (+0,6%)**.**Costo por entrega - Octubre 2026**\n\n| Mes | costo_por_entrega | costo_esperado | entregas | facturado_neto |\n| --- | --- | --- | --- | --- |\n| 2026-10 | 7096.491038642540 | 7050.861468814211 | 15087 | 107064760.30 |En total se procesaron **15.087 entregas**, con un facturado neto de $107.064.760. La pequeña sobrefacturación respecto al esperado puede deberse a efecto tarifa, re"
+  "respuesta": "## Costo por entrega — octubre 2026\n\nEn octubre de 2026 el costo por entrega fue **$7.096,49**, levemente por encima del costo esperado de **$7.050,86** (una diferencia de $45,63, equivalente a +0,65%), sobre un total de 15.087 entregas facturadas \\[[1](https://adb-7405614218456154.14.azuredatabricks.net/genie/rooms/01f1eda7169b1d8881bb7c81bd769c63/chats/01f1ede45b2514c4b8f692faa0fb45bd?o=7405614218456154&gra_focus=pub_toolu_bdrk_01GBjBx1vGqeFo15nepCX2Ri)\\]."
  },
  {
   "pregunta": "¿Cuántas entregas hubo en septiembre de 2026?",
   "esperado": 14693.0,
   "ok": true,
-  "respuesta": "## Entregas en septiembre de 2026\n\nEn septiembre de 2026 se realizaron **14.693 entregas** en total. \\[[1](https://adb-7405614218456154.14.azuredatabricks.net/genie/rooms/01f1eda7169b1d8881bb7c81bd769c63/chats/01f1edd35b4d121fb0a2c2cd9a0bcb0d?o=7405614218456154&gra_focus=pub_toolu_bdrk_01BQaePfkywQZPLE37ciNHHJ)\\]"
+  "respuesta": "En septiembre de 2026 hubo **14,693 entregas** \\[[1](https://adb-7405614218456154.14.azuredatabricks.net/genie/rooms/01f1eda7169b1d8881bb7c81bd769c63/chats/01f1ede462981b14a1a0ed6c3a4d4c56?o=7405614218456154&gra_focus=pub_toolu_bdrk_013dU2n4T4VaLLewqdhYtckw)\\]."
  },
  {
   "pregunta": "¿Cuánto corresponde reclamarle en total a Rápido Sur por penalidades de octubre de 2026?",
   "esperado": 685465.0,
   "ok": true,
-  "respuesta": "## Penalidad a reclamar a Rápido Sur — Octubre 2026\n\nA Rápido Sur le corresponde una penalidad de **$685.464,93** por octubre de 2026.**Penalidades Rápido Sur - Octubre 2026**\n\n| transportista | mes | tipo | monto | clausula | documento | tope_aplicado | monto_bruto | tope |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| RS | 2026-10 | monto_fijo | 685464.93 | 10.3 | Contrato RS-2024-077 | false | 685464.93 | 1678070.73 |**Detalles clave:**\n- **Tipo:** Monto fijo (cláusula 10.3 del Contrato RS-2024-077)\n- **Tope aplicado:** No — el monto bruto coincide con el monto final, y queda ho"
+  "respuesta": "## Penalidad de Rápido Sur — octubre 2026\n\nCorresponde reclamarle a Rápido Sur (RS) **$685.464,93** por penalidades de octubre de 2026.**Penalidades RS octubre 2026**\n\n| transportista | mes | tipo | entregas | tarde_computables | excedentes | monto_bruto | tope | monto | tope_aplicado | clausula | clausula_tope | documento |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| RS | 2026-10 | monto_fijo | 2289 | 308 | 308 | 685464.93 | 1678070.73 | 685464.93 | false | 10.3 | 10.6 | Contrato RS-2024-077 |Este monto se calcula bajo la cláusula 10.3 del Contrato RS‑202"
  }
 ]
