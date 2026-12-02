@@ -180,7 +180,8 @@ jobs:
             quedan=$(az group list --query "length(@)" -o tsv)
             echo "$(date -u +%H:%M) quedan $quedan resource groups"
             [ "$quedan" = "0" ] && break
-            for rg in $(az group list --query "[?managedBy==null && properties.provisioningState!='Deleting'].name" -o tsv); do
+            # también los administrados: cuando su recurso padre (p. ej. el workspace de Databricks) ya no existe, se pueden borrar
+            for rg in $(az group list --query "[?properties.provisioningState!='Deleting'].name" -o tsv); do
               az group delete -n "$rg" --yes --no-wait || true
             done
             sleep 60

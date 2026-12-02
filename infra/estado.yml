@@ -24,3 +24,4 @@ accion: limpiar
 # 2026-12-01T22:45Z: up (entitlements de Databricks para la identidad de Airflow; detección del portal de Azure)
 # 2026-12-02T00:10Z: down (up completo con capturas reales de Azure, Databricks y Airflow)
 # 2026-12-02T01:30Z: limpiar (el usuario pidió borrar todos los resource groups de la suscripción)
+# 2026-12-02T13:45Z: limpiar (quedaban los grupos administrados de dos workspaces de Databricks ya borrados)
