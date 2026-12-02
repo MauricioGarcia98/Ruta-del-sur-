@@ -12,7 +12,7 @@ on:
     inputs:
       accion:
         type: choice
-        options: [up, capturas, diagnostico, regiones, down]
+        options: [up, capturas, diagnostico, regiones, down, limpiar]
         default: up
   push:
     paths: [infra/estado.yml]
@@ -165,6 +165,27 @@ jobs:
       - name: Diagnóstico
         if: (failure() && steps.q.outputs.accion == 'up') || steps.q.outputs.accion == 'diagnostico'
         run: python scripts/plataforma/diagnostico.py || true
+
+      # ------------------------------------------------------------------ LIMPIAR (borra TODOS los resource groups)
+      - name: "Limpiar: borrar todos los resource groups de la suscripción"
+        if: steps.q.outputs.accion == 'limpiar'
+        timeout-minutes: 60
+        run: |
+          echo "Resource groups antes:"; az group list --query "[].{rg:name, region:location}" -o table
+          # los grupos administrados (los crea Azure para Databricks, AKS, etc.) se borran solos con su recurso padre
+          for rg in $(az group list --query "[?managedBy==null].name" -o tsv); do
+            echo "borrando $rg"; az group delete -n "$rg" --yes --no-wait
+          done
+          for i in $(seq 1 55); do
+            quedan=$(az group list --query "length(@)" -o tsv)
+            echo "$(date -u +%H:%M) quedan $quedan resource groups"
+            [ "$quedan" = "0" ] && break
+            for rg in $(az group list --query "[?managedBy==null && properties.provisioningState!='Deleting'].name" -o tsv); do
+              az group delete -n "$rg" --yes --no-wait || true
+            done
+            sleep 60
+          done
+          echo "Resource groups después:"; az group list --query "[].{rg:name, estado:properties.provisioningState}" -o table
 
       - name: Guardar evidencias y el log (filtrado) en el repo
         if: always() && steps.q.outputs.accion != 'none'
