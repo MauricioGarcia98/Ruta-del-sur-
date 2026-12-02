@@ -6,7 +6,7 @@
 > después de [AndesCrédito](https://github.com/MauricioGarcia98/Andes-credito). La empresa es inventada. Los problemas,
 > las fuentes, los defectos de los datos y las fallas son los que pasan en producción.
 
-![Reclamos propuestos por el agente (reporte con datos de la API, no es captura de la UI)](docs/evidencias/api/06-agente-reclamos.png)
+![Genie de contratos en Azure Databricks citando la cláusula vigente de una adenda (captura real)](docs/capturas/azure/48-ui-genie_contratos.png)
 
 📖 [Tutorial "construilo desde cero"](docs/tutorial/) · 🧭 [Guía paso a paso](docs/guia-paso-a-paso.md) · ☁️ [Levantar / borrar con un botón](docs/plataforma.md) ·
 🧩 [Casos y análisis ciego](docs/casos/) · 🧠 [Evaluación de la IA](docs/evaluacion-ia.md) · 📐 [Decisiones técnicas (ADRs)](docs/decisiones-tecnicas.md) ·
@@ -41,7 +41,7 @@ flowchart LR
     MAIL[Mail + Excel adjunto] --> AF
     PDF[Facturas y contratos PDF<br/>algunos escaneados]
   end
-  AF[Airflow 3 · AKS<br/>contrato de datos · idempotencia] --> LND[(Volume landing)]
+  AF[Airflow 3 · Container Apps<br/>contrato de datos · idempotencia] --> LND[(Volume landing)]
   subgraph DBX["Azure Databricks · Unity Catalog (operaciones · finanzas · comercial)"]
     LFC --> B[bronze]
     EH --> B
@@ -119,6 +119,30 @@ Detalle, incluido lo que salió mal: [docs/evaluacion-ia.md](docs/evaluacion-ia.
 
 ![La plataforma contra la verdad](docs/evidencias/api/07-verificacion-verdad.png)
 
+## Corrida real en Azure (un botón)
+
+El workflow `up` levantó todo desde cero en una suscripción de Azure con el **perfil económico**
+([ADR-017](docs/decisiones-tecnicas.md#adr-017)): Terraform, carga de fuentes, Lakeflow, Airflow orquestando los 8
+portales (31/31 corridas OK y el orquestador en `success`), bootstrap, 3 Genie Agents, evaluación y **45 capturas reales**
+de la interfaz. Después, `down` dejó Azure en cero. Galería completa: [docs/capturas](docs/capturas/).
+
+| | | |
+|---|---|---|
+| ![](docs/capturas/azure/10-portal-resource-group.png) | ![](docs/capturas/azure/71-airflow-orquestador.png) | ![](docs/capturas/azure/33-ui-pipeline-lakeflow.png) |
+| Resource group creado por Terraform | Airflow: orquestador disparado por Assets | Pipeline de Lakeflow |
+| ![](docs/capturas/azure/41-ui-linaje-penalidades.png) | ![](docs/capturas/azure/46-ui-dashboard.png) | ![](docs/capturas/azure/47-ui-genie.png) |
+| Linaje en Unity Catalog | Dashboard AI/BI | Genie respondiendo en vivo |
+
+Llegar ahí costó 12 corridas, y cada falla quedó documentada: cuota de VMs en 0 y Azure SQL bloqueado en la región
+(perfil económico), el token OIDC de `az` que vence a los 5 minutos, la clave de Airflow que se coló en el log público
+([postmortem 09](docs/postmortems/09-secreto-en-log-publico.md)), Airflow standalone cayéndose bajo carga
+([postmortem 10](docs/postmortems/10-airflow-standalone-se-cae.md)) y la identidad de Airflow sin permisos en el
+workspace, que encontró el diagnóstico automático de tareas.
+
+**Lo que no quedó en Azure:** `ai_forecast` está en preview y deshabilitada en ese workspace (el pronóstico se midió en el
+workspace demo); la app de aprobación y Lakebase no quedaron corriendo; Delta Sharing externo y los grupos de ABAC
+necesitan un admin de cuenta.
+
 ## Lo que cambió en el camino (y está documentado)
 
 - **El Knowledge Assistant y el Supervisor Agent de Agent Bricks pasaron a "legacy"** y no se pueden crear en cuentas
@@ -127,7 +151,7 @@ Detalle, incluido lo que salió mal: [docs/evaluacion-ia.md](docs/evaluacion-ia.
   ([ADR-014](docs/decisiones-tecnicas.md#adr-014)). Si la cuenta todavía los tiene, el despliegue los usa.
 - **Delta Sharing externo** está deshabilitado en el metastore del workspace de demostración: el share y la vista filtrada
   por `current_recipient('transportista')` existen; los destinatarios requieren que un admin de cuenta lo habilite.
-- 8 incidentes provocados con su postmortem y runbook ([docs/postmortems](docs/postmortems/)).
+- 8 incidentes provocados (más 2 reales del despliegue) con su postmortem y runbook ([docs/postmortems](docs/postmortems/)).
 
 ## Cómo correrlo
 
@@ -146,5 +170,5 @@ src/pipelines/    Lakeflow bronze/silver · src/jobs/ IA de documentos · src/sq
 dbt/              gold: entregas, costo, conciliación, penalidades (tests, contratos de modelo)
 agentes/          Genie Agents como código, propuesta de reclamos, evaluación MLflow
 app/              Databricks App de aprobación + Lakebase
-infra/            Terraform (Azure + Unity Catalog + AKS/Airflow), OIDC, estado deseado (GitOps)
+infra/            Terraform (Azure + Unity Catalog + Container Apps/Airflow; AKS opcional), OIDC, estado deseado (GitOps)
 ```
