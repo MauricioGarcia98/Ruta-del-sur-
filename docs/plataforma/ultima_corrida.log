@@ -1,61 +1,61 @@
 === q
-Acción: down
+Acción: limpiar
 === __run
 Downloading cpython-3.12.16-linux-x86_64-gnu (download) (33.2MiB)
  Downloaded cpython-3.12.16-linux-x86_64-gnu (download)
 Using CPython 3.12.16
 Creating virtual environment at: .venv
 Activate with: .venv/bin/activate
-Resolved 125 packages in 1.62s
+Resolved 125 packages in 921ms
    Building rutas-del-sur @ file:///home/runner/work/Ruta-del-sur-/Ruta-del-sur-
-Downloading pymssql (3.1MiB)
-Downloading psycopg-binary (3.7MiB)
-Downloading numpy (15.0MiB)
-Downloading matplotlib (9.4MiB)
 Downloading mlflow-tracing (2.0MiB)
-Downloading aiohttp (1.8MiB)
-Downloading scikit-learn (8.7MiB)
-Downloading pyarrow (52.5MiB)
-Downloading botocore (16.7MiB)
-Downloading cryptography (4.5MiB)
-Downloading sqlalchemy (4.5MiB)
-Downloading scipy (33.7MiB)
-Downloading pillow (6.8MiB)
-Downloading pydantic-core (2.2MiB)
-Downloading pandas (11.5MiB)
-Downloading fonttools (6.4MiB)
-Downloading reportlab (1.9MiB)
-Downloading mlflow-skinny (4.2MiB)
-Downloading databricks-sdk (1.3MiB)
-Downloading kiwisolver (1.4MiB)
-Downloading pynacl (1.3MiB)
 Downloading tik***
+Downloading fonttools (6.4MiB)
+Downloading numpy (15.0MiB)
+Downloading scikit-learn (8.7MiB)
+Downloading matplotlib (9.4MiB)
+Downloading botocore (16.7MiB)
+Downloading psycopg-binary (3.7MiB)
+Downloading pillow (6.8MiB)
 Downloading mlflow (12.0MiB)
- Downloaded tik*** databricks-sdk
+Downloading pymssql (3.1MiB)
+Downloading pandas (11.5MiB)
+Downloading pyarrow (52.5MiB)
+Downloading reportlab (1.9MiB)
+Downloading aiohttp (1.8MiB)
+Downloading mlflow-skinny (4.2MiB)
+Downloading scipy (33.7MiB)
+Downloading sqlalchemy (4.5MiB)
+Downloading kiwisolver (1.4MiB)
+Downloading cryptography (4.5MiB)
+Downloading pynacl (1.3MiB)
+Downloading databricks-sdk (1.3MiB)
+Downloading pydantic-core (2.2MiB)
+ Downloaded tik*** pynacl
+ Downloaded databricks-sdk
  Downloaded kiwisolver
- Downloaded pynacl
- Downloaded aiohttp
  Downloaded reportlab
+ Downloaded aiohttp
  Downloaded mlflow-tracing
  Downloaded pydantic-core
  Downloaded pymssql
  Downloaded psycopg-binary
- Downloaded mlflow-skinny
- Downloaded sqlalchemy
  Downloaded cryptography
+ Downloaded sqlalchemy
+ Downloaded mlflow-skinny
  Downloaded fonttools
  Downloaded pillow
  Downloaded scikit-learn
  Downloaded matplotlib
- Downloaded pandas
- Downloaded numpy
  Downloaded mlflow
+ Downloaded numpy
+ Downloaded pandas
  Downloaded botocore
  Downloaded scipy
-      Built rutas-del-sur @ file:///home/runner/work/Ruta-del-sur-/Ruta-del-sur-
  Downloaded pyarrow
-Prepared 125 packages in 1.49s
-Installed 125 packages in 563ms
+      Built rutas-del-sur @ file:///home/runner/work/Ruta-del-sur-/Ruta-del-sur-
+Prepared 125 packages in 1.23s
+Installed 125 packages in 1.18s
  + aiohappyeyeballs==2.7.1
  + aiohttp==3.14.5
  + aiosignal==1.4.0
@@ -186,26 +186,28 @@ added 2 packages in 1s
 Installing dependencies...
 Switching to root user to install dependencies...
 Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
-Hit:2 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
 Get:6 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease [3964 B]
+Hit:2 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
 Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:7 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [178 kB]
 Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
 Get:5 http://azure.archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
-Get:7 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [192 kB]
-Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [932 kB]
-Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [207 kB]
-Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [420 kB]
-Get:14 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [178 kB]
-Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [135 kB]
-Get:12 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64v3 Packages [640 kB]
-Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [132 kB]
-Get:15 http://azure.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [768 kB]
-Get:16 http://azure.archive.ubuntu.com/ubuntu resolute-security/main Translation-en [167 kB]
-Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [246 kB]
-Get:18 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [82.5 kB]
-Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted amd64v3 Packages [618 kB]
-Get:20 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [128 kB]
-Fetched 5262 kB in 0s (14.8 MB/s)
+Get:8 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [192 kB]
+Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [934 kB]
+Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [207 kB]
+Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [433 kB]
+Get:12 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [139 kB]
+Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64v3 Packages [662 kB]
+Get:14 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [136 kB]
+Get:15 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64v3 Packages [29.7 kB]
+Get:16 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [4468 B]
+Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [770 kB]
+Get:18 http://azure.archive.ubuntu.com/ubuntu resolute-security/main Translation-en [168 kB]
+Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [247 kB]
+Get:20 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [82.7 kB]
+Get:21 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted amd64v3 Packages [618 kB]
+Get:22 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [128 kB]
+Fetched 5347 kB in 0s (14.7 MB/s)
 Reading package lists...
 Reading package lists...
 Building dependency tree...
@@ -284,7 +286,7 @@ Get:9 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-encodi
 Get:10 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-utils amd64 1:7.7+7build1 [97.3 kB]
 Get:11 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-cyrillic all 1:1.0.5+nmu1build1 [384 kB]
 Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-scalable all 1:1.0.3-1.3build1 [304 kB]
-Fetched 22.3 MB in 1s (21.7 MB/s)
+Fetched 22.3 MB in 1s (19.7 MB/s)
 Selecting previously unselected package fonts-ipafont-gothic.
 (Reading database ... 
 (Reading database ... 5%
@@ -407,3 +409,75 @@ Downloading Chromium Headless Shell 131.0.6778.33 (playwright build v1148) from 
 |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 100.9 MiB
 Chromium Headless Shell 131.0.6778.33 (playwright build v1148) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1148
 === __run_14
+Resource groups antes:
+Rg                          Region
+--------------------------  --------
+rg-andes-bank               eastus2
+NetworkWatcherRG            eastus2
+databricks-rg-andescredito  eastus2
+databricks-rg-rutasdelsur   eastus2
+rg-energiadelplata          eastus2
+borrando rg-andes-bank
+borrando NetworkWatcherRG
+borrando rg-energiadelplata
+13:08 quedan 4 resource groups
+13:09 quedan 2 resource groups
+13:10 quedan 2 resource groups
+13:12 quedan 2 resource groups
+13:13 quedan 2 resource groups
+13:14 quedan 2 resource groups
+13:15 quedan 2 resource groups
+13:16 quedan 2 resource groups
+13:17 quedan 2 resource groups
+13:18 quedan 2 resource groups
+13:19 quedan 2 resource groups
+13:20 quedan 2 resource groups
+13:21 quedan 2 resource groups
+13:22 quedan 2 resource groups
+13:23 quedan 2 resource groups
+13:24 quedan 2 resource groups
+13:25 quedan 2 resource groups
+13:26 quedan 2 resource groups
+13:27 quedan 2 resource groups
+13:28 quedan 2 resource groups
+13:29 quedan 2 resource groups
+13:30 quedan 2 resource groups
+13:31 quedan 2 resource groups
+13:32 quedan 2 resource groups
+13:33 quedan 2 resource groups
+13:34 quedan 2 resource groups
+13:35 quedan 2 resource groups
+13:36 quedan 2 resource groups
+13:37 quedan 2 resource groups
+13:38 quedan 2 resource groups
+13:39 quedan 2 resource groups
+13:40 quedan 2 resource groups
+13:41 quedan 2 resource groups
+13:42 quedan 2 resource groups
+13:43 quedan 2 resource groups
+13:44 quedan 2 resource groups
+13:45 quedan 2 resource groups
+13:46 quedan 2 resource groups
+13:47 quedan 2 resource groups
+13:48 quedan 2 resource groups
+13:49 quedan 2 resource groups
+13:50 quedan 2 resource groups
+13:52 quedan 2 resource groups
+13:53 quedan 2 resource groups
+13:54 quedan 2 resource groups
+13:55 quedan 2 resource groups
+13:56 quedan 2 resource groups
+13:57 quedan 2 resource groups
+13:58 quedan 2 resource groups
+13:59 quedan 2 resource groups
+14:00 quedan 2 resource groups
+14:01 quedan 2 resource groups
+14:02 quedan 2 resource groups
+14:03 quedan 2 resource groups
+14:04 quedan 2 resource groups
+Resource groups después:
+Rg                          Estado
+--------------------------  ---------
+databricks-rg-andescredito  Succeeded
+databricks-rg-rutasdelsur   Succeeded
+=== __run_15
