@@ -3,7 +3,7 @@
 #   capturas     solo volver a sacar capturas (con la plataforma levantada)
 #   diagnostico  imprimir los errores reales de pipelines, jobs y DAGs
 #   down         borrar todo (Azure queda en cero)
-accion: up
+accion: down
 # última orden: 2026-12-01T12:01Z (up confirmado por el usuario: levantar todo y sacar capturas)
 # reintento: 2026-12-01T12:03Z (arreglo del shell de los pasos)
 # reintento: 2026-12-01T12:12Z (AKS con B4s_v2; los pasos se frenan ante una falla)
@@ -21,3 +21,4 @@ accion: up
 # 2026-12-01T20:00Z: up (capturas de Airflow apenas termina; diagnóstico de tareas; login del portal de Azure sin volver al workspace)
 # 2026-12-01T21:30Z: up (Airflow con 4 vCPU/8 GiB y límites; portal al final; salteo de la campaña de registro de MFA)
 # 2026-12-01T22:45Z: up (entitlements de Databricks para la identidad de Airflow; detección del portal de Azure)
+# 2026-12-02T00:10Z: down (up completo con capturas reales de Azure, Databricks y Airflow)
